@@ -1,0 +1,150 @@
+# My grades {.unnumbered}
+
+Sign in with your AUB email (the box at the top of the left sidebar) to see your MECH230 grades.
+Only you and your instructor can see them.
+
+Grades here are updated from Gradescope every week or two. If a grade looks wrong or is missing,
+check Gradescope first, then email your instructor.
+
+::: {#mech230-grades}
+Loading…
+:::
+
+```{=html}
+<style>
+  #mech230-grades { --g-missing: #f8cbad; --g-partial: #ffe699; --g-muted: var(--bs-secondary-color, #6c757d); }
+  #mech230-grades table { width: 100%; margin-bottom: .5rem; }
+  #mech230-grades td.num, #mech230-grades th.num { text-align: right; white-space: nowrap; }
+  #mech230-grades tr.pending td { color: var(--g-muted); }
+  #mech230-grades tr.dropped td.num.you, #mech230-grades tr.dropped td.item-name { text-decoration: line-through; color: var(--g-muted); }
+  #mech230-grades .tag { display: inline-block; font-size: .75rem; padding: 0 .4rem; border-radius: .25rem; margin-left: .35rem; text-decoration: none; color: #000; }
+  #mech230-grades .tag.missing { background: var(--g-missing); }
+  #mech230-grades .tag.partial { background: var(--g-partial); }
+  #mech230-grades .tag.dropped { background: var(--bs-secondary-bg, #e9ecef); color: inherit; }
+  #mech230-grades .parts { font-size: .8rem; color: var(--g-muted); }
+  #mech230-grades .hero { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; align-items: baseline; padding: 1rem 1.25rem; margin: 1rem 0 1.5rem; border: 1px solid var(--bs-border-color, #dee2e6); border-radius: .5rem; }
+  #mech230-grades .hero .big { font-size: 2.4rem; font-weight: 700; line-height: 1; }
+  #mech230-grades .hero .label { font-size: .85rem; color: var(--g-muted); }
+  #mech230-grades .summary td { font-weight: 600; }
+  #mech230-grades .inst { padding: .75rem; margin-bottom: 1rem; border: 1px dashed var(--bs-border-color, #dee2e6); border-radius: .375rem; }
+  #mech230-grades details { margin: 1.5rem 0; }
+  #mech230-grades details li { margin-bottom: .35rem; }
+</style>
+<script type="module">
+  const root = document.getElementById("mech230-grades");
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const pct = v => (v == null ? "—" : (v * 100).toFixed(1) + "%");
+  const pt = v => (v == null ? "—" : (+v).toLocaleString(undefined, { maximumFractionDigits: 2 }));
+  const LABEL = { "Midterm I": "Midterm I", "Midterm II": "Midterm II", Project: "Project Competition", Final: "Final Exam" };
+
+  function title(it) {
+    if (it.code.startsWith("HW")) return `Homework ${+it.code.slice(2)}`;
+    if (/^Q\d\d$/.test(it.code)) return `Quiz ${+it.code.slice(1)}`;
+    return LABEL[it.code] || it.code;
+  }
+
+  function row(it, opts = {}) {
+    if (it.status === "pending") {
+      const what = it.name ? `${esc(it.name)} — not graded yet` : "not given yet";
+      return `<tr class="pending"><td class="item-name">${title(it)}</td><td class="parts">${what}</td><td class="num">—</td><td class="num">—</td></tr>`;
+    }
+    let tags = "";
+    if (it.status === "missing") tags += `<span class="tag missing">not submitted = 0</span>`;
+    if (it.status === "partial") tags += `<span class="tag partial">part not submitted</span>`;
+    if (it.dropped) tags += `<span class="tag dropped">dropped</span>`;
+    const parts = (it.parts || []).length > 1 || opts.showPoints
+      ? (it.parts || []).map(p => `${esc(p.name.replace(/^(HW\s*\d+|Quiz\s*\d+)\s*-?\s*/i, "") || p.name)}: ${p.score == null ? "not submitted" : pt(p.score)} / ${pt(p.max)}`).join(" · ")
+      : esc(it.name);
+    return `<tr class="${it.dropped ? "dropped" : ""}"><td class="item-name">${title(it)}${tags}</td><td class="parts">${parts}</td>` +
+           `<td class="num you">${pct(it.pct)}</td><td class="num">${pct(it.class_mean)}</td></tr>`;
+  }
+
+  function table(rows, summary) {
+    return `<div class="table-responsive"><table class="table table-sm"><thead><tr><th>Item</th><th>Details</th><th class="num">You</th><th class="num">Class avg*</th></tr></thead>
+      <tbody>${rows}${summary ? `<tr class="summary"><td colspan="2">${summary[0]}</td><td class="num">${summary[1]}</td><td></td></tr>` : ""}</tbody></table></div>`;
+  }
+
+  function render(r, el = root) {
+    const w = r.weights || {};
+    const wp = k => Math.round((w[k] || 0) * 100) + "%";
+    const graded = r.course_points != null && r.total ? r.course_points / r.total : null;
+    const kept = Math.max((r.quizzes_graded || 0) - Math.min(r.n_drop, Math.max(0, (r.quizzes_graded || 0) - 1)), 0);
+    const dropped = r.quizzes.filter(q => q.dropped).map(q => title(q)).join(", ") || "none yet";
+    el.innerHTML = `
+      <p>Grades for <strong>${esc(r.name)}</strong>.</p>
+      <div class="hero">
+        <div><div class="big">${pct(r.total)}</div><div class="label">Total so far</div></div>
+        <div><div style="font-size:1.3rem;font-weight:600">${r.course_points == null ? "—" : (r.course_points * 100).toFixed(1)} / ${graded == null ? "—" : Math.round(graded * 100)}</div>
+             <div class="label">course points earned out of those graded so far</div></div>
+        <div><div style="font-size:1.3rem;font-weight:600">${pct(r.class_total_mean)}</div><div class="label">class average total so far</div></div>
+      </div>
+
+      <h2>Exams</h2>
+      ${table(r.exams.map(it => row(it, { showPoints: true })).join(""))}
+
+      <h2>Quizzes <span class="text-muted fs-6">(${wp("Quizzes+Attendance")} of the course)</span></h2>
+      <p>Your 3 lowest quizzes are dropped. Dropped so far: <strong>${esc(dropped)}</strong>.
+         Missed quizzes: <strong>${r.missed_quizzes ?? 0}</strong>.${r.bonus ? ` Bonuses: <strong>${r.bonus}</strong>.` : ""}</p>
+      ${table(r.quizzes.map(it => row(it)).join(""), [`Quiz average (best ${kept} of ${r.quizzes_graded}${r.bonus ? ", plus bonuses" : ""})`, pct(r.quiz_avg)])}
+
+      <h2>Homework <span class="text-muted fs-6">(${wp("Homework")} of the course)</span></h2>
+      ${table(r.homework.map(it => row(it)).join(""), ["Homework average", pct(r.hw_avg)])}
+
+      <p class="text-muted small">* Class average leaves out students who did not submit that item.</p>
+
+      <details open>
+        <summary><strong>How your grade is calculated</strong></summary>
+        <ul class="mt-2">
+          <li><strong>Each homework:</strong> code counts for ${Math.round((r.code_weight || 0) * 100)}% and the animation (when there is one)
+              for ${Math.round((r.anim_weight || 0) * 100)}%; the written part is the rest. Each part is points / max points.
+              Every homework counts equally in the homework average.</li>
+          <li><strong>Each quiz:</strong> score / max points. Every quiz counts equally. The ${r.n_drop} lowest are dropped
+              (on a tie, the earlier quiz). Each bonus adds one full quiz (100%); the quiz average is capped at 100%.</li>
+          <li><strong>Not submitted</strong> counts as 0.</li>
+          <li><strong>Course points so far</strong> = ${wp("Homework")} × homework average + ${wp("Quizzes+Attendance")} × quiz average
+              + ${wp("Midterm I")} × Midterm I + ${wp("Midterm II")} × Midterm II (+ ${wp("Project Competition")} × project
+              and ${wp("Final")} × final once graded).</li>
+          <li><strong>Total so far</strong> = course points so far ÷ the weight graded so far${graded ? ` (${Math.round(graded * 100)}%)` : ""},
+              so it is on a 0–100% scale. It becomes your final course grade once everything is graded.</li>
+        </ul>
+      </details>`;
+  }
+  window.mech230Grades = { render };   // used for local testing
+
+  async function studentView(email, el) {
+    const { data, error } = await api.client.from("grade_reports").select("term,report,updated_at").eq("email", email).order("term", { ascending: false });
+    if (error) { el.textContent = "Could not load grades: " + error.message; return; }
+    if (!data.length) { el.innerHTML = `<p>No grades found for <strong>${esc(email)}</strong>. If you are enrolled in MECH230, email your instructor.</p>`; return; }
+    render(data[0].report, el);
+    el.insertAdjacentHTML("beforeend", `<p class="text-muted small">Term ${esc(data[0].term)} · last updated ${new Date(data[0].updated_at).toLocaleDateString(undefined, { dateStyle: "medium" })}</p>`);
+  }
+
+  async function instructorView() {
+    const { data, error } = await api.client.from("grade_reports").select("term,email").order("email");
+    if (error) { root.textContent = "Could not load grades: " + error.message; return; }
+    const emails = [...new Set(data.map(r => r.email))];
+    root.innerHTML = `<div class="inst"><strong>Instructor view.</strong> Pick a student to see exactly what they see.
+      <select class="form-select mt-2" id="mech230-pick"><option value="">Choose a student (${emails.length})…</option>
+      ${emails.map(e => `<option>${esc(e)}</option>`).join("")}</select></div><div id="mech230-one"></div>`;
+    root.querySelector("#mech230-pick").addEventListener("change", e => {
+      const one = root.querySelector("#mech230-one");
+      if (e.target.value) { one.textContent = "Loading…"; studentView(e.target.value, one); } else one.innerHTML = "";
+    });
+  }
+
+  async function show(user) {
+    if (!user) { root.innerHTML = "<p><strong>Please sign in</strong> to see your grades.</p>"; return; }
+    root.textContent = "Loading…";
+    const { data: prof } = await api.client.from("profiles").select("role").eq("id", user.id).maybeSingle();
+    if (prof?.role === "instructor") return instructorView();
+    return studentView(user.email.toLowerCase(), root);
+  }
+
+  // auth.html is loaded after this page's body; wait for it.
+  while (!window.mech230) await new Promise(r => setTimeout(r, 50));
+  const api = window.mech230;
+  await api.ready;
+  if (!api.enabled) root.textContent = "Sign-in is not available right now. Please try again later.";
+  else api.onChange(user => show(user));
+</script>
+```

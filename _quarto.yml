@@ -19,6 +19,7 @@ book:
     collapse-level: 2 # This ensures ## sections are visible/expanded by default
   chapters:
     - index.qmd
+    - grades.qmd
     - part: "Preliminaries"
       chapters:
         - preliminaries/active_learning.qmd
