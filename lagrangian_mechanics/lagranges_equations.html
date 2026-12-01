@@ -268,6 +268,12 @@ window.Quarto = {
  <span class="menu-text">MECH230 Dynamics Notes</span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../grades.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">MECH230 Dynamics Notes</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
@@ -708,7 +714,7 @@ window.Quarto = {
 </div>
 <div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>A simple pendulum has the constraint <span class="math inline">\({\bf r} = 0\)</span> which may be written as <span class="math inline">\({\bf v}\cdot{\bf e}_r = 0\)</span>, then the constraint force acting on the particle is <span class="math inline">\({\bf F} = \mu{\bf e}_r\)</span>.</p>
+<p>A simple pendulum has the constraint <span class="math inline">\(r = \ell\)</span> which may be written as <span class="math inline">\({\bf v}\cdot{\bf e}_r = 0\)</span>, then the constraint force acting on the particle is <span class="math inline">\({\bf F} = \mu{\bf e}_r\)</span>.</p>
 </div>
 </div>
 </div>
@@ -824,6 +830,15 @@ window.Quarto = {
 <section id="example-simple-harmonic-oscillator" class="level2" data-number="23.6">
 <h2 data-number="23.6" class="anchored" data-anchor-id="example-simple-harmonic-oscillator"><span class="header-section-number">23.6</span> Example: Simple Harmonic Oscillator</h2>
 <p>Consider a mass <span class="math inline">\(m\)</span> on a smooth horizontal table, connected to a linear spring of stiffness <span class="math inline">\(k\)</span> and unstretched length <span class="math inline">\(\ell_0\)</span> lying along <span class="math inline">\({\bf E}_x\)</span>. Gravity acts in the <span class="math inline">\(-{\bf E}_z\)</span> direction. The origin is taken at the location of <span class="math inline">\(m\)</span> when the spring is unstretched, so that <span class="math inline">\(x\)</span> is the stretch of the spring. Find the equation of motion of <span class="math inline">\(m\)</span> and the normal force from the table.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="lagranges_equations_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="384"></p>
+</figure>
+</div>
+</div>
+</div>
 <p><strong>Constraints and coordinates.</strong> The position of <span class="math inline">\(m\)</span> is <span class="math inline">\({\bf r} = x{\bf E}_x+y{\bf E}_y+z{\bf E}_z\)</span>. The table keeps the mass on the line of the spring: <span class="math display">\[\begin{align}
     y = 0, \qquad z = 0.
 \end{align}\]</span> Hence <span class="math display">\[\begin{align}
@@ -851,7 +866,7 @@ window.Quarto = {
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="lagranges_equations_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="240"></p>
+<p><img src="lagranges_equations_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="240"></p>
 </figure>
 </div>
 </div>
@@ -883,7 +898,7 @@ window.Quarto = {
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="lagranges_equations_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="288"></p>
+<p><img src="lagranges_equations_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="288"></p>
 </figure>
 </div>
 </div>
@@ -1068,7 +1083,7 @@ window.Quarto = {
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="lagranges_equations_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="432"></p>
+<p><img src="lagranges_equations_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="432"></p>
 </figure>
 </div>
 </div>
@@ -1077,15 +1092,77 @@ window.Quarto = {
 </section>
 <section id="exercises" class="level2" data-number="23.11">
 <h2 data-number="23.11" class="anchored" data-anchor-id="exercises"><span class="header-section-number">23.11</span> Exercises</h2>
-<p>Double pendulum</p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
+<p><em>The following problems are from Set 24 – Lagrangian Mechanics.</em></p>
+<p><strong>1.</strong> [<a href="#example-simple-harmonic-oscillator">Notes: Simple Harmonic Oscillator</a>] A mass <span class="math inline">\(m\)</span> on a smooth horizontal table is connected to a linear spring of stiffness <span class="math inline">\(k\)</span> and unstretched length <span class="math inline">\(\ell_0\)</span> lying along <span class="math inline">\({\bf E}_x\)</span>. Gravity acts in the <span class="math inline">\(-{\bf E}_z\)</span> direction. Take the origin at the location of <span class="math inline">\(m\)</span> when the spring is unstretched, so that <span class="math inline">\(x\)</span> is the stretch of the spring.</p>
+<ol type="a">
+<li>Write the constraints on <span class="math inline">\(m\)</span> and choose the generalized coordinates <span class="math inline">\(q\)</span> and velocities <span class="math inline">\(u\)</span>.</li>
+<li>Use Lagrange’s prescription to find the constraint force on <span class="math inline">\(m\)</span>.</li>
+<li>Find <span class="math inline">\(\tilde{T}\)</span>, <span class="math inline">\(\tilde{U}\)</span> and <span class="math inline">\(\tilde{L}\)</span>, and the equation of motion of <span class="math inline">\(m\)</span>.</li>
+<li>Find the normal force exerted by the table on <span class="math inline">\(m\)</span>.</li>
+</ol>
+<p><em>(ans. <span class="math inline">\(q=[x\ y\ z]\)</span>, <span class="math inline">\({\bf F}_c=\mu_1{\bf E}_y+\mu_2{\bf E}_z\)</span>, <span class="math inline">\(m\ddot{x}+kx=0\)</span>, <span class="math inline">\(\mu_1=0\)</span>, <span class="math inline">\(\mu_2=mg\)</span>)</em></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="lagranges_equations_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="672"></p>
+<p><img src="../figures/lagranges_equations/sho.png" class="img-fluid figure-img" style="width:50.0%"></p>
+<figcaption>Simple harmonic oscillator.</figcaption>
 </figure>
 </div>
+<p><strong>2.</strong> [<a href="#example-simple-pendulum">Notes: Simple Pendulum</a>] A particle of mass <span class="math inline">\(m\)</span> hangs from a fixed point <span class="math inline">\(O\)</span> on a massless inextensible string of length <span class="math inline">\(\ell\)</span> and moves in a vertical plane. <span class="math inline">\({\bf E}_x\)</span> points down, along gravity, <span class="math inline">\({\bf g}=g{\bf E}_x\)</span>. Use the corotational basis <span class="math inline">\({\bf e}_x=\cos(\theta){\bf E}_x+\sin(\theta){\bf E}_y\)</span>, <span class="math inline">\({\bf e}_y=-\sin(\theta){\bf E}_x+\cos(\theta){\bf E}_y\)</span>.</p>
+<ol type="a">
+<li>Write the constraints on <span class="math inline">\(m\)</span> and choose <span class="math inline">\(q\)</span> and <span class="math inline">\(u\)</span>.</li>
+<li>Use Lagrange’s prescription to find the constraint force on <span class="math inline">\(m\)</span>.</li>
+<li>Find <span class="math inline">\(\tilde{T}\)</span>, <span class="math inline">\(\tilde{U}\)</span> and <span class="math inline">\(\tilde{L}\)</span>, and the equation of motion of <span class="math inline">\(m\)</span>.</li>
+<li>Find the tension in the string.</li>
+</ol>
+<p><em>(ans. <span class="math inline">\(q=[\theta\ \beta\ z]\)</span> with <span class="math inline">\(\beta=||{\bf r}-{\bf r}_O||-\ell\)</span>, <span class="math inline">\({\bf F}_c=\mu_1{\bf e}_x+\mu_2{\bf E}_z\)</span>, <span class="math inline">\(\ddot{\theta}+\frac{g}{\ell}\sin(\theta)=0\)</span>, <span class="math inline">\(T=m\ell\dot{\theta}^2+mg\cos(\theta)\)</span>)</em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../figures/lagranges_equations/simple_pendulum.png" class="img-fluid figure-img" style="width:40.0%"></p>
+<figcaption>Simple pendulum.</figcaption>
+</figure>
 </div>
+<p><strong>3.</strong> [<a href="#example-double-pendulum">Notes: Double Pendulum</a>] A particle of mass <span class="math inline">\(m_1\)</span> hangs from <span class="math inline">\(O\)</span> on a massless inextensible string of length <span class="math inline">\(\ell_1\)</span>, and a particle of mass <span class="math inline">\(m_2\)</span> hangs from <span class="math inline">\(m_1\)</span> on a second string of length <span class="math inline">\(\ell_2\)</span>. The motion is planar and <span class="math inline">\({\bf g}=g{\bf E}_x\)</span>. Use a corotational basis <span class="math inline">\({}_{i}{\bf e}_x=\cos(\theta_i){\bf E}_x+\sin(\theta_i){\bf E}_y\)</span>, <span class="math inline">\({}_{i}{\bf e}_y=-\sin(\theta_i){\bf E}_x+\cos(\theta_i){\bf E}_y\)</span> along each string, <span class="math inline">\(i=1,2\)</span>.</p>
+<ol type="a">
+<li>Write the four constraints on the system and choose <span class="math inline">\(q\)</span> and <span class="math inline">\(u\)</span>.</li>
+<li>Use Lagrange’s prescription to find the constraint forces on <span class="math inline">\(m_1\)</span> and <span class="math inline">\(m_2\)</span>.</li>
+<li>Find <span class="math inline">\(\tilde{T}\)</span>, <span class="math inline">\(\tilde{U}\)</span> and <span class="math inline">\(\tilde{L}\)</span>.</li>
+<li>Find the two equations of motion.</li>
+<li>Write the equations you would use to find the tensions in the two strings.</li>
+</ol>
+<p><em>(ans. <span class="math inline">\(q=[\theta_1\ \theta_2\ \beta\ \gamma\ z_1\ z_2]\)</span>, <span class="math inline">\({\bf F}_{c1}=\mu_1\,{}_{1}{\bf e}_x+\mu_2({\bf r}_1-{\bf r}_2)+\mu_3{\bf E}_z\)</span>, <span class="math inline">\({\bf F}_{c2}=\mu_2({\bf r}_2-{\bf r}_1)+\mu_4{\bf E}_z\)</span>,</em> <span class="math display">\[
+\begin{aligned}
+&amp; (m_1+m_2)\ell_1^2\ddot{\theta}_1+(m_1+m_2)g\ell_1\sin(\theta_1)\\
+&amp; \qquad+m_2\ell_1\ell_2\left(\ddot{\theta}_2\cos(\theta_2-\theta_1)-\dot{\theta}_2^2\sin(\theta_2-\theta_1)\right)=0,\\
+&amp; m_2\ell_2^2\ddot{\theta}_2+m_2g\ell_2\sin(\theta_2)\\
+&amp; \qquad+m_2\ell_1\ell_2\left(\ddot{\theta}_1\cos(\theta_2-\theta_1)+\dot{\theta}_1^2\sin(\theta_2-\theta_1)\right)=0,
+\end{aligned}
+\]</span> <em>and the tensions are <span class="math inline">\(T_1=-\mu_1\)</span> and <span class="math inline">\(T_2=-\mu_2\ell_2\)</span> from the Lagrange equations for <span class="math inline">\(\beta\)</span> and <span class="math inline">\(\gamma\)</span>.)</em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../figures/lagranges_equations/double_pendulum.png" class="img-fluid figure-img" style="width:45.0%"></p>
+<figcaption>Double pendulum.</figcaption>
+</figure>
+</div>
+<p><strong>4.</strong> [<a href="#example-pendulum-with-a-spring-summer-2026-final">ME104 Summer 2026 Final, Problem 2</a>] A particle of mass <span class="math inline">\(m\)</span> is suspended by a massless inextensible string of length <span class="math inline">\(d\)</span>. The particle is also attached to a linear spring of stiffness <span class="math inline">\(K\)</span> and unstretched length <span class="math inline">\(\ell_0\)</span>, whose other end is fixed at <span class="math inline">\(B\)</span>, a distance <span class="math inline">\(d\)</span> from <span class="math inline">\(O\)</span> along <span class="math inline">\({\bf E}_y\)</span>. The motion of <span class="math inline">\(m\)</span> is planar, and <span class="math inline">\({\bf g}=g{\bf E}_x\)</span>. Use the corotational basis <span class="math inline">\({\bf e}_x=\cos(\theta){\bf E}_x+\sin(\theta){\bf E}_y\)</span>, <span class="math inline">\({\bf e}_y=-\sin(\theta){\bf E}_x+\cos(\theta){\bf E}_y\)</span> on the string, and the generalized coordinates <span class="math inline">\(q=[\theta\ \beta\ z]\)</span>, where <span class="math inline">\(\beta=||{\bf r}_A-{\bf r}_O||-d\)</span> and <span class="math inline">\(z={\bf r}_A\cdot{\bf E}_z\)</span>.</p>
+<ol type="a">
+<li>Use Lagrange’s prescription to find the constraint forces corresponding to the constraints imposed on <span class="math inline">\(m\)</span>.</li>
+<li>Find <span class="math inline">\(\tilde{T}(q,u)\)</span>, <span class="math inline">\(\tilde{U}(q)\)</span> and <span class="math inline">\(\tilde{L}(q,u)\)</span>.</li>
+<li>Use Lagrangian mechanics to find the equation of motion of <span class="math inline">\(m\)</span>.</li>
+<li>Write one equation you could use to calculate the tension in the string. Specify what each term of the equation means.</li>
+</ol>
+<p><em>(ans. <span class="math inline">\({\bf F}_c=\mu_1{\bf e}_x+\mu_2{\bf E}_z\)</span>, <span class="math inline">\(\tilde{U}=-mgd\cos(\theta)+\frac{1}{2}K\left(d\sqrt{2-2\sin(\theta)}-\ell_0\right)^2\)</span>, the equation of motion</em> <span class="math display">\[
+md^2\ddot{\theta}+mgd\sin(\theta)-Kd\cos(\theta)\frac{d\sqrt{2-2\sin(\theta)}-\ell_0}{\sqrt{2-2\sin(\theta)}}=0,
+\]</span> <em>and the tension in the string is</em> <span class="math display">\[
+\begin{aligned}
+T_s=-\mu_1 &amp;= md\dot{\theta}^2+mg\cos(\theta)\\
+&amp;\quad-K\left(d\sqrt{2-2\sin(\theta)}-\ell_0\right)\sqrt{\frac{1-\sin(\theta)}{2}}.)
+\end{aligned}
+\]</span></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../figures/lagranges_equations/su26_final_p2.png" class="img-fluid figure-img" style="width:50.0%"></p>
+<figcaption>Summer 2026 final, Problem 2.</figcaption>
+</figure>
 </div>
 
 
