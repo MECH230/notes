@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Chaplygin Sleigh</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: a header that states the constraint, then a bench: the ice rink on the left, the instruments (controls, phase portrait, time traces) on the right; one column on phones. */
+:root {
+  --bg: #edf1f4;
+  --panel: #ffffff;
+  --ink: #15202a;
+  --muted: #5a6975;
+  --line: #d5dde3;
+  --grid: #e2e8ec;
+  --sled: #2f5d8a;
+  --blade: #15202a;
+  --c-trace: #2f5d8a;
+  --g-trace: #b8622a;
+  --vec: #b8622a;
+  --focus: #2f5d8a;
+  --f-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e151b; --panel: #151f28; --ink: #e2e9ef; --muted: #91a1ad; --line: #26343f; --grid: #1b2731;
+    --sled: #74a7d8; --blade: #e2e9ef; --c-trace: #74a7d8; --g-trace: #e38d52; --vec: #e38d52; --focus: #74a7d8;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e151b; --panel: #151f28; --ink: #e2e9ef; --muted: #91a1ad; --line: #26343f; --grid: #1b2731;
+  --sled: #74a7d8; --blade: #e2e9ef; --c-trace: #74a7d8; --g-trace: #e38d52; --vec: #e38d52; --focus: #74a7d8;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.wrap { padding-block: 28px 18px; display: grid; gap: 6px; }
+.eyebrow { font-family: var(--f-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--f-display); font-weight: 600; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; margin: 0; text-wrap: balance; }
+.lede { margin: 0; max-width: 68ch; color: var(--muted); }
+.lede b, .lede i { color: var(--ink); }
+.bench { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 16px; padding-block: 8px 24px; }
+@media (max-width: 860px) { .bench { grid-template-columns: minmax(0, 1fr); } }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.stage { display: grid; grid-template-rows: auto auto; overflow: hidden; }
+#rink { width: 100%; aspect-ratio: 4 / 3; display: block; max-width: 100%; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 10px 14px; border-top: 1px solid var(--line); }
+button, select { font: inherit; font-size: 14px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+button:hover, select:hover { border-color: var(--muted); }
+button.primary { background: var(--sled); color: var(--panel); border-color: var(--sled); font-weight: 600; min-width: 84px; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+label.inline { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 14px; }
+.side { display: grid; gap: 16px; align-content: start; min-width: 0; }
+.panel { padding: 14px; display: grid; gap: 10px; min-width: 0; }
+.panel h2 { font-family: var(--f-display); font-weight: 600; font-size: 16px; margin: 0; }
+.panel p.cap { margin: 0; font-size: 13px; color: var(--muted); }
+.presets { display: flex; flex-wrap: wrap; gap: 8px; }
+.presets button { font-size: 13px; padding: 5px 10px; }
+.presets button[aria-pressed="true"] { border-color: var(--sled); color: var(--sled); font-weight: 600; }
+.sl { display: grid; grid-template-columns: 7.2em minmax(0, 1fr) 5.6em; align-items: center; gap: 10px; font-size: 14px; }
+.sl span.lab { color: var(--muted); }
+.sl output { font-family: var(--f-mono); font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
+input[type=range] { width: 100%; accent-color: var(--sled); }
+#phase, #strips { width: 100%; display: block; max-width: 100%; }
+#phase { aspect-ratio: 1.45 / 1; }
+#strips { aspect-ratio: 1.6 / 1; }
+.key { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); }
+.key i { display: inline-block; width: 18px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+.notes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; padding-block: 0 40px; }
+@media (max-width: 860px) { .notes { grid-template-columns: minmax(0, 1fr); } }
+.notes .panel { padding: 18px; }
+.eq { font-family: var(--f-mono); font-size: 14px; line-height: 1.9; overflow-x: auto; white-space: nowrap; padding: 10px 12px; background: var(--bg); border-radius: 6px; }
+.notes ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.notes p { margin: 0; max-width: 68ch; }
+</style>
+</head>
+<body>
+
+
+<header class="wrap">
+  <div class="eyebrow">MECH 230 Dynamics · Nonholonomic constraint</div>
+  <h1>Chaplygin Sleigh</h1>
+  <p class="lede">Two particles are joined by a massless rigid rod of length <i>ℓ</i>. Particle 2 (mass m<sub>2</sub>, at <b>C</b>) rides on a knife edge aligned with the rod, so it cannot slide sideways: <b>v<sub>2</sub> · e<sub>2</sub> = 0</b>. Particle 1 (mass m<sub>1</sub>, at <b>P</b>) is free to move in the plane. Start it spinning and watch the spin turn into forward motion.</p>
+</header>
+
+<main class="wrap bench">
+  <section class="card stage" aria-label="Animation of the sleigh">
+    <canvas id="rink" role="img" aria-label="Top view of the sleigh on the ice, with the paths of C and G"></canvas>
+    <div class="bar">
+      <button id="play" class="primary" type="button">Pause</button>
+      <button id="reset" type="button">Restart</button>
+      <label class="inline" for="speed">Speed
+        <select id="speed">
+          <option value="0.25">0.25×</option>
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="2">2×</option>
+          <option value="4">4×</option>
+        </select>
+      </label>
+      <label class="inline" for="slowmo"><input id="slowmo" type="checkbox" checked> Slow motion while not aligned</label>
+      <label class="inline" for="showV"><input id="showV" type="checkbox" checked> Velocities</label>
+      <label class="inline" for="showR"><input id="showR" type="checkbox" checked> Blade force</label>
+    </div>
+  </section>
+
+  <aside class="side">
+    <section class="card panel" aria-labelledby="h-set">
+      <h2 id="h-set">Setup</h2>
+      <div class="presets" id="presets">
+        <button type="button" data-p="0" aria-pressed="true">Spin from rest</button>
+        <button type="button" data-p="1" aria-pressed="false">Pushed backward</button>
+        <button type="button" data-p="2" aria-pressed="false">Heavy blade particle</button>
+      </div>
+      <div class="sl"><span class="lab">m<sub>1</sub> (free)</span><input id="m1" type="range" min="0.1" max="5" step="0.1"><output id="m1-o"></output></div>
+      <div class="sl"><span class="lab">m<sub>2</sub> (blade)</span><input id="m2" type="range" min="0.1" max="5" step="0.1"><output id="m2-o"></output></div>
+      <div class="sl"><span class="lab">ℓ</span><input id="l" type="range" min="0.2" max="1" step="0.05"><output id="l-o"></output></div>
+      <div class="sl"><span class="lab">u(0)</span><input id="u0" type="range" min="-1.5" max="1.5" step="0.05"><output id="u0-o"></output></div>
+      <div class="sl"><span class="lab">ω(0)</span><input id="w0" type="range" min="-6" max="6" step="0.1"><output id="w0-o"></output></div>
+      <p class="cap">G marks the mass center of the pair. Changing a value restarts the run.</p>
+    </section>
+
+    <section class="card panel" aria-labelledby="h-ph">
+      <h2 id="h-ph">Phase portrait</h2>
+      <canvas id="phase" role="img" aria-label="Trajectory in the plane of u and omega, on the ellipse of constant kinetic energy"></canvas>
+      <p class="cap">The state (u, ω) stays on the ellipse of constant kinetic energy and slides toward the stable point ● on the u axis. The hollow ○ is the unstable motion: the pair moving with P behind C.</p>
+    </section>
+
+    <section class="card panel" aria-labelledby="h-tr">
+      <h2 id="h-tr">Time traces</h2>
+      <canvas id="strips" role="img" aria-label="u and omega as functions of time over the last 20 seconds"></canvas>
+      <div class="key"><span><i style="background:var(--c-trace)"></i>u, speed of C along the rod</span><span><i style="background:var(--g-trace)"></i>ω, angular velocity</span></div>
+    </section>
+  </aside>
+</main>
+
+<section class="wrap notes">
+  <div class="card panel">
+    <h2>Equations of motion</h2>
+    <p>Let <b>e<sub>1</sub></b> point along the rod from m<sub>2</sub> (at C) to m<sub>1</sub> (at P) and <b>e<sub>2</sub></b> = <b>E<sub>z</sub></b> × <b>e<sub>1</sub></b>. Then <b>v<sub>2</sub></b> = u<b>e<sub>1</sub></b> and <b>v<sub>1</sub></b> = u<b>e<sub>1</sub></b> + ℓω<b>e<sub>2</sub></b>. The ice pushes on particle 2 with R<b>e<sub>2</sub></b>, and the rod is a two-force member, so it pulls on each particle along <b>e<sub>1</sub></b> with the tension S. The balance of linear momentum gives</p>
+    <div class="eq">
+      particle 1, along e<sub>2</sub>:&nbsp; m<sub>1</sub>(u ω + ℓ ω̇) = 0<br>
+      both particles, along e<sub>1</sub>:&nbsp; (m<sub>1</sub> + m<sub>2</sub>) u̇ = m<sub>1</sub> ℓ ω²<br>
+      particle 2, along e<sub>2</sub>:&nbsp; R = m<sub>2</sub> u ω<br>
+      particle 1, along e<sub>1</sub>:&nbsp; S = m<sub>1</sub>(ℓ ω² − u̇) = m<sub>1</sub>m<sub>2</sub>ℓ ω² / (m<sub>1</sub> + m<sub>2</sub>)<br>
+      ẋ<sub>C</sub> = u cos θ,&nbsp; ẏ<sub>C</sub> = u sin θ,&nbsp; θ̇ = ω
+    </div>
+    <p>R is perpendicular to <b>v<sub>2</sub></b> and the rod forces cancel in the power, so the kinetic energy T = ½ (m<sub>1</sub> + m<sub>2</sub>) u² + ½ m<sub>1</sub> ℓ² ω² is conserved.</p>
+  </div>
+  <div class="card panel">
+    <h2>What to watch</h2>
+    <ul>
+      <li>u̇ = m<sub>1</sub>ℓω²/(m<sub>1</sub> + m<sub>2</sub>) ≥ 0: spin can only feed forward speed. The pair ends up gliding in a straight line with P in front of C and ω → 0.</li>
+      <li>All of T moves into translation, so the final speed is u<sub>∞</sub> = √(u(0)² + m<sub>1</sub>ℓ²ω(0)²/(m<sub>1</sub> + m<sub>2</sub>)).</li>
+      <li>ω̇ = −uω/ℓ does not depend on the masses. The masses only set how fast the spin is converted into forward speed.</li>
+      <li>Pushed backward (P behind C), the motion is unstable: the pair swings around and heads off with P leading.</li>
+      <li>This is a Chaplygin sleigh with its mass center a distance a = m<sub>1</sub>ℓ/(m<sub>1</sub> + m<sub>2</sub>) ahead of the knife edge.</li>
+      <li>Energy is conserved, yet the motion settles onto a steady state: the phase portrait has an attracting point and a repelling point. A conservative system with only holonomic constraints cannot do this.</li>
+    </ul>
+  </div>
+</section>
+
+<script>
+(() => {
+  const PRESETS = [
+    { m2: 1.0, m1: 1.0, l: 0.5, u0: 0.00, w0: 3.0 },
+    { m2: 1.0, m1: 1.0, l: 0.5, u0: -1.00, w0: 0.4 },
+    { m2: 4.0, m1: 1.0, l: 0.5, u0: 0.00, w0: 3.0 },
+  ];
+  const P = { ...PRESETS[0] };
+  const ids = ["m2", "m1", "l", "u0", "w0"];
+  const units = { m2: " kg", m1: " kg", l: " m", u0: " m/s", w0: " rad/s" };
+  const $ = (id) => document.getElementById(id);
+
+  let s, t, T0, trailC, trailG, hist, playing, speed = 1;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const M = () => P.m2 + P.m1, aG = () => P.m1 * P.l / M(), Jw = () => P.m1 * P.l * P.l;
+  const uE = () => Math.sqrt(2 * T0 / M()) || 1, wE = () => Math.sqrt(2 * T0 / Jw()) || 1;
+  function energy(st) { return 0.5 * M() * st[3] * st[3] + 0.5 * Jw() * st[4] * st[4]; }
+  function deriv(st) {
+    const [, , th, u, w] = st;
+    return [u * Math.cos(th), u * Math.sin(th), w, P.m1 * P.l * w * w / M(), -u * w / P.l];
+  }
+  function rk4(st, h) {
+    const k1 = deriv(st);
+    const k2 = deriv(st.map((v, i) => v + 0.5 * h * k1[i]));
+    const k3 = deriv(st.map((v, i) => v + 0.5 * h * k2[i]));
+    const k4 = deriv(st.map((v, i) => v + h * k3[i]));
+    return st.map((v, i) => v + (h / 6) * (k1[i] + 2 * k2[i] + 2 * k3[i] + k4[i]));
+  }
+  function gPos(st) { return [st[0] + aG() * Math.cos(st[2]), st[1] + aG() * Math.sin(st[2])]; }
+  function pPos(st) { return [st[0] + P.l * Math.cos(st[2]), st[1] + P.l * Math.sin(st[2])]; }
+  function tension(st) { return P.m2 * P.m1 * P.l * st[4] * st[4] / M(); }
+  function bladeForce(st) {
+    const [, , , u, w] = st;
+    return P.m2 * u * w;
+  }
+
+  // misalignment: angle beta between vP and the rod direction e1
+  let focus = 0;
+  function beta(st) { return Math.atan2(P.l * st[4], st[3]); }
+  function targetFocus() {
+    if (!$("slowmo").checked) return 0;
+    const x = Math.min(1, Math.abs(beta(s)) / 0.35); // full slow motion above about 20 degrees
+    return x * x * (3 - 2 * x);
+  }
+  function restart() {
+    s = [0, 0, Math.PI / 2, P.u0, P.w0];
+    t = 0; T0 = energy(s); focus = targetFocus();
+    trailC = [[s[0], s[1]]]; trailG = [pPos(s)]; hist = [[0, s[3], s[4]]];
+    draw();
+  }
+
+  function syncInputs() {
+    for (const id of ids) { $(id).value = P[id]; $(id + "-o").textContent = (+P[id]).toFixed(2) + units[id]; }
+  }
+  ids.forEach((id) => $(id).addEventListener("input", (e) => {
+    P[id] = parseFloat(e.target.value);
+    $(id + "-o").textContent = P[id].toFixed(2) + units[id];
+    document.querySelectorAll("#presets button").forEach((b) => b.setAttribute("aria-pressed", "false"));
+    restart();
+  }));
+  document.querySelectorAll("#presets button").forEach((b) => b.addEventListener("click", () => {
+    Object.assign(P, PRESETS[+b.dataset.p]);
+    document.querySelectorAll("#presets button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    syncInputs(); restart();
+  }));
+  $("play").addEventListener("click", () => setPlaying(!playing));
+  $("reset").addEventListener("click", () => restart());
+  $("speed").addEventListener("change", (e) => { speed = parseFloat(e.target.value); });
+  $("showR").addEventListener("change", () => draw());
+  $("showV").addEventListener("change", () => draw());
+  $("slowmo").addEventListener("change", () => draw());
+  function setPlaying(v) { playing = v; $("play").textContent = v ? "Pause" : "Play"; }
+
+  // ---------- canvas helpers
+  const cvs = { rink: $("rink"), phase: $("phase"), strips: $("strips") };
+  function fit(c) {
+    const r = c.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+    const w = Math.max(1, Math.round(r.width * d)), h = Math.max(1, Math.round(r.height * d));
+    if (c.width !== w || c.height !== h) { c.width = w; c.height = h; }
+    const ctx = c.getContext("2d"); ctx.setTransform(d, 0, 0, d, 0, 0);
+    return [ctx, r.width, r.height];
+  }
+  let col = {};
+  function readColors() {
+    const cs = getComputedStyle(document.documentElement);
+    for (const k of ["bg", "panel", "ink", "muted", "line", "grid", "sled", "blade", "c-trace", "g-trace", "vec"]) col[k] = cs.getPropertyValue("--" + k).trim();
+  }
+  function arrow(ctx, x0, y0, x1, y1, color, lw = 2) {
+    const dx = x1 - x0, dy = y1 - y0, L = Math.hypot(dx, dy);
+    if (L < 3) return;
+    const ux = dx / L, uy = dy / L, hl = Math.min(10, 0.4 * L + 4);
+    ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = lw; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1 - ux * hl * 0.8, y1 - uy * hl * 0.8); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(x1, y1);
+    ctx.lineTo(x1 - ux * hl - uy * hl * 0.45, y1 - uy * hl + ux * hl * 0.45);
+    ctx.lineTo(x1 - ux * hl + uy * hl * 0.45, y1 - uy * hl - ux * hl * 0.45);
+    ctx.closePath(); ctx.fill();
+  }
+  const MONO = '12px "IBM Plex Mono", ui-monospace, Menlo, monospace';
+
+  // ---------- rink
+  function drawRink() {
+    const [ctx, W, H] = fit(cvs.rink);
+    ctx.fillStyle = col.panel; ctx.fillRect(0, 0, W, H);
+    const sc = (Math.min(W, H) / 3.0) * (1 + 0.6 * focus); // px per metre, zoomed in while not aligned
+    const [gx, gy] = gPos(s);
+    const camX = gx, camY = gy, cx = W / 2, cy = H / 2;
+    const X = (x) => cx + (x - camX) * sc, Y = (y) => cy - (y - camY) * sc;
+
+    // grid, 0.5 m
+    ctx.lineWidth = 1;
+    const step = 0.5;
+    const x0 = Math.floor((camX - W / 2 / sc) / step) * step, x1 = camX + W / 2 / sc;
+    const y0 = Math.floor((camY - H / 2 / sc) / step) * step, y1 = camY + H / 2 / sc;
+    for (let x = x0; x <= x1; x += step) { ctx.strokeStyle = Math.abs(Math.round(x) - x) < 1e-6 ? col.line : col.grid; ctx.beginPath(); ctx.moveTo(X(x), 0); ctx.lineTo(X(x), H); ctx.stroke(); }
+    for (let y = y0; y <= y1; y += step) { ctx.strokeStyle = Math.abs(Math.round(y) - y) < 1e-6 ? col.line : col.grid; ctx.beginPath(); ctx.moveTo(0, Y(y)); ctx.lineTo(W, Y(y)); ctx.stroke(); }
+
+    // trails
+    const path = (pts, color, dash) => {
+      ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.setLineDash(dash); ctx.lineJoin = "round";
+      ctx.beginPath(); pts.forEach((p, i) => (i ? ctx.lineTo(X(p[0]), Y(p[1])) : ctx.moveTo(X(p[0]), Y(p[1])))); ctx.stroke(); ctx.setLineDash([]);
+    };
+    path(trailG, col["g-trace"], [6, 5]);
+    path(trailC, col["c-trace"], []);
+
+    // rod, knife edge at C, particles
+    const th = s[2], Cx = X(s[0]), Cy = Y(s[1]);
+    const [px, py] = pPos(s), Px = X(px), Py = Y(py);
+    ctx.strokeStyle = col.ink; ctx.lineWidth = 3; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(Cx, Cy); ctx.lineTo(Px, Py); ctx.stroke();
+    ctx.save(); ctx.translate(Cx, Cy); ctx.rotate(-th);
+    ctx.strokeStyle = col.blade; ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.moveTo(-0.14 * sc, 0); ctx.lineTo(0.14 * sc, 0); ctx.stroke();
+    ctx.lineWidth = 1.2;
+    for (let q = -0.12; q <= 0.121; q += 0.04) { ctx.beginPath(); ctx.moveTo(q * sc, 4); ctx.lineTo(q * sc - 5, 10); ctx.stroke(); }
+    ctx.restore();
+    const mMax = Math.max(P.m2, P.m1), rad = (m) => 6 + 8 * Math.sqrt(m / mMax);
+    for (const [x, y, m, c] of [[Cx, Cy, P.m2, col["c-trace"]], [Px, Py, P.m1, col["g-trace"]]]) {
+      ctx.fillStyle = c; ctx.strokeStyle = col.panel; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(x, y, rad(m), 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
+    }
+
+    // blade force R e2 at C (scaled 0.15 m per N)
+    if ($("showR").checked) {
+      const R = bladeForce(s), e2x = -Math.sin(th), e2y = Math.cos(th), L = 0.15 * R;
+      arrow(ctx, Cx, Cy, X(s[0] + L * e2x), Y(s[1] + L * e2y), col.muted, 2);
+      if (Math.abs(L) * sc > 14) { ctx.fillStyle = col.muted; ctx.font = MONO; ctx.fillText("R", X(s[0] + L * e2x) + 6, Y(s[1] + L * e2y) - 4); }
+    }
+    // velocities of the particles (0.4 m per m/s): vC = u e1, vP = u e1 + l w e2
+    if ($("showV").checked) {
+      const k = 0.4, c1 = Math.cos(th), s1 = Math.sin(th);
+      const vC = [s[3] * c1, s[3] * s1];
+      const vP = [s[3] * c1 - P.l * s[4] * s1, s[3] * s1 + P.l * s[4] * c1];
+      for (const [x0, y0, v, c, name] of [[s[0], s[1], vC, col["c-trace"], "v₂"], [px, py, vP, col["g-trace"], "v₁"]]) {
+        const tx = X(x0 + k * v[0]), ty = Y(y0 + k * v[1]);
+        arrow(ctx, X(x0), Y(y0), tx, ty, c, 2.5);
+        if (Math.hypot(v[0], v[1]) * k * sc > 14) { ctx.fillStyle = col.ink; ctx.font = MONO; ctx.fillText(name, tx + 6, ty + 4); }
+      }
+    }
+
+    // mass-center symbol at G
+    const Gx = X(gx), Gy = Y(gy), r = 6;
+    ctx.fillStyle = col.panel; ctx.beginPath(); ctx.arc(Gx, Gy, r, 0, 2 * Math.PI); ctx.fill();
+    ctx.fillStyle = col.ink;
+    for (const a0 of [0, Math.PI]) { ctx.beginPath(); ctx.moveTo(Gx, Gy); ctx.arc(Gx, Gy, r, a0 - th, a0 - th + Math.PI / 2); ctx.closePath(); ctx.fill(); }
+    ctx.strokeStyle = col.ink; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(Gx, Gy, r, 0, 2 * Math.PI); ctx.stroke();
+
+    // spin arrow around G
+    const w = s[4], wEv = wE();
+    if (Math.abs(w) > 0.03) {
+      const rr = 22, span = 0.35 * Math.PI + 1.2 * Math.PI * Math.min(1, Math.abs(w) / wEv);
+      const st = -th + Math.PI * 0.75, ccw = w > 0, en = ccw ? st - span : st + span;
+      ctx.strokeStyle = col.vec; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(Gx, Gy, rr, st, en, ccw); ctx.stroke();
+      const ex = Gx + rr * Math.cos(en), ey = Gy + rr * Math.sin(en);
+      const dx = ccw ? Math.sin(en) : -Math.sin(en), dy = ccw ? -Math.cos(en) : Math.cos(en);
+      arrow(ctx, ex - dx * 8, ey - dy * 8, ex + dx * 2, ey + dy * 2, col.vec, 2);
+    }
+
+    // labels
+    ctx.font = '600 13px "IBM Plex Sans", Arial, sans-serif'; ctx.fillStyle = col.ink;
+    const e2x = -Math.sin(th), e2y = Math.cos(th);
+    ctx.fillText("m₂", X(s[0] - 0.14 * e2x) - 4, Y(s[1] - 0.14 * e2y) + 5);
+    ctx.fillText("m₁", X(px - 0.14 * e2x) - 4, Y(py - 0.14 * e2y) + 5);
+    ctx.fillText("G", X(gx + 0.1 * e2x) - 4, Y(gy + 0.1 * e2y) + 5);
+
+    // readouts
+    ctx.font = MONO; ctx.fillStyle = col.muted;
+    const lines = [
+      `t  = ${t.toFixed(2)} s`,
+      `u  = ${s[3].toFixed(3)} m/s`,
+      `|v₂| = ${Math.abs(s[3]).toFixed(3)} m/s   |v₁| = ${Math.hypot(s[3], P.l * s[4]).toFixed(3)} m/s`,
+      `ω  = ${s[4].toFixed(3)} rad/s`,
+      `R  = ${bladeForce(s).toFixed(3)} N   S = ${tension(s).toFixed(3)} N`,
+      `T  = ${energy(s).toFixed(4)} J  (T₀ = ${T0.toFixed(4)})`,
+    ];
+    lines.forEach((l, i) => ctx.fillText(l, 12, 20 + 16 * i));
+
+    // slow-motion badge
+    if (focus > 0.05) {
+      const label = `slow motion ${(speed * (1 - 0.85 * focus)).toFixed(2)}×   β = ${(beta(s) * 180 / Math.PI).toFixed(0)}°`;
+      ctx.font = '600 12px "IBM Plex Mono", ui-monospace, monospace';
+      const tw = ctx.measureText(label).width + 16;
+      ctx.globalAlpha = Math.min(1, focus * 1.5);
+      ctx.fillStyle = col.vec; ctx.beginPath(); ctx.roundRect ? ctx.roundRect(W - tw - 10, 10, tw, 24, 12) : ctx.rect(W - tw - 10, 10, tw, 24); ctx.fill();
+      ctx.fillStyle = col.panel; ctx.fillText(label, W - tw - 2, 26); ctx.globalAlpha = 1;
+      ctx.font = MONO;
+    }
+    // scale bar
+    ctx.strokeStyle = col.ink; ctx.lineWidth = 2; ctx.beginPath();
+    ctx.moveTo(12, H - 14); ctx.lineTo(12 + sc * 0.5, H - 14); ctx.moveTo(12, H - 19); ctx.lineTo(12, H - 9); ctx.moveTo(12 + sc * 0.5, H - 19); ctx.lineTo(12 + sc * 0.5, H - 9); ctx.stroke();
+    ctx.fillStyle = col.muted; ctx.fillText("0.5 m", 18 + sc * 0.5, H - 10);
+  }
+
+  // ---------- phase portrait
+  function drawPhase() {
+    const [ctx, W, H] = fit(cvs.phase);
+    ctx.fillStyle = col.panel; ctx.fillRect(0, 0, W, H);
+    const uEv = uE(), wEv = wE();
+    const pl = 36, pr = 22, pt = 16, pb = 26;
+    const cx = pl + (W - pl - pr) / 2, cy = pt + (H - pt - pb) / 2;
+    const hx = (W - pl - pr) / 2 / 1.25, hy = (H - pt - pb) / 2 / 1.25;
+    const X = (u) => cx + (u / uEv) * hx, Y = (w) => cy - (w / wEv) * hy;
+    ctx.strokeStyle = col.line; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(pl, cy); ctx.lineTo(W - pr, cy); ctx.moveTo(cx, pt); ctx.lineTo(cx, H - pb); ctx.stroke();
+    ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.ellipse(cx, cy, hx, hy, 0, 0, 2 * Math.PI); ctx.stroke(); ctx.setLineDash([]);
+    ctx.font = MONO; ctx.fillStyle = col.muted;
+    ctx.fillText("u", W - pr + 6, cy + 4); ctx.fillText("ω", cx + 6, pt + 4);
+    ctx.textAlign = "center";
+    ctx.fillText(uEv.toFixed(2), X(uEv), cy + 16); ctx.fillText((-uEv).toFixed(2), X(-uEv), cy + 16);
+    ctx.textAlign = "right";
+    ctx.fillText(wEv.toFixed(2), cx - 6, Y(wEv) + 4); ctx.fillText((-wEv).toFixed(2), cx - 6, Y(-wEv) + 4);
+    ctx.textAlign = "left";
+    if (T0 > 0) {
+      const stableU = uEv;
+      ctx.fillStyle = col.ink; ctx.beginPath(); ctx.arc(X(stableU), cy, 5, 0, 2 * Math.PI); ctx.fill();
+      ctx.fillStyle = col.panel; ctx.strokeStyle = col.ink; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(X(-stableU), cy, 5, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
+    }
+    ctx.strokeStyle = col.sled; ctx.lineWidth = 2; ctx.beginPath();
+    hist.forEach((h, i) => (i ? ctx.lineTo(X(h[1]), Y(h[2])) : ctx.moveTo(X(h[1]), Y(h[2])))); ctx.stroke();
+    ctx.fillStyle = col.vec; ctx.strokeStyle = col.panel; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.arc(X(s[3]), Y(s[4]), 5, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
+  }
+
+  // ---------- strip charts
+  let hoverX = null;
+  cvs.strips.addEventListener("pointermove", (e) => { hoverX = e.offsetX; if (!playing) draw(); });
+  cvs.strips.addEventListener("pointerleave", () => { hoverX = null; if (!playing) draw(); });
+  const WIN = 20;
+  function drawStrips() {
+    const [ctx, W, H] = fit(cvs.strips);
+    ctx.fillStyle = col.panel; ctx.fillRect(0, 0, W, H);
+    const pl = 48, pr = 10, gap = 18, pt = 8, pb = 22;
+    const ph = (H - pt - pb - gap) / 2;
+    const tEnd = Math.max(t, WIN), tStart = tEnd - WIN;
+    const X = (tt) => pl + ((tt - tStart) / WIN) * (W - pl - pr);
+    const uEv = uE(), wEv = wE();
+    const panels = [
+      { idx: 1, lim: uEv, color: col["c-trace"], name: "u", unit: "m/s", top: pt },
+      { idx: 2, lim: wEv, color: col["g-trace"], name: "ω", unit: "rad/s", top: pt + ph + gap },
+    ];
+    ctx.font = MONO;
+    for (const p of panels) {
+      const Y = (v) => p.top + ph / 2 - (v / (p.lim * 1.1)) * (ph / 2);
+      ctx.strokeStyle = col.grid; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(pl, Y(p.lim)); ctx.lineTo(W - pr, Y(p.lim)); ctx.moveTo(pl, Y(-p.lim)); ctx.lineTo(W - pr, Y(-p.lim)); ctx.stroke();
+      ctx.strokeStyle = col.line; ctx.beginPath(); ctx.moveTo(pl, Y(0)); ctx.lineTo(W - pr, Y(0)); ctx.stroke();
+      ctx.fillStyle = col.muted; ctx.textAlign = "right";
+      ctx.fillText(p.lim.toFixed(2), pl - 6, Y(p.lim) + 4); ctx.fillText("0", pl - 6, Y(0) + 4); ctx.fillText((-p.lim).toFixed(2), pl - 6, Y(-p.lim) + 4);
+      ctx.textAlign = "left"; ctx.fillStyle = col.ink; ctx.fillText(`${p.name} (${p.unit})`, pl + 6, p.top + 12);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 2; ctx.lineJoin = "round"; ctx.beginPath();
+      let first = true;
+      for (const h of hist) { if (h[0] < tStart) continue; const x = X(h[0]), y = Y(h[p.idx]); first ? ctx.moveTo(x, y) : ctx.lineTo(x, y); first = false; }
+      ctx.stroke();
+    }
+    ctx.fillStyle = col.muted; ctx.textAlign = "center";
+    for (let k = Math.ceil(tStart / 5) * 5; k <= tEnd + 1e-9; k += 5) ctx.fillText(`${k}`, X(k), H - 6);
+    ctx.textAlign = "right"; ctx.fillText("t (s)", W - pr, H - 6); ctx.textAlign = "left";
+    if (hoverX !== null && hoverX >= pl && hoverX <= W - pr && hist.length) {
+      const tt = tStart + ((hoverX - pl) / (W - pl - pr)) * WIN;
+      let best = hist[0];
+      for (const h of hist) if (Math.abs(h[0] - tt) < Math.abs(best[0] - tt)) best = h;
+      if (best[0] >= tStart) {
+        const x = X(best[0]);
+        ctx.strokeStyle = col.muted; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, pt); ctx.lineTo(x, H - pb); ctx.stroke();
+        const label = `t ${best[0].toFixed(2)}  u ${best[1].toFixed(3)}  ω ${best[2].toFixed(3)}`;
+        const tw = ctx.measureText(label).width + 12, bx = Math.min(Math.max(x - tw / 2, 0), W - tw);
+        ctx.fillStyle = col.bg; ctx.strokeStyle = col.line; ctx.beginPath(); ctx.rect(bx, H - pb - 22, tw, 18); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = col.ink; ctx.fillText(label, bx + 6, H - pb - 9);
+      }
+    }
+  }
+
+  function draw() { readColors(); drawRink(); drawPhase(); drawStrips(); }
+
+  // ---------- loop
+  let last = null;
+  const H_STEP = 1 / 400;
+  function frame(now) {
+    if (last === null) last = now;
+    const dt = Math.min((now - last) / 1000, 1 / 20); last = now;
+    if (playing) {
+      focus += (targetFocus() - focus) * Math.min(1, dt * 3);
+      let rem = dt * speed * (1 - 0.85 * focus);
+      while (rem > 1e-12) { const h = Math.min(H_STEP, rem); s = rk4(s, h); t += h; rem -= h; }
+      trailC.push([s[0], s[1]]); trailG.push(pPos(s)); hist.push([t, s[3], s[4]]);
+      if (trailC.length > 6000) { trailC.shift(); trailG.shift(); }
+      while (hist.length && hist[0][0] < t - 60) hist.shift();
+      draw();
+    }
+    requestAnimationFrame(frame);
+  }
+
+  syncInputs(); restart(); setPlaying(!reduce);
+  const ro = new ResizeObserver(() => draw());
+  [document.body, cvs.rink, cvs.phase, cvs.strips].forEach((el) => ro.observe(el));
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+  new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  document.fonts && document.fonts.ready.then(draw);
+  requestAnimationFrame(frame);
+})();
+</script>
+
+</body>
+</html>

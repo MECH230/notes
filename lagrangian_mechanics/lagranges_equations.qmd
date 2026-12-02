@@ -81,6 +81,12 @@ Question: Consider the system in the previous question where $m_2$ is subject to
 
 :::
 
+The animation below shows the system of the previous question: $m_2$ rides on a knife edge, so ${\bf v}_2\cdot{\bf e}_2=0$, while $m_1$ is free to move in the plane. In the animation, ${\bf e}_1$ points from $m_2$ to $m_1$. Start it spinning and watch the spin turn into forward motion. The animation slows down while ${\bf v}_1$ is not aligned with the rod. This system is a version of the Chaplygin sleigh. You can also open the animation in [its own page](../animations/chaplygin_sleigh.html).
+
+```{=html}
+<iframe src="../animations/chaplygin_sleigh.html" title="Chaplygin sleigh animation" loading="lazy" style="width:100%; height:1100px; border:1px solid #d5dde3; border-radius:8px;"></iframe>
+```
+
 Frobenius' integrability criteria may be used to determine definitely if a constraint or a system of constraints is holonomic or not. The criterion is beyond the scope of the class. Here, we restrict our attention to holonomic constraints.
 
 ## Lagrange's Prescription on Constraints
