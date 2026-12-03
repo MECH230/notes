@@ -24,6 +24,129 @@ For a massless inextensible string, the tension is the same at all points along 
 
 For a frictionless massless pulley, the tension in the string on either side of the pulley is the same. 
 
+## Quiz: Check Your Understanding
+
+*Gravity acts vertically down; all problems are set up in the vertical plane.*
+
+::: {.content-visible when-format="html"}
+Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers are saved.
+:::
+
+::::: {.quiz-question qid="fbd-q1" answer="b"}
+**1.** How many unknown reaction components act on the beam?
+
+![](../figures/free_body_diagrams/quiz/p1.png){width=55%}
+
+a. 2
+b. 3
+c. 4
+d. 5
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The pin at $O$ gives two components, $O_x$ and $O_y$; the roller gives one normal force.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="fbd-q2" answer="c"}
+**2.** What does the fixed support at $O$ exert on the beam?
+
+![](../figures/free_body_diagrams/quiz/p2.png){width=55%}
+
+a. A force only
+b. A moment only
+c. A force and a moment
+d. Nothing
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+A fixed support prevents both translation and rotation, so it exerts a force and a moment.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="fbd-q3" answer="b"}
+**3.** The roller at $B$ pushes on the beam in which direction?
+
+![](../figures/free_body_diagrams/quiz/p3.png){width=40%}
+
+a. Vertically
+b. Horizontally
+c. Along the beam
+d. Any direction
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+A roller pushes normal to the surface it rolls on, here the vertical wall.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="fbd-q4" answer="c"}
+**4.** The cable at $B$ pulls on the beam
+
+![](../figures/free_body_diagrams/quiz/p5.png){width=50%}
+
+a. straight up.
+b. along the beam, toward $A$.
+c. along the cable, toward the wall anchor.
+d. along the cable, away from the wall anchor.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+A cable can only pull, and only along its own length.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="fbd-q5" answer="c"}
+**5.** How many forces act on disk $A$? The surfaces are smooth.
+
+![](../figures/free_body_diagrams/quiz/p6.png){width=40%}
+
+a. 2
+b. 3
+c. 4
+d. 5
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The weight, the normal force from the left wall, the normal force from the incline, and the contact force from disk $B$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="fbd-q6" answer="a"}
+**6.** One rope runs from $B$ over the pulley at $D$ down to the bar. How do the tensions in the two rope segments compare?
+
+![](../figures/free_body_diagrams/quiz/p8.png){width=45%}
+
+a. They are equal.
+b. They are in the ratio $2:1$.
+c. They are in the ratio $1:2$.
+d. It is impossible to tell.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+For a massless rope over a frictionless massless pulley, the tension is the same on both sides.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="fbd-q7" answer="a"}
+**7.** True or false: if a support prevents rotation about an axis, it exerts a moment about that axis.
+
+a. True
+b. False
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+This is the general rule: a constrained translation gives a constraint force, and a constrained rotation gives a constraint moment.
+:::
+::::
+:::::
+
 ## Exercises
 
 *The following problems are from Set 00 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.*

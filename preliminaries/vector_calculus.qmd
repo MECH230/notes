@@ -296,6 +296,220 @@ Referring to the above triangle with interior angles $A$, $B$, and $C$ and with 
     c^2 &= a^2 + b^2 - 2ab\cos(C).
 \end{align}
 
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers are saved.
+:::
+
+::::: {.quiz-question qid="vectors-q1" answer="b"}
+**1.** What is $\|3{\bf E}_x + 4{\bf E}_y\|$?
+
+a. 7
+b. 5
+c. 25
+d. 1
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$\sqrt{3^2+4^2} = 5$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q2" answer="a"}
+**2.** What is $\|2{\bf E}_x - {\bf E}_y + 2{\bf E}_z\|$?
+
+a. 3
+b. 5
+c. 9
+d. $\sqrt{5}$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$\sqrt{4+1+4} = 3$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q3" answer="b"}
+**3.** Given ${\bf a} = {\bf E}_x + 2{\bf E}_y + 3{\bf E}_z$ and ${\bf b} = 4{\bf E}_x - 5{\bf E}_y + 6{\bf E}_z$, what is ${\bf a}\cdot{\bf b}$?
+
+a. 32
+b. 12
+c. $-12$
+d. $4{\bf E}_x - 10{\bf E}_y + 18{\bf E}_z$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$4 - 10 + 18 = 12$. A dot product is a scalar.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q4" answer="c"}
+**4.** $\|{\bf a}\| = 2$, $\|{\bf b}\| = 3$, and the angle between them is $60^\circ$. What is ${\bf a}\cdot{\bf b}$?
+
+a. 6
+b. $3\sqrt{3}$
+c. 3
+d. 0
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$(2)(3)\cos 60^\circ = 3$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q5" answer="b"}
+**5.** What is ${\bf E}_y\times{\bf E}_x$?
+
+a. ${\bf E}_z$
+b. $-{\bf E}_z$
+c. $0$
+d. $1$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf E}_x\times{\bf E}_y = {\bf E}_z$, and swapping the order flips the sign.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q6" answer="a"}
+**6.** Given ${\bf a} = {\bf E}_x + 2{\bf E}_y$ and ${\bf b} = 3{\bf E}_z$, what is ${\bf a}\times{\bf b}$?
+
+a. $6{\bf E}_x - 3{\bf E}_y$
+b. $-6{\bf E}_x + 3{\bf E}_y$
+c. $3{\bf E}_x + 6{\bf E}_y$
+d. ${\bf 0}$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf E}_x\times 3{\bf E}_z = -3{\bf E}_y$ and $2{\bf E}_y\times 3{\bf E}_z = 6{\bf E}_x$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q7" answer="c"}
+**7.** $\|{\bf a}\| = 4$, $\|{\bf b}\| = 5$, and the angle between them is $30^\circ$. What is $\|{\bf a}\times{\bf b}\|$?
+
+a. 20
+b. $10\sqrt{3}$
+c. 10
+d. 5
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$(4)(5)\sin 30^\circ = 10$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q8" answer="b"}
+**8.** True or false: ${\bf a}\times{\bf b} = {\bf b}\times{\bf a}$.
+
+a. True
+b. False
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf a}\times{\bf b} = -{\bf b}\times{\bf a}$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q9" answer="b"}
+**9.** What is the unit vector in the direction of $3{\bf E}_x - 4{\bf E}_y$?
+
+a. $3{\bf E}_x - 4{\bf E}_y$
+b. $0.6{\bf E}_x - 0.8{\bf E}_y$
+c. $0.6{\bf E}_x + 0.8{\bf E}_y$
+d. $(3{\bf E}_x - 4{\bf E}_y)/25$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Divide the vector by its magnitude, 5.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q10" answer="a"}
+**10.** Given ${\bf F} = 6{\bf E}_x + 8{\bf E}_y$ N and ${\bf n} = 0.6{\bf E}_x + 0.8{\bf E}_y$, what is the component of ${\bf F}$ along ${\bf n}$?
+
+a. 10 N
+b. 14 N
+c. 6 N
+d. 0 N
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf F}\cdot{\bf n} = 3.6 + 6.4 = 10$ N.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q11" answer="c"}
+**11.** Two chords pull on a hook, each with a tension of 100 N, and they are $60^\circ$ apart. What is the magnitude of the resultant force?
+
+a. 200 N
+b. 100 N
+c. 173 N
+d. 141 N
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+By the parallelogram law, $2(100)\cos 30^\circ \approx 173$ N.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q12" answer="b"}
+**12.** A cable runs from $B = (4, 3, 0)$ m to the anchor $A = (0, 0, 12)$ m with a tension of 130 N. What force does the cable exert on $B$?
+
+a. $40{\bf E}_x + 30{\bf E}_y - 120{\bf E}_z$ N
+b. $-40{\bf E}_x - 30{\bf E}_y + 120{\bf E}_z$ N
+c. $-4{\bf E}_x - 3{\bf E}_y + 12{\bf E}_z$ N
+d. $130{\bf E}_z$ N
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf r}_A - {\bf r}_B = -4{\bf E}_x - 3{\bf E}_y + 12{\bf E}_z$ has length 13 m. The cable pulls $B$ toward $A$, so ${\bf T} = 130\,({\bf r}_A - {\bf r}_B)/13$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q13" answer="c"}
+**13.** What is $\dfrac{d{\bf E}_x}{dt}$?
+
+a. ${\bf E}_y$
+b. $\dot\theta\,{\bf E}_y$
+c. ${\bf 0}$
+d. $1$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The Cartesian basis is fixed.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="vectors-q14" answer="c"}
+**14.** $\|{\bf u}(t)\|$ is constant. What is ${\bf u}\cdot\dfrac{d{\bf u}}{dt}$?
+
+a. $\|{\bf u}\|^2$
+b. 1
+c. 0
+d. It depends.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$\dfrac{d}{dt}({\bf u}\cdot{\bf u}) = 2\,{\bf u}\cdot\dfrac{d{\bf u}}{dt} = 0$, so ${\bf u}$ and its rate of change are perpendicular.
+:::
+::::
+:::::
+
 ## Exercises
 
 *The following problems are from Set 01 – Vector Calculus.*

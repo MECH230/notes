@@ -451,6 +451,119 @@ The position, velocity, acceleration of the particle are
 {{< video https://youtu.be/pj7kitk0VcI title="Animating the motion of a pendulum in Python" >}}
 
 
+## Quiz: Check Your Understanding
+
+Recall that $\{{\bf e}_r, {\bf e}_\theta\}$ is $\{{\bf E}_x, {\bf E}_y\}$ rotated by the angle $\theta$ about ${\bf E}_z$.
+
+::: {.content-visible when-format="html"}
+Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers are saved.
+:::
+
+::::: {.quiz-question qid="polar-q1" answer="a"}
+**1.** Given ${\bf u} = 3{\bf e}_r + 4{\bf e}_\theta$, what is $\|{\bf u}\|$?
+
+a. 5
+b. 7
+c. It depends on $\theta$.
+d. 25
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$\{{\bf e}_r, {\bf e}_\theta\}$ is orthonormal, so $\|{\bf u}\| = \sqrt{3^2+4^2}$ for any $\theta$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="polar-q2" answer="b"}
+**2.** What is ${\bf e}_r\cdot{\bf E}_x$?
+
+a. $\sin\theta$
+b. $\cos\theta$
+c. 1
+d. 0
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf e}_r = \cos\theta\,{\bf E}_x + \sin\theta\,{\bf E}_y$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="polar-q3" answer="a"}
+**3.** What is ${\bf e}_r\times{\bf e}_\theta$?
+
+a. ${\bf E}_z$
+b. $-{\bf E}_z$
+c. ${\bf 0}$
+d. ${\bf e}_r$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$\{{\bf e}_r, {\bf e}_\theta, {\bf E}_z\}$ is a right-handed basis, just like $\{{\bf E}_x, {\bf E}_y, {\bf E}_z\}$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="polar-q4" answer="c"}
+**4.** For $\theta = 60^\circ$, what is $\|3{\bf E}_x + 4{\bf e}_r\|$? Careful: the vector mixes two bases.
+
+a. 5
+b. 7
+c. $\sqrt{37} \approx 6.08$
+d. 6
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf e}_r = \tfrac12{\bf E}_x + \tfrac{\sqrt3}{2}{\bf E}_y$, so the vector is $5{\bf E}_x + 2\sqrt3\,{\bf E}_y$, with magnitude $\sqrt{25+12} = \sqrt{37}$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="polar-q5" answer="b"}
+**5.** What is $\dfrac{d{\bf e}_r}{dt}$?
+
+a. ${\bf 0}$
+b. $\dot\theta\,{\bf e}_\theta$
+c. $-\dot\theta\,{\bf e}_\theta$
+d. $\dot\theta\,{\bf e}_r$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Differentiate ${\bf e}_r = \cos\theta\,{\bf E}_x + \sin\theta\,{\bf E}_y$: $\dot\theta(-\sin\theta\,{\bf E}_x + \cos\theta\,{\bf E}_y) = \dot\theta\,{\bf e}_\theta$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="polar-q6" answer="b"}
+**6.** What is $\dfrac{d{\bf e}_\theta}{dt}$?
+
+a. $\dot\theta\,{\bf e}_r$
+b. $-\dot\theta\,{\bf e}_r$
+c. $\dot\theta\,{\bf e}_\theta$
+d. ${\bf 0}$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Differentiate ${\bf e}_\theta = -\sin\theta\,{\bf E}_x + \cos\theta\,{\bf E}_y$: $-\dot\theta(\cos\theta\,{\bf E}_x + \sin\theta\,{\bf E}_y) = -\dot\theta\,{\bf e}_r$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="polar-q7" answer="b"}
+**7.** ${\bf r} = r\,{\bf e}_r$, where $r$ and $\theta$ both change in time. What is $\dfrac{d{\bf r}}{dt}$?
+
+a. $\dot r\,{\bf e}_r$
+b. $\dot r\,{\bf e}_r + r\dot\theta\,{\bf e}_\theta$
+c. $\dot r\,{\bf e}_r - r\dot\theta\,{\bf e}_\theta$
+d. $r\dot\theta\,{\bf e}_\theta$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+By the product rule, $\dot r\,{\bf e}_r + r\,\dfrac{d{\bf e}_r}{dt}$, and $\dfrac{d{\bf e}_r}{dt} = \dot\theta\,{\bf e}_\theta$.
+:::
+::::
+:::::
+
 ## Exercises
 
 In both the following problems, set up a cylindrical polar coordinate system whose origin is taken to be at the vertex of the cone.
