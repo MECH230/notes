@@ -580,7 +580,8 @@ window.Quarto = {
   <li><a href="#cylindrical-polar-coordinates" id="toc-cylindrical-polar-coordinates" class="nav-link" data-scroll-target="#cylindrical-polar-coordinates"><span class="header-section-number">9.5</span> Cylindrical-Polar Coordinates</a></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">9.6</span> Summary</a></li>
   <li><a href="#lecture-videos" id="toc-lecture-videos" class="nav-link" data-scroll-target="#lecture-videos"><span class="header-section-number">9.7</span> Lecture Videos</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">9.8</span> Exercises</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">9.8</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">9.9</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -1038,8 +1039,97 @@ N_\theta{\bf e}_\theta+N_z{\bf E}_z - mg{\bf E}_z &amp;= m\lp\ddot{r}-r\omega^2\
 <h2 data-number="9.7" class="anchored" data-anchor-id="lecture-videos"><span class="header-section-number">9.7</span> Lecture Videos</h2>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/pj7kitk0VcI" title="Animating the motion of a pendulum in Python" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 </section>
-<section id="exercises" class="level2" data-number="9.8">
-<h2 data-number="9.8" class="anchored" data-anchor-id="exercises"><span class="header-section-number">9.8</span> Exercises</h2>
+<section id="quiz-check-your-understanding" class="level2" data-number="9.8">
+<h2 data-number="9.8" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">9.8</span> Quiz: Check Your Understanding</h2>
+<p>Recall that <span class="math inline">\(\{{\bf e}_r, {\bf e}_\theta\}\)</span> is <span class="math inline">\(\{{\bf E}_x, {\bf E}_y\}\)</span> rotated by the angle <span class="math inline">\(\theta\)</span> about <span class="math inline">\({\bf E}_z\)</span>.</p>
+<p>Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers are saved.</p>
+<div class="quiz-question" data-qid="polar-q1" data-answer="a">
+<p><strong>1.</strong> Given <span class="math inline">\({\bf u} = 3{\bf e}_r + 4{\bf e}_\theta\)</span>, what is <span class="math inline">\(\|{\bf u}\|\)</span>?</p>
+<ol type="a">
+<li>5</li>
+<li>7</li>
+<li>It depends on <span class="math inline">\(\theta\)</span>.</li>
+<li>25</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(\{{\bf e}_r, {\bf e}_\theta\}\)</span> is orthonormal, so <span class="math inline">\(\|{\bf u}\| = \sqrt{3^2+4^2}\)</span> for any <span class="math inline">\(\theta\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="polar-q2" data-answer="b">
+<p><strong>2.</strong> What is <span class="math inline">\({\bf e}_r\cdot{\bf E}_x\)</span>?</p>
+<ol type="a">
+<li><span class="math inline">\(\sin\theta\)</span></li>
+<li><span class="math inline">\(\cos\theta\)</span></li>
+<li>1</li>
+<li>0</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\({\bf e}_r = \cos\theta\,{\bf E}_x + \sin\theta\,{\bf E}_y\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="polar-q3" data-answer="a">
+<p><strong>3.</strong> What is <span class="math inline">\({\bf e}_r\times{\bf e}_\theta\)</span>?</p>
+<ol type="a">
+<li><span class="math inline">\({\bf E}_z\)</span></li>
+<li><span class="math inline">\(-{\bf E}_z\)</span></li>
+<li><span class="math inline">\({\bf 0}\)</span></li>
+<li><span class="math inline">\({\bf e}_r\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(\{{\bf e}_r, {\bf e}_\theta, {\bf E}_z\}\)</span> is a right-handed basis, just like <span class="math inline">\(\{{\bf E}_x, {\bf E}_y, {\bf E}_z\}\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="polar-q4" data-answer="c">
+<p><strong>4.</strong> For <span class="math inline">\(\theta = 60^\circ\)</span>, what is <span class="math inline">\(\|3{\bf E}_x + 4{\bf e}_r\|\)</span>? Careful: the vector mixes two bases.</p>
+<ol type="a">
+<li>5</li>
+<li>7</li>
+<li><span class="math inline">\(\sqrt{37} \approx 6.08\)</span></li>
+<li>6</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\({\bf e}_r = \tfrac12{\bf E}_x + \tfrac{\sqrt3}{2}{\bf E}_y\)</span>, so the vector is <span class="math inline">\(5{\bf E}_x + 2\sqrt3\,{\bf E}_y\)</span>, with magnitude <span class="math inline">\(\sqrt{25+12} = \sqrt{37}\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="polar-q5" data-answer="b">
+<p><strong>5.</strong> What is <span class="math inline">\(\dfrac{d{\bf e}_r}{dt}\)</span>?</p>
+<ol type="a">
+<li><span class="math inline">\({\bf 0}\)</span></li>
+<li><span class="math inline">\(\dot\theta\,{\bf e}_\theta\)</span></li>
+<li><span class="math inline">\(-\dot\theta\,{\bf e}_\theta\)</span></li>
+<li><span class="math inline">\(\dot\theta\,{\bf e}_r\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>Differentiate <span class="math inline">\({\bf e}_r = \cos\theta\,{\bf E}_x + \sin\theta\,{\bf E}_y\)</span>: <span class="math inline">\(\dot\theta(-\sin\theta\,{\bf E}_x + \cos\theta\,{\bf E}_y) = \dot\theta\,{\bf e}_\theta\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="polar-q6" data-answer="b">
+<p><strong>6.</strong> What is <span class="math inline">\(\dfrac{d{\bf e}_\theta}{dt}\)</span>?</p>
+<ol type="a">
+<li><span class="math inline">\(\dot\theta\,{\bf e}_r\)</span></li>
+<li><span class="math inline">\(-\dot\theta\,{\bf e}_r\)</span></li>
+<li><span class="math inline">\(\dot\theta\,{\bf e}_\theta\)</span></li>
+<li><span class="math inline">\({\bf 0}\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>Differentiate <span class="math inline">\({\bf e}_\theta = -\sin\theta\,{\bf E}_x + \cos\theta\,{\bf E}_y\)</span>: <span class="math inline">\(-\dot\theta(\cos\theta\,{\bf E}_x + \sin\theta\,{\bf E}_y) = -\dot\theta\,{\bf e}_r\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="polar-q7" data-answer="b">
+<p><strong>7.</strong> <span class="math inline">\({\bf r} = r\,{\bf e}_r\)</span>, where <span class="math inline">\(r\)</span> and <span class="math inline">\(\theta\)</span> both change in time. What is <span class="math inline">\(\dfrac{d{\bf r}}{dt}\)</span>?</p>
+<ol type="a">
+<li><span class="math inline">\(\dot r\,{\bf e}_r\)</span></li>
+<li><span class="math inline">\(\dot r\,{\bf e}_r + r\dot\theta\,{\bf e}_\theta\)</span></li>
+<li><span class="math inline">\(\dot r\,{\bf e}_r - r\dot\theta\,{\bf e}_\theta\)</span></li>
+<li><span class="math inline">\(r\dot\theta\,{\bf e}_\theta\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>By the product rule, <span class="math inline">\(\dot r\,{\bf e}_r + r\,\dfrac{d{\bf e}_r}{dt}\)</span>, and <span class="math inline">\(\dfrac{d{\bf e}_r}{dt} = \dot\theta\,{\bf e}_\theta\)</span>.</p>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="9.9">
+<h2 data-number="9.9" class="anchored" data-anchor-id="exercises"><span class="header-section-number">9.9</span> Exercises</h2>
 <p>In both the following problems, set up a cylindrical polar coordinate system whose origin is taken to be at the vertex of the cone.</p>
 <p><strong>a.</strong></p>
 <p><img src="../figures/cylindrical_polar_coordinates/03-067.png" class="img-fluid" style="width:50.0%"></p>
