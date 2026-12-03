@@ -15,6 +15,29 @@ knitr:
 
 
 book:
+  navbar:
+    title: "MECH230"
+    left:
+      - text: Home
+        href: https://mech230.github.io/S27/
+      - text: Announcements
+        href: https://mech230.github.io/S27/announcements/
+      - text: Calendar
+        href: https://mech230.github.io/S27/calendar/
+      - text: Schedule
+        href: https://mech230.github.io/S27/schedule/
+      - text: Staff
+        href: https://mech230.github.io/S27/staff/
+      - text: Syllabus
+        href: https://mech230.github.io/S27/about/
+      - text: Notes
+        id: navbar-notes
+        href: index.qmd
+    right:
+      - text: My Grades
+        href: grades.qmd
+      - text: Theresa Honein
+        href: https://thh00.github.io
   sidebar:
     style: "docked"
     search: true
@@ -73,6 +96,7 @@ format:
     theme:
       - cosmo # Try: lumen, flatly, quartz, or materia
       - brand
+      - aub.scss
     include-in-header:
       text: |
         <script>

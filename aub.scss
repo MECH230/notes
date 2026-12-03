@@ -1,0 +1,54 @@
+/*-- scss:defaults --*/
+// Match the course website (Just the Docs with AUB red)
+$aub-red: #840032;
+$primary: $aub-red;
+$link-color: $aub-red;
+$font-family-sans-serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$body-color: #5c5962;
+$headings-color: #27262b;
+$navbar-bg: #ffffff;
+$navbar-fg: $aub-red;
+$navbar-hl: $aub-red;
+$sidebar-bg: #f5f6fa;
+$sidebar-fg: $aub-red;
+$sidebar-hl: $aub-red;
+
+/*-- scss:rules --*/
+// Top bar: white with a thin rule, links as pills like the course website
+.navbar {
+  border-bottom: 1px solid #eeebee;
+  box-shadow: none;
+}
+
+.navbar .navbar-title {
+  color: #27262b;
+  font-weight: 400;
+  font-size: 1.4rem;
+}
+
+.navbar .nav-link {
+  color: $aub-red !important;
+  border-radius: 6px;
+  padding: 0.4rem 0.9rem !important;
+  font-size: 15px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active,
+.navbar #navbar-notes .nav-link {
+  background: #f5f6fa;
+}
+
+.navbar #navbar-notes .nav-link {
+  font-weight: 700;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 500;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active,
+.sidebar-item .sidebar-link.active {
+  color: $aub-red;
+  font-weight: 700;
+}
