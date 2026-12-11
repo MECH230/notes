@@ -212,7 +212,7 @@ Consider the mathematical object, termed the **tensor product** of two vectors:
 \end{align}
 where ${\bf a}$ and ${\bf b}$ are vectors. This object is defined to act on vectors to produce a vector as follows:
 \begin{align}
-    \lp {\bf a}\otimes{\bf b} \rp{\bf u} = \lp {\bf b}\cdot{\bf u}\rp{\bf v}.
+    \lp {\bf a}\otimes{\bf b} \rp{\bf u} = \lp {\bf b}\cdot{\bf u}\rp{\bf a}.
 \end{align}
 If this object is also linear, then it is a tensor. To verify that this object is linear, we need to show that
 \begin{align}
