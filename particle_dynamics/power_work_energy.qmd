@@ -286,8 +286,6 @@ flowchart TD
 
 Place each force in its category, then press **Check**.
 
-*Note:* the push force $\mathbf{F}$ is nonconservative in general, but if $\mathbf{F}$ is constant, it becomes conservative, with potential energy $-\mathbf{F}\cdot\mathbf{r}$.
-
 ```{=html}
 <div id="force-sort" class="force-sort">
   <table class="table table-sm">
