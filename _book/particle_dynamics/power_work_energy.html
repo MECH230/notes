@@ -231,6 +231,9 @@ window.Quarto = {
 };
 </script>
 
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 
 <body class="nav-sidebar docked nav-fixed quarto-light">
@@ -589,7 +592,11 @@ window.Quarto = {
   <li><a href="#example-smooth-vs.-rough-rail" id="toc-example-smooth-vs.-rough-rail" class="nav-link" data-scroll-target="#example-smooth-vs.-rough-rail"><span class="header-section-number">15.8.1</span> Example: Smooth vs.&nbsp;Rough Rail</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">15.9</span> Summary</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">15.10</span> Exercises</a></li>
+  <li><a href="#classifying-forces" id="toc-classifying-forces" class="nav-link" data-scroll-target="#classifying-forces"><span class="header-section-number">15.10</span> Classifying Forces</a>
+  <ul class="collapse">
+  <li><a href="#exercise-sort-the-forces" id="toc-exercise-sort-the-forces" class="nav-link" data-scroll-target="#exercise-sort-the-forces"><span class="header-section-number">15.10.1</span> Exercise: Sort the Forces</a></li>
+  </ul></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">15.11</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -940,8 +947,103 @@ W_{1-2} &amp;= \int_{t_1}^{t_2} m{\bf a}\cdot {\bf v}\, dt = \int_{t_1}^{t_2}\do
     (T_B+U_B)-(T_A+U_A) = W_{\mathbf{F}_{nc},AB}.
 \end{align}\]</span> If all work-doing forces are conservative, <strong>energy is conserved</strong>: <span class="math inline">\(E=T+U=\text{const}\)</span>.</p>
 </section>
-<section id="exercises" class="level2" data-number="15.10">
-<h2 data-number="15.10" class="anchored" data-anchor-id="exercises"><span class="header-section-number">15.10</span> Exercises</h2>
+<section id="classifying-forces" class="level2" data-number="15.10">
+<h2 data-number="15.10" class="anchored" data-anchor-id="classifying-forces"><span class="header-section-number">15.10</span> Classifying Forces</h2>
+<p>Every force acting on a particle falls into one of two types:</p>
+<ul>
+<li><strong>Constraint forces</strong> enforce a constraint on the motion (the particle stays on a surface, on a curve, or at a fixed distance from a point). They are not known in advance: we solve for them from the balance of linear momentum.</li>
+<li><strong>Applied forces</strong> are prescribed by a model (a formula in terms of position, velocity, and time). Applied forces are either <strong>conservative</strong>, so that their work is minus the change in a potential energy, or <strong>nonconservative</strong>.</li>
+</ul>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+  F["Forces"] --&gt; C["Constraint forces"]
+  F --&gt; A["Applied forces"]
+  A --&gt; AC["Conservative"]
+  A --&gt; AN["Nonconservative"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<section id="exercise-sort-the-forces" class="level3" data-number="15.10.1">
+<h3 data-number="15.10.1" class="anchored" data-anchor-id="exercise-sort-the-forces"><span class="header-section-number">15.10.1</span> Exercise: Sort the Forces</h3>
+<p>Place each force in its category, then press <strong>Check</strong>.</p>
+<p><em>Note:</em> the push force <span class="math inline">\(\mathbf{F}\)</span> is nonconservative in general, but if <span class="math inline">\(\mathbf{F}\)</span> is constant, it becomes conservative, with potential energy <span class="math inline">\(-\mathbf{F}\cdot\mathbf{r}\)</span>.</p>
+<div id="force-sort" class="force-sort">
+  
+<table class="table table-sm caption-top">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Force</th>
+<th data-quarto-table-cell-role="th">Category</th>
+<th data-quarto-table-cell-role="th"></th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+
+  <button type="button" class="btn btn-primary btn-sm" id="force-sort-check">Check</button>
+  <button type="button" class="btn btn-outline-secondary btn-sm" id="force-sort-show">Show answers</button>
+  <p id="force-sort-score" class="mt-2 fw-semibold"></p>
+</div>
+<style>
+  .force-sort select { min-width: 15rem; }
+  .force-sort .fs-ok { color: #198754; }
+  .force-sort .fs-bad { color: #dc3545; }
+  .force-sort .fs-why { font-size: 0.85rem; color: var(--bs-secondary-color, #6c757d); }
+</style>
+<script>
+(function () {
+  const C = "Constraint force", AC = "Applied, conservative", AN = "Applied, nonconservative";
+  const items = [
+    ["The force F pushing a crate", AN, "It is prescribed, not found from a constraint. In general its work depends on the path. (If F is constant, it is conservative with potential −F·r.)"],
+    ["Resultant force on a tree from a varying wind", AN, "It is prescribed (it is not found from a constraint), and because it varies in time its work depends on the path."],
+    ["Static friction", C, "It is whatever is needed to prevent slipping, so it is found from the balance of linear momentum."],
+    ["Kinetic friction", AN, "It is prescribed by Coulomb's law and always opposes the relative velocity, so it dissipates energy."],
+    ["Weight force", AC, "Potential energy mgh."],
+    ["Spring force", AC, "Potential energy ½K(‖r − r_A‖ − ℓ₀)²."],
+    ["Gravitational force −GMm/r² e_r", AC, "Potential energy −GMm/r."],
+    ["Tension in an inextensible string", C, "It enforces the constant length of the string."],
+    ["Normal force", C, "It keeps the particle on the surface."],
+    ["Reaction force at a pin", C, "It keeps the pinned point fixed."]
+  ];
+  const root = document.getElementById("force-sort");
+  const body = root.querySelector("tbody");
+  items.forEach(([name], i) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = '<td></td><td><select class="form-select form-select-sm"><option value="">— choose —</option>' +
+      [C, AC, AN].map(c => '<option>' + c + '</option>').join("") + '</select></td><td class="fs-mark"></td>';
+    tr.firstChild.textContent = name;
+    body.appendChild(tr);
+  });
+  const rows = [...body.querySelectorAll("tr")];
+  function mark(reveal) {
+    let score = 0;
+    rows.forEach((tr, i) => {
+      const sel = tr.querySelector("select"), cell = tr.querySelector(".fs-mark");
+      const [, ans, why] = items[i];
+      if (reveal) sel.value = ans;
+      const ok = sel.value === ans;
+      if (ok) score++;
+      cell.innerHTML = sel.value ? (ok ? '<span class="fs-ok">✓</span>' : '<span class="fs-bad">✗</span>') : "";
+      if (ok || reveal) cell.insertAdjacentHTML("beforeend", ' <span class="fs-why"></span>'), cell.lastChild.textContent = " " + why;
+    });
+    root.querySelector("#force-sort-score").textContent = reveal ? "" : score + " / " + items.length + " correct";
+  }
+  root.querySelector("#force-sort-check").addEventListener("click", () => mark(false));
+  root.querySelector("#force-sort-show").addEventListener("click", () => mark(true));
+})();
+</script>
+</section>
+</section>
+<section id="exercises" class="level2" data-number="15.11">
+<h2 data-number="15.11" class="anchored" data-anchor-id="exercises"><span class="header-section-number">15.11</span> Exercises</h2>
 <p><em>The following problems are from Set 11 – Power, Work and Energy.</em></p>
 <p><strong>1.</strong> [MKB 03-128] Only the gravitational force acts on the spacecraft, so energy is conserved. Use conservation of energy. <em>(ans. <span class="math inline">\(v_B = 26\,300\)</span> km/h)</em></p>
 <div class="quarto-figure quarto-figure-center">

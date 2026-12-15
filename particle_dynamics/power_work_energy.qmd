@@ -266,6 +266,88 @@ If nonconservative forces also act:
 If all work-doing forces are conservative, **energy is conserved**: $E=T+U=\text{const}$.
 
 
+## Classifying Forces
+
+Every force acting on a particle falls into one of two types:
+
+- **Constraint forces** enforce a constraint on the motion (the particle stays on a surface, on a curve, or at a fixed distance from a point). They are not known in advance: we solve for them from the balance of linear momentum.
+- **Applied forces** are prescribed by a model (a formula in terms of position, velocity, and time). Applied forces are either **conservative**, so that their work is minus the change in a potential energy, or **nonconservative**.
+
+```{mermaid}
+%%| fig-align: center
+flowchart TD
+  F["Forces"] --> C["Constraint forces"]
+  F --> A["Applied forces"]
+  A --> AC["Conservative"]
+  A --> AN["Nonconservative"]
+```
+
+### Exercise: Sort the Forces
+
+Place each force in its category, then press **Check**.
+
+*Note:* the push force $\mathbf{F}$ is nonconservative in general, but if $\mathbf{F}$ is constant, it becomes conservative, with potential energy $-\mathbf{F}\cdot\mathbf{r}$.
+
+```{=html}
+<div id="force-sort" class="force-sort">
+  <table class="table table-sm">
+    <thead><tr><th>Force</th><th>Category</th><th></th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <button type="button" class="btn btn-primary btn-sm" id="force-sort-check">Check</button>
+  <button type="button" class="btn btn-outline-secondary btn-sm" id="force-sort-show">Show answers</button>
+  <p id="force-sort-score" class="mt-2 fw-semibold"></p>
+</div>
+<style>
+  .force-sort select { min-width: 15rem; }
+  .force-sort .fs-ok { color: #198754; }
+  .force-sort .fs-bad { color: #dc3545; }
+  .force-sort .fs-why { font-size: 0.85rem; color: var(--bs-secondary-color, #6c757d); }
+</style>
+<script>
+(function () {
+  const C = "Constraint force", AC = "Applied, conservative", AN = "Applied, nonconservative";
+  const items = [
+    ["The force F pushing a crate", AN, "It is prescribed, not found from a constraint. In general its work depends on the path. (If F is constant, it is conservative with potential −F·r.)"],
+    ["Resultant force on a tree from a varying wind", AN, "It is prescribed (it is not found from a constraint), and because it varies in time its work depends on the path."],
+    ["Static friction", C, "It is whatever is needed to prevent slipping, so it is found from the balance of linear momentum."],
+    ["Kinetic friction", AN, "It is prescribed by Coulomb's law and always opposes the relative velocity, so it dissipates energy."],
+    ["Weight force", AC, "Potential energy mgh."],
+    ["Spring force", AC, "Potential energy ½K(‖r − r_A‖ − ℓ₀)²."],
+    ["Gravitational force −GMm/r² e_r", AC, "Potential energy −GMm/r."],
+    ["Tension in an inextensible string", C, "It enforces the constant length of the string."],
+    ["Normal force", C, "It keeps the particle on the surface."],
+    ["Reaction force at a pin", C, "It keeps the pinned point fixed."]
+  ];
+  const root = document.getElementById("force-sort");
+  const body = root.querySelector("tbody");
+  items.forEach(([name], i) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = '<td></td><td><select class="form-select form-select-sm"><option value="">— choose —</option>' +
+      [C, AC, AN].map(c => '<option>' + c + '</option>').join("") + '</select></td><td class="fs-mark"></td>';
+    tr.firstChild.textContent = name;
+    body.appendChild(tr);
+  });
+  const rows = [...body.querySelectorAll("tr")];
+  function mark(reveal) {
+    let score = 0;
+    rows.forEach((tr, i) => {
+      const sel = tr.querySelector("select"), cell = tr.querySelector(".fs-mark");
+      const [, ans, why] = items[i];
+      if (reveal) sel.value = ans;
+      const ok = sel.value === ans;
+      if (ok) score++;
+      cell.innerHTML = sel.value ? (ok ? '<span class="fs-ok">✓</span>' : '<span class="fs-bad">✗</span>') : "";
+      if (ok || reveal) cell.insertAdjacentHTML("beforeend", ' <span class="fs-why"></span>'), cell.lastChild.textContent = " " + why;
+    });
+    root.querySelector("#force-sort-score").textContent = reveal ? "" : score + " / " + items.length + " correct";
+  }
+  root.querySelector("#force-sort-check").addEventListener("click", () => mark(false));
+  root.querySelector("#force-sort-show").addEventListener("click", () => mark(true));
+})();
+</script>
+```
+
 ## Exercises
 
 *The following problems are from Set 11 – Power, Work and Energy.*
