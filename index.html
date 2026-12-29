@@ -233,11 +233,11 @@ document.addEventListener("DOMContentLoaded", function () {
 <span class="menu-text">Calendar</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://mech230.github.io/S27/schedule/"> 
+    <a class="nav-link" href="https://mech230.github.io/S27/#weekly-schedule"> 
 <span class="menu-text">Schedule</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://mech230.github.io/S27/staff/"> 
+    <a class="nav-link" href="https://mech230.github.io/S27/#staff"> 
 <span class="menu-text">Staff</span></a>
   </li>  
   <li class="nav-item">
@@ -569,6 +569,12 @@ document.addEventListener("DOMContentLoaded", function () {
 <h1 class="unnumbered">Preface</h1>
 <!-- <https://quarto.org/docs/books>. -->
 <p>These notes are prepared for the MECH230 Dynamics course at the American University of Beirut (AUB), Lebanon. The content is adapted primarily from <a href="https://link.springer.com/content/pdf/10.1007/978-3-030-11745-0.pdf">O’Reilly’s Dynamics</a> Primer, with selected examples and exercises drawn from Meriam, Kraige &amp; Bolton’s (MKB) and Hibbeler’s classic textbooks. Some segments of these notes are adapted from the course notes prepared by Professor Kem Kamrin (UC Berkeley) for his ME104 course.</p>
+<p>Figures and problems taken from a textbook are labeled with a short name and a problem, exercise, section, or table number:</p>
+<ul>
+<li><strong>MKB</strong>: J. L. Meriam, L. G. Kraige, and J. N. Bolton, <em>Engineering Mechanics: Dynamics</em>, Ninth Edition, Wiley, New York, 2018. For example, MKB 2/24 is Problem 24 of Chapter 2.</li>
+<li><strong>O’Reilly</strong>: O. M. O’Reilly, <em>Engineering Dynamics: A Primer</em>, Third Edition, Springer, New York, 2019.</li>
+<li><strong>Hibbeler</strong>: R. C. Hibbeler, <em>Engineering Mechanics: Statics</em>.</li>
+</ul>
 <p>The following notes begin with simple examples to build a strong foundation, enabling students to confidently tackle more complex problems. They are not comprehensive; students should refer to the course textbooks as needed.</p>
 <p>I am also thankful to Professor Oliver O’Reilly for his excellent book on dynamics, which has been an invaluable resource for both me and my students, as well as for his many helpful discussions and advice on the subject.</p>
 <p>I am also grateful for the perspectives on dynamics of Professor Noel Perkins (University of Michigan–Ann Arbor), Professor James Casey (UC Berkeley), and Dr.&nbsp;Evan Hemingway, which I gained while TAing Berkeley’s ME104.</p>
@@ -1009,7 +1015,7 @@ window._ojs.runtime.interpretFromScriptTags();
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("^https?://mech230\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1023,6 +1029,11 @@ window._ojs.runtime.interpretFromScriptTags();
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
