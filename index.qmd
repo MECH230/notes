@@ -4,6 +4,12 @@
 
 These notes are prepared for the MECH230 Dynamics course at the American University of Beirut (AUB), Lebanon. The content is adapted primarily from [O’Reilly’s Dynamics](https://link.springer.com/content/pdf/10.1007/978-3-030-11745-0.pdf) Primer, with selected examples and exercises drawn from Meriam, Kraige & Bolton's (MKB) and Hibbeler's classic textbooks. Some segments of these notes are adapted from the course notes prepared by Professor Kem Kamrin (UC Berkeley) for his ME104 course.
 
+Figures and problems taken from a textbook are labeled with a short name and a problem, exercise, section, or table number:
+
+- **MKB**: J. L. Meriam, L. G. Kraige, and J. N. Bolton, *Engineering Mechanics: Dynamics*, Ninth Edition, Wiley, New York, 2018. For example, MKB 2/24 is Problem 24 of Chapter 2.
+- **O'Reilly**: O. M. O'Reilly, *Engineering Dynamics: A Primer*, Third Edition, Springer, New York, 2019.
+- **Hibbeler**: R. C. Hibbeler, *Engineering Mechanics: Statics*.
+
 The following notes begin with simple examples to build a strong foundation, enabling students to confidently tackle more complex problems. They are not comprehensive; students should refer to the course textbooks as needed.
 
 I am also thankful to Professor Oliver O'Reilly for his excellent book on dynamics, which has been an invaluable resource for both me and my students, as well as for his many helpful discussions and advice on the subject.

@@ -11,14 +11,28 @@ We can scale the vector ${\bf a}$.
 Question: Consider a vector ${\bf a}$. Plot the vectors $2{\bf a}$, $-{\bf a}$, $\frac{1}{2}{\bf a}$
 
 ::: {.callout-note title="Answer" collapse="true"}
-...
+Scaling by a positive number changes only the length of the vector. Scaling by a negative number also reverses its direction.
+
+```{r}
+#| engine: tikz
+#| echo: false
+#| fig-align: center
+#| fig-width: 3
+\begin{tikzpicture}
+    \draw[->, thick, blue] (0,0) -- (2,0) node[right] {$\mathbf{a}$};
+    \draw[->, thick, red] (0,-0.7) -- (4,-0.7) node[right] {$2\mathbf{a}$};
+    \draw[->, thick, green!70!black] (0,-1.4) -- (-2,-1.4) node[left] {$-\mathbf{a}$};
+    \draw[->, thick, purple] (0,-2.1) -- (1,-2.1) node[right] {$\frac{1}{2}\mathbf{a}$};
+    \draw[dashed, gray] (0,0.3) -- (0,-2.4);
+\end{tikzpicture}
+```
 :::
 
 :::
 
 ::: {.callout-tip title="Think!"}
 
-Question: Give the expression for a unit vector in the direction of ${\bf a}$? Opposite to ${\bf a}$.
+Question: What is the expression for a unit vector in the direction of ${\bf a}$? Opposite to ${\bf a}$?
 
 ::: {.callout-note title="Answer" collapse="true"}
 - $\frac{\bf a}{\lnorm{\bf a}\rnorm}$ is a unit vector in the direction of ${\bf a}$.
@@ -157,6 +171,8 @@ Suppose ${\bf u}$ is a unit vector: ${\bf u}\cdot{\bf u}=1$.
     \draw[thick,->] (0,0) -- (1,0) node[above] {${\bf u}$};
     \draw[dashed] (0,0) -- (4,0) node[midway,below] {${\bf b}\cdot{\bf u}$};
     \draw[dashed] (4,0) -- (4,3);
+    \draw (1.5,0) arc[start angle=0, end angle=36.87, radius=1.5];
+    \node at (18.4:1.8) {$\theta$};
     \draw[thick,->] (0,0) -- (0,1) node[above] {${\bf v}$};
 \end{tikzpicture}
 ```
@@ -181,7 +197,7 @@ Suppose ${\bf v}\cdot{\bf v} = 1$ (${\bf v}$ is a unit vector), and ${\bf v}\cdo
     {\bf b}\cdot{\bf v} = \lnorm{\bf b}\rnorm\cos\lp\frac{\pi}{2}-\theta\rp = \lnorm{\bf b}\rnorm\sin(\theta).
 \end{align}
 
-This is the projection of ${\bf b}$ in the direction perpendicular to ${\bf u}$. Hence, we can write
+This is the projection of ${\bf b}$ in the direction perpendicular to ${\bf u}$. Hence, if ${\bf b}$ lies in the plane of ${\bf u}$ and ${\bf v}$, we can write
 
 \begin{align}
     {\bf b} &= \lp{\bf b}\cdot{\bf u}\rp{\bf u}+\lp{\bf b}\cdot{\bf v}\rp{\bf v}\\
@@ -221,7 +237,15 @@ We can assign a fixed (right handed) Cartesian basis for $\mathbb{E}^3$ denoted 
 Question: Calculate ${\bf E}_x \times {\bf E}_x$, ${\bf E}_x \times {\bf E}_y$, etc.
 
 ::: {.callout-note title="Answer" collapse="true"}
-...
+The cross product of a basis vector with itself is zero:
+\begin{align}
+    {\bf E}_x \times {\bf E}_x = {\bf E}_y \times {\bf E}_y = {\bf E}_z \times {\bf E}_z = {\bf 0}.
+\end{align}
+Since the basis is right handed,
+\begin{align}
+    {\bf E}_x \times {\bf E}_y = {\bf E}_z, \qquad {\bf E}_y \times {\bf E}_z = {\bf E}_x, \qquad {\bf E}_z \times {\bf E}_x = {\bf E}_y.
+\end{align}
+Swapping the order flips the sign, e.g. ${\bf E}_y \times {\bf E}_x = -{\bf E}_z$.
 :::
 
 :::
@@ -231,12 +255,19 @@ Question: Calculate ${\bf E}_x \times {\bf E}_x$, ${\bf E}_x \times {\bf E}_y$, 
 Question: Calculate ${\bf E}_x \cdot {\bf E}_x$, ${\bf E}_x \cdot {\bf E}_y$, etc.
 
 ::: {.callout-note title="Answer" collapse="true"}
-...
+The basis vectors are orthonormal. Each has unit magnitude, so
+\begin{align}
+    {\bf E}_x \cdot {\bf E}_x = {\bf E}_y \cdot {\bf E}_y = {\bf E}_z \cdot {\bf E}_z = 1,
+\end{align}
+and they are mutually perpendicular, so
+\begin{align}
+    {\bf E}_x \cdot {\bf E}_y = {\bf E}_y \cdot {\bf E}_z = {\bf E}_z \cdot {\bf E}_x = 0.
+\end{align}
 :::
 
 :::
 
-We can represent any vector ${\bf b}$ as
+We can represent any vectors ${\bf a}$ and ${\bf b}$ as
 
 \begin{align}
     {\bf a} &= a_x {\bf E}_x + a_y {\bf E}_y + a_z {\bf E}_z,\\
@@ -451,7 +482,7 @@ ${\bf F}\cdot{\bf n} = 3.6 + 6.4 = 10$ N.
 :::::
 
 ::::: {.quiz-question qid="vectors-q11" answer="c"}
-**11.** Two chords pull on a hook, each with a tension of 100 N, and they are $60^\circ$ apart. What is the magnitude of the resultant force?
+**11.** Two cords pull on a hook, each with a tension of 100 N, and they are $60^\circ$ apart. What is the magnitude of the resultant force?
 
 a. 200 N
 b. 100 N
@@ -514,7 +545,7 @@ $\dfrac{d}{dt}({\bf u}\cdot{\bf u}) = 2\,{\bf u}\cdot\dfrac{d{\bf u}}{dt} = 0$, 
 
 *The following problems are from Set 01 – Vector Calculus.*
 
-**1.** Two chords are pulling on a hook with tensions $T_1 = 100$ N and $T_2 = 50$ N as shown. Using the parallelogram rule, determine the magnitude of the resultant force and the angle it makes with the horizontal. Do not introduce a Cartesian basis.
+**1.** Two cords are pulling on a hook with tensions $T_1 = 100$ N and $T_2 = 50$ N as shown. Using the parallelogram rule, determine the magnitude of the resultant force and the angle it makes with the horizontal. Do not introduce a Cartesian basis.
 
 ```{r}
 #| engine: tikz
@@ -537,7 +568,7 @@ $\dfrac{d}{dt}({\bf u}\cdot{\bf u}) = 2\,{\bf u}\cdot\dfrac{d{\bf u}}{dt} = 0$, 
 \end{tikzpicture}
 ```
 
-**2.** Resolve the horizontal force ${\bf F}$ into components along the ${\bf u}$ and ${\bf v}$ basis and determine the magnitudes of the components, noting that ${\bf u}\cdot{\bf u}=1$ and ${\bf v}\cdot{\bf v}=1$
+**2.** Resolve the horizontal force ${\bf F}$ into components along the ${\bf u}$ and ${\bf v}$ basis and determine the magnitudes of the components, noting that ${\bf u}\cdot{\bf u}=1$ and ${\bf v}\cdot{\bf v}=1$.
 
 ```{r}
 #| engine: tikz
@@ -568,7 +599,7 @@ $\dfrac{d}{dt}({\bf u}\cdot{\bf u}) = 2\,{\bf u}\cdot\dfrac{d{\bf u}}{dt} = 0$, 
 \end{align}
 (a) Calculate $\mathbf{v}$ at $t=1$ s. (b) Calculate $\mathbf{a}(t)\equiv\dot{\mathbf{v}}(t)$. (c) Given $\mathbf{r}(0)=2\mathbf{E}_3$, find $\mathbf{r}(t)$.
 
-**5.** A child at $B$ pulls a chord attached to the wall at $A$ with a force of $70$ N.
+**5.** A child at $B$ pulls a cord attached to the wall at $A$ with a force of $70$ lb.
 
 ```{r}
 #| engine: tikz
@@ -603,7 +634,7 @@ $\dfrac{d}{dt}({\bf u}\cdot{\bf u}) = 2\,{\bf u}\cdot\dfrac{d{\bf u}}{dt} = 0$, 
     \node at (0.4,6) {$A$};
     \fill[black] (-8,-1) circle (0.1);
     \node at (-8.5,-1) {$B$};
-    \draw[thick] (0,6) -- (-8,-1) node[midway, right] {chord};
+    \draw[thick] (0,6) -- (-8,-1) node[midway, right] {cord};
 \end{tikzpicture}
 ```
 
@@ -611,7 +642,7 @@ $\dfrac{d}{dt}({\bf u}\cdot{\bf u}) = 2\,{\bf u}\cdot\dfrac{d{\bf u}}{dt} = 0$, 
 (b) Express the position vector $\mathbf{r}_B$ in Cartesian coordinates.
 (c) Draw $\mathbf{r}_{B/A} = \mathbf{r}_B - \mathbf{r}_A$. Does it point from $B$ to $A$ or from $A$ to $B$?
 (d) Draw $\mathbf{r}_{A/B}$.
-(e) What is the tension force $\mathbf{T}$ in the cable?
+(e) What is the tension force $\mathbf{T}$ in the cord?
 
 **6.** Referring to Exercises 1 and 3:
 

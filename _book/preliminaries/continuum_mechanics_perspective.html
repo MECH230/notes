@@ -263,11 +263,11 @@ window.Quarto = {
 <span class="menu-text">Calendar</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://mech230.github.io/S27/schedule/"> 
+    <a class="nav-link" href="https://mech230.github.io/S27/#weekly-schedule"> 
 <span class="menu-text">Schedule</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://mech230.github.io/S27/staff/"> 
+    <a class="nav-link" href="https://mech230.github.io/S27/#staff"> 
 <span class="menu-text">Staff</span></a>
   </li>  
   <li class="nav-item">
@@ -624,7 +624,7 @@ window.Quarto = {
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>…</p>
+<p>We compare the current configuration of the body to a reference configuration. The body has moved if any of its material points has changed position. It has deformed if the distance between any two of its material points has changed. If all these distances are unchanged, the displacement is rigid.</p>
 </div>
 </div>
 </div>
@@ -1136,7 +1136,7 @@ window._ojs.runtime.interpretFromScriptTags();
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("^https?://mech230\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1150,6 +1150,11 @@ window._ojs.runtime.interpretFromScriptTags();
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

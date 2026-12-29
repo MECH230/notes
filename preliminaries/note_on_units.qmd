@@ -2,7 +2,7 @@
 title: "A Note on Units"
 ---
 
-![Source: MKB](../figures/units/units_table.png){width=50%}
+![SI and U.S. customary units. Source: MKB, Section 1.4.](../figures/units/units_table.png){width=50%}
 
 In this class, we will use both SI and US customary units.
 
@@ -13,13 +13,21 @@ Notice that seconds is abbreviated as s in SI units and sec in US customary unit
 For the gravitational acceleration use the values $g = 9.81$ m s$^{-2}$ in SI units and $g = 32.2$ ft sec$^{-2}$ in US customary units.
 
 ::: {.callout-important title="Note!"}
-When solving a problem, keep all variables in the unit system they are given. For example, you may convert g to kg, but don't convert g to slugs!
+When solving a problem, keep all variables in the unit system they are given, unless otherwise indicated. For example, you may convert g to kg, but don't convert g to slugs!
+:::
+
+::: {.callout-tip title="Think!"}
+**Question:** Which unit conversions should I know?
+
+::: {.callout-note title="Answer" collapse="true"}
+You need to know how to convert **within** one unit system, for example ft to in, miles to ft, or cm to km. You do not need to know how to convert **between** the two systems, for example ft to cm.
+:::
 :::
 
 
 ## Summary
 
-In U.S. customary units, the **slug** is the unit of mass: $1$ slug $= 1$ lb$\cdot$sec$^2$/ft. Use $g = 32.2$ ft/sec$^2$ in U.S. customary units and $g = 9.81$ m/s$^2$ in SI. Keep all variables in the unit system they are given.
+In U.S. customary units, the **slug** is the unit of mass: $1$ slug $= 1$ lb$\cdot$sec$^2$/ft. Use $g = 32.2$ ft/sec$^2$ in U.S. customary units and $g = 9.81$ m/s$^2$ in SI. Keep all variables in the unit system they are given, unless otherwise indicated.
 
 ## Exercises
 

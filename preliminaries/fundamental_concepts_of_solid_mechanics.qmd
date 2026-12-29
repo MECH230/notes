@@ -81,7 +81,7 @@ English mathematician and physicist. Building on Galileo's and Kepler's work, Ne
 {{< video https://youtu.be/icrTzMozNgo title="Introduction to Dynamics" >}}
 
 ### Equilibrium
-If a body's acceleration is zero, then it is at rest or in a uniform motion. In this case, the forces is said to be in equilibrium. The study of equilibrium is known as statics and constitutes one of the main subjects of this book. Traditionally, statics deals only (or at least primarily) with rigid bodies, while deformable bodies are studied in courses historically called strength of materials (or, more recently, mechanics of materials). In this book [@lubliner2017introduction], the statics of rigid and deformable solid bodies will be studied in an integrated manner.
+If a body's acceleration is zero, then it is at rest or in a uniform motion. In this case, the forces acting on it are said to be in equilibrium. The study of equilibrium is known as statics. Traditionally, statics deals only (or at least primarily) with rigid bodies, while deformable bodies are studied in courses historically called strength of materials (or, more recently, mechanics of materials). Lubliner and Papadopoulos [@lubliner2017introduction] study the statics of rigid and deformable solid bodies in an integrated manner.
 
 
 

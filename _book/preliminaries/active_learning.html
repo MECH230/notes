@@ -234,11 +234,11 @@ document.addEventListener("DOMContentLoaded", function () {
 <span class="menu-text">Calendar</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://mech230.github.io/S27/schedule/"> 
+    <a class="nav-link" href="https://mech230.github.io/S27/#weekly-schedule"> 
 <span class="menu-text">Schedule</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://mech230.github.io/S27/staff/"> 
+    <a class="nav-link" href="https://mech230.github.io/S27/#staff"> 
 <span class="menu-text">Staff</span></a>
   </li>  
   <li class="nav-item">
@@ -578,8 +578,9 @@ document.addEventListener("DOMContentLoaded", function () {
 <li>“I would like you to do the first step on your own. Take a min.”</li>
 <li>“Show of hands: I did it, or I know how to do it.”</li>
 </ul></li>
-<li><strong>Think → Pair → Share:</strong> * “I would like you to take 5 min to talk to your neighbor and come up with a strategy that will solve this problem.”
+<li><strong>Think → Pair → Share:</strong>
 <ul>
+<li>“I would like you to take 5 min to talk to your neighbor and come up with a strategy that will solve this problem.”</li>
 <li>“Show of hands: my neighbor convinced me this will work.”</li>
 <li>“Show of hands: I am not convinced yet.”</li>
 </ul></li>
@@ -1020,7 +1021,7 @@ window._ojs.runtime.interpretFromScriptTags();
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("^https?://mech230\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1034,6 +1035,11 @@ window._ojs.runtime.interpretFromScriptTags();
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

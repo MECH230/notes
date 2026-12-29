@@ -282,11 +282,11 @@ window.Quarto = {
 <span class="menu-text">Calendar</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://mech230.github.io/S27/schedule/"> 
+    <a class="nav-link" href="https://mech230.github.io/S27/#weekly-schedule"> 
 <span class="menu-text">Schedule</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://mech230.github.io/S27/staff/"> 
+    <a class="nav-link" href="https://mech230.github.io/S27/#staff"> 
 <span class="menu-text">Staff</span></a>
   </li>  
   <li class="nav-item">
@@ -713,7 +713,7 @@ The velocity may in turn change in time, and its rate of change is the accelerat
 </section>
 <section id="equilibrium" class="level3" data-number="5.1.2">
 <h3 data-number="5.1.2" class="anchored" data-anchor-id="equilibrium"><span class="header-section-number">5.1.2</span> Equilibrium</h3>
-<p>If a body’s acceleration is zero, then it is at rest or in a uniform motion. In this case, the forces is said to be in equilibrium. The study of equilibrium is known as statics and constitutes one of the main subjects of this book. Traditionally, statics deals only (or at least primarily) with rigid bodies, while deformable bodies are studied in courses historically called strength of materials (or, more recently, mechanics of materials). In this book <span class="citation" data-cites="lubliner2017introduction">(<a href="../references.html#ref-lubliner2017introduction" role="doc-biblioref">Lubliner and Papadopoulos 2017</a>)</span>, the statics of rigid and deformable solid bodies will be studied in an integrated manner.</p>
+<p>If a body’s acceleration is zero, then it is at rest or in a uniform motion. In this case, the forces acting on it are said to be in equilibrium. The study of equilibrium is known as statics. Traditionally, statics deals only (or at least primarily) with rigid bodies, while deformable bodies are studied in courses historically called strength of materials (or, more recently, mechanics of materials). Lubliner and Papadopoulos <span class="citation" data-cites="lubliner2017introduction">(<a href="../references.html#ref-lubliner2017introduction" role="doc-biblioref">Lubliner and Papadopoulos 2017</a>)</span> study the statics of rigid and deformable solid bodies in an integrated manner.</p>
 
 
 <script type="ojs-module-contents">
@@ -1155,7 +1155,7 @@ window._ojs.runtime.interpretFromScriptTags();
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("^https?://mech230\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1169,6 +1169,11 @@ window._ojs.runtime.interpretFromScriptTags();
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

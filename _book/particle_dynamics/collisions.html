@@ -263,11 +263,11 @@ window.Quarto = {
 <span class="menu-text">Calendar</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://mech230.github.io/S27/schedule/"> 
+    <a class="nav-link" href="https://mech230.github.io/S27/#weekly-schedule"> 
 <span class="menu-text">Schedule</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://mech230.github.io/S27/staff/"> 
+    <a class="nav-link" href="https://mech230.github.io/S27/#staff"> 
 <span class="menu-text">Staff</span></a>
   </li>  
   <li class="nav-item">
@@ -645,7 +645,7 @@ window.Quarto = {
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/collisions/collision-stages.png" class="img-fluid figure-img" style="width:50.0%"></p>
-<figcaption>Figure from O. M. O’Reilly’s Dynamics Primer</figcaption>
+<figcaption>Stages of a collision. Source: O’Reilly.</figcaption>
 </figure>
 </div>
 <section id="assumptions" class="level3" data-number="17.2.1">
@@ -1001,39 +1001,39 @@ window.Quarto = {
 <section id="exercises" class="level2" data-number="17.7">
 <h2 data-number="17.7" class="anchored" data-anchor-id="exercises"><span class="header-section-number">17.7</span> Exercises</h2>
 <p><em>The following problems are from Set 13 – Collisions. In all of the following problems, specify the system you are considering. Are there any conservations in that system? Remember that the linear momentum of a system is conserved in a fixed direction if the sum of forces acting on the system along this direction is zero.</em></p>
-<p><strong>1.</strong> [MKB 03-142]</p>
+<p><strong>1.</strong> [MKB 3/142]</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/collisions/problems/03-142.png" class="img-fluid figure-img" style="width:50.0%"></p>
-<figcaption>MKB 03-142.</figcaption>
+<figcaption>MKB 3/142.</figcaption>
 </figure>
 </div>
-<p><strong>2.</strong> [MKB 03-196]</p>
+<p><strong>2.</strong> [MKB 3/196]</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/collisions/problems/03-196.png" class="img-fluid figure-img" style="width:50.0%"></p>
-<figcaption>MKB 03-196.</figcaption>
+<figcaption>MKB 3/196.</figcaption>
 </figure>
 </div>
-<p><strong>3.</strong> [MKB 03-197]</p>
+<p><strong>3.</strong> [MKB 3/197]</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/collisions/problems/03-197.png" class="img-fluid figure-img" style="width:50.0%"></p>
-<figcaption>MKB 03-197.</figcaption>
+<figcaption>MKB 3/197.</figcaption>
 </figure>
 </div>
-<p><strong>4.</strong> [03-201]</p>
+<p><strong>4.</strong> [MKB 3/201]</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/collisions/problems/03-201.png" class="img-fluid figure-img" style="width:50.0%"></p>
-<figcaption>MKB 03-201.</figcaption>
+<figcaption>MKB 3/201.</figcaption>
 </figure>
 </div>
-<p><strong>5.</strong> [03-212]</p>
+<p><strong>5.</strong> [MKB 3/212]</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/collisions/problems/03-212.png" class="img-fluid figure-img" style="width:50.0%"></p>
-<figcaption>MKB 03-212.</figcaption>
+<figcaption>MKB 3/212.</figcaption>
 </figure>
 </div>
 
@@ -1471,7 +1471,7 @@ window._ojs.runtime.interpretFromScriptTags();
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("^https?://mech230\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -1485,6 +1485,11 @@ window._ojs.runtime.interpretFromScriptTags();
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

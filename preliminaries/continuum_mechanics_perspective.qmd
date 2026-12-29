@@ -40,7 +40,7 @@ Point or distributed forces or moments can be applied to a body's surface or thr
 **Question:** How do we know if a body has moved or deformed?
 
 ::: {.callout-note title="Answer" collapse="true"}
-…
+We compare the current configuration of the body to a reference configuration. The body has moved if any of its material points has changed position. It has deformed if the distance between any two of its material points has changed. If all these distances are unchanged, the displacement is rigid.
 :::
 :::
 

@@ -14,7 +14,8 @@ Check out these two excellent videos of Professor Noel Perkins from the Universi
 * **Think → Share:**
     * "I would like you to do the first step on your own. Take a min."
     * "Show of hands: I did it, or I know how to do it."
-* **Think → Pair → Share:** * "I would like you to take 5 min to talk to your neighbor and come up with a strategy that will solve this problem."
+* **Think → Pair → Share:**
+    * "I would like you to take 5 min to talk to your neighbor and come up with a strategy that will solve this problem."
     * "Show of hands: my neighbor convinced me this will work."
     * "Show of hands: I am not convinced yet."
 

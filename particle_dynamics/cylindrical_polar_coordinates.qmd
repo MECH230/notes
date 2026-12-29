@@ -570,13 +570,13 @@ In both the following problems, set up a cylindrical polar coordinate system who
 
 **a.**
 
-![](../figures/cylindrical_polar_coordinates/03-067.png){width=50%}
+![MKB 3/67.](../figures/cylindrical_polar_coordinates/03-067.png){width=50%}
 
 See an animation of the cylindrical-polar basis for a particle moving aroubd a cone [here](https://drive.google.com/file/d/1d8FJqs0GMQU0FxUE3R66rfcSTCCHFTOu/view?usp=sharing).
 
 **b.**
 
-![](../figures/cylindrical_polar_coordinates/03-193.png){width=50%}
+![MKB 3/193.](../figures/cylindrical_polar_coordinates/03-193.png){width=50%}
 
 
 *The following problems are from Set 05 – Cylindrical Polar Coordinates.*
@@ -585,29 +585,29 @@ See an animation of the cylindrical-polar basis for a particle moving aroubd a c
 
 ![MKB 2/121.](../figures/cylindrical_polar_coordinates/02-121.jpg){width=50%}
 
-{{< video https://youtu.be/wbUBexp8xfc title="Solution – Problem 02/121" >}}
+{{< video https://youtu.be/wbUBexp8xfc title="Solution – MKB 2/121" >}}
 
 
-**2.** [MKB 02-105] Take $\mathbf{E}_x$ rightwards and $\mathbf{E}_y$ upwards; write the car's position in both bases. *(ans. $\dot r = 47.7$ ft/sec, $\dot\theta = -41.0$ deg/sec)*
+**2.** [MKB 2/105] Take $\mathbf{E}_x$ rightwards and $\mathbf{E}_y$ upwards; write the car's position in both bases. *(ans. $\dot r = 47.7$ ft/sec, $\dot\theta = -41.0$ deg/sec)*
 
-![MKB 02-105.](../figures/cylindrical_polar_coordinates/02-105.png){width=50%}
+![MKB 2/105.](../figures/cylindrical_polar_coordinates/02-105.png){width=50%}
 
-**3.** [MKB 02-126] Write $\mathbf{r}_P = (0.75+\ell)\mathbf{e}_r$ m and differentiate. If the setup is in the vertical plane, find the force applied by the robot arm. *(ans. $v=0.296$ m/s, $a=0.345$ m/s$^2$)*
+**3.** [MKB 2/126] Write $\mathbf{r}_P = (0.75+\ell)\mathbf{e}_r$ m and differentiate. If the setup is in the vertical plane, find the force applied by the robot arm. *(ans. $v=0.296$ m/s, $a=0.345$ m/s$^2$)*
 
-![MKB 02-126.](../figures/cylindrical_polar_coordinates/02-126.png){width=50%}
+![MKB 2/126.](../figures/cylindrical_polar_coordinates/02-126.png){width=50%}
 
-**4.** [MKB 03-037] Apply the 4 steps at points $A$ and $B$ independently; origin at the centre of curvature. *(ans. $N_A = 10.89$ N, $N_B = 8.30$ N)*
+**4.** [MKB 3/37] Apply the 4 steps at points $A$ and $B$ independently; origin at the centre of curvature. *(ans. $N_A = 10.89$ N, $N_B = 8.30$ N)*
 
-![MKB 03-037.](../figures/cylindrical_polar_coordinates/03-037.png){width=50%}
+![MKB 3/37.](../figures/cylindrical_polar_coordinates/03-037.png){width=50%}
 
 **5.** [Primer Exercise 2.6]
 
-![O'Reilly Primer, Exercise 2.6.](../figures/cylindrical_polar_coordinates/oor_ex_2_6.png){width=70%}
+![O'Reilly, Exercise 2.6.](../figures/cylindrical_polar_coordinates/oor_ex_2_6.png){width=70%}
 
 **6.** [Primer Exercise 2.7]
 
-![O'Reilly Primer, Exercise 2.7.](../figures/cylindrical_polar_coordinates/oor_ex_2_7.png){width=70%}
+![O'Reilly, Exercise 2.7.](../figures/cylindrical_polar_coordinates/oor_ex_2_7.png){width=70%}
 
 **7.** [Primer Exercise 2.8]
 
-![O'Reilly Primer, Exercise 2.8.](../figures/cylindrical_polar_coordinates/oor_ex_2_8.png){width=70%}
+![O'Reilly, Exercise 2.8.](../figures/cylindrical_polar_coordinates/oor_ex_2_8.png){width=70%}

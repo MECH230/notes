@@ -242,115 +242,115 @@ It is important to note that for the second set of applications, the balance law
 
 ### Set 19 – Rigid Body Translation
 
-**1.** [MKB 06-006] *(ans. $a=5.66$ m/s$^2$)*
+**1.** [MKB 6/6] *(ans. $a=5.66$ m/s$^2$)*
 
-![MKB 06-006.](../figures/rigid_body_kinetics/problems/06-006.png){width=50%}
+![MKB 6/6.](../figures/rigid_body_kinetics/problems/06-006.png){width=50%}
 
-**2.** [06-012] *(ans. $a=16.43$ ft/sec$^2$)*
+**2.** [MKB 6/12] *(ans. $a=16.43$ ft/sec$^2$)*
 
-![MKB 06-012.](../figures/rigid_body_kinetics/problems/06-012.png){width=50%}
+![MKB 6/12.](../figures/rigid_body_kinetics/problems/06-012.png){width=50%}
 
-**3.** [06-013] *(ans. $N_A=6.85$ kN up, $N_B=9.34$ kN up)*
+**3.** [MKB 6/13] *(ans. $N_A=6.85$ kN up, $N_B=9.34$ kN up)*
 
-![MKB 06-013.](../figures/rigid_body_kinetics/problems/06-013.png){width=50%}
+![MKB 6/13.](../figures/rigid_body_kinetics/problems/06-013.png){width=50%}
 
-**4.** [06-022] *(ans. $N=257$ kN up)*
+**4.** [MKB 6/22] *(ans. $N=257$ kN up)*
 
-![MKB 06-022.](../figures/rigid_body_kinetics/problems/06-022.png){width=50%}
+![MKB 6/22.](../figures/rigid_body_kinetics/problems/06-022.png){width=50%}
 
 ### Set 20 – Fixed Point Rotation
 
-**1.** [MKB 06-029] *(ans. $\alpha=1.193$ rad/s$^2$ CCW, $F_A=769$ N)*
+**1.** [MKB 6/29] *(ans. $\alpha=1.193$ rad/s$^2$ CCW, $F_A=769$ N)*
 
-![MKB 06-029.](../figures/rigid_body_kinetics/problems/06-029.png){width=50%}
+![MKB 6/29.](../figures/rigid_body_kinetics/problems/06-029.png){width=50%}
 
-**2.** [MKB 06-035] *(ans. $R=3.57$ lb)*
+**2.** [MKB 6/35] *(ans. $R=3.57$ lb)*
 
-![MKB 06-035.](../figures/rigid_body_kinetics/problems/06-035.png){width=50%}
+![MKB 6/35.](../figures/rigid_body_kinetics/problems/06-035.png){width=50%}
 
-{{< video https://youtu.be/gvBZyEq_bGo title="Solution – Problem 06/035 Nonzero products of inertia" >}}
+{{< video https://youtu.be/gvBZyEq_bGo title="Solution – MKB 6/35 Nonzero products of inertia" >}}
 
-**3.** [06-037] *(ans. $A=56.3$ N)*
+**3.** [MKB 6/37] *(ans. $A=56.3$ N)*
 
-![MKB 06-037.](../figures/rigid_body_kinetics/problems/06-037.png){width=50%}
+![MKB 6/37.](../figures/rigid_body_kinetics/problems/06-037.png){width=50%}
 
-**4.** [06-039] *(ans. (a) $\alpha=7.85$ rad/s$^2$ CCW, (b) $\alpha=6.28$ rad/s$^2$ CCW)*
+**4.** [MKB 6/39] *(ans. (a) $\alpha=7.85$ rad/s$^2$ CCW, (b) $\alpha=6.28$ rad/s$^2$ CCW)*
 
-![MKB 06-039.](../figures/rigid_body_kinetics/problems/06-039.png){width=50%}
+![MKB 6/39.](../figures/rigid_body_kinetics/problems/06-039.png){width=50%}
 
-**5.** [06-051] *(ans. $b=40.7$ mm, $R=167.8$ N)*
+**5.** [MKB 6/51] *(ans. $b=40.7$ mm, $R=167.8$ N)*
 
-![MKB 06-051.](../figures/rigid_body_kinetics/problems/06-051.png){width=50%}
+![MKB 6/51.](../figures/rigid_body_kinetics/problems/06-051.png){width=50%}
 
-{{< video https://youtu.be/Q7PV2pxBuwc title="Solution – Problem 06/051" >}}
+{{< video https://youtu.be/Q7PV2pxBuwc title="Solution – MKB 6/51" >}}
 
-**6.** [06-054] *(ans. $\alpha=\frac{6g}{7l}-\frac{12k}{7m}(\sqrt{5}-\sqrt{3})$)*
+**6.** [MKB 6/54] *(ans. $\alpha=\frac{6g}{7l}-\frac{12k}{7m}(\sqrt{5}-\sqrt{3})$)*
 
-![MKB 06-054.](../figures/rigid_body_kinetics/problems/06-054.png){width=50%}
+![MKB 6/54.](../figures/rigid_body_kinetics/problems/06-054.png){width=50%}
 
-**7.** [MKB 07-066] *Dynamic imbalance of a rotating shaft carrying two offset point masses.*
+**7.** [MKB 7/66] *Dynamic imbalance of a rotating shaft carrying two offset point masses.*
 
-![MKB 07-066.](../figures/rigid_body_kinetics/problems/07-066.png){width=50%}
+![MKB 7/66.](../figures/rigid_body_kinetics/problems/07-066.png){width=50%}
 
-{{< video https://youtu.be/HGiVnQbItTI title="Solution – MKB Problem 07/066 A rotating shaft with a mass imbalance" >}}
+{{< video https://youtu.be/HGiVnQbItTI title="Solution – MKB 7/66 A rotating shaft with a mass imbalance" >}}
 
 
 ### Set 21 – General Plane Motion
 
-**1.** [MKB 06-061] *(ans. $\alpha=48.8$ rad/s$^2$ CW, $\bar a_x=0$, $\bar a_y=5$ m/s$^2$)*
+**1.** [MKB 6/61] *(ans. $\alpha=48.8$ rad/s$^2$ CW, $\bar a_x=0$, $\bar a_y=5$ m/s$^2$)*
 
-![MKB 06-061.](../figures/rigid_body_kinetics/problems/06-061.png){width=50%}
+![MKB 6/61.](../figures/rigid_body_kinetics/problems/06-061.png){width=50%}
 
-**2.** [MKB 06-062] *(ans. A: $\alpha_A=\frac{g}{r}\sin\theta$, $\mu_s=0$; B: $\alpha_B=\frac{g}{2r}\sin\theta$, $\mu_s=\frac{1}{2}\tan\theta$)*
+**2.** [MKB 6/62] *(ans. A: $\alpha_A=\frac{g}{r}\sin\theta$, $\mu_s=0$; B: $\alpha_B=\frac{g}{2r}\sin\theta$, $\mu_s=\frac{1}{2}\tan\theta$)*
 
-![MKB 06-062.](../figures/rigid_body_kinetics/problems/06-062.png){width=50%}
+![MKB 6/62.](../figures/rigid_body_kinetics/problems/06-062.png){width=50%}
 
-**3.** [06-063] *(ans. $\bar a=13.80$ ft/sec$^2$ down incline, $F=1.714$ lb up incline)*
+**3.** [MKB 6/63] *(ans. $\bar a=13.80$ ft/sec$^2$ down incline, $F=1.714$ lb up incline)*
 
-![MKB 06-063.](../figures/rigid_body_kinetics/problems/06-063.png){width=50%}
+![MKB 6/63.](../figures/rigid_body_kinetics/problems/06-063.png){width=50%}
 
-**4.** [06-070] *(ans. $a=\frac{8(m+M)g}{3\pi(m+3M)}$ left, $\alpha=\frac{8mg}{3\pi r(m+3M)}$ CW)*
+**4.** [MKB 6/70] *(ans. $a=\frac{8(m+M)g}{3\pi(m+3M)}$ left, $\alpha=\frac{8mg}{3\pi r(m+3M)}$ CW)*
 
-![MKB 06-070.](../figures/rigid_body_kinetics/problems/06-070.png){width=50%}
+![MKB 6/70.](../figures/rigid_body_kinetics/problems/06-070.png){width=50%}
 
-{{< video https://youtu.be/3UvEbjlaBwc title="Solution – Problem 06/070" >}}
+{{< video https://youtu.be/3UvEbjlaBwc title="Solution – MKB 6/70" >}}
 
 
-**5.** [06-076] *(ans. $s=\frac{3d}{2}$)*
+**5.** [MKB 6/76] *(ans. $s=\frac{3d}{2}$)*
 
-![MKB 06-076.](../figures/rigid_body_kinetics/problems/06-076.png){width=50%}
+![MKB 6/76.](../figures/rigid_body_kinetics/problems/06-076.png){width=50%}
 
-**6.** [06-077] *(ans. $N_B=36.4$ N up)*
+**6.** [MKB 6/77] *(ans. $N_B=36.4$ N up)*
 
-![MKB 06-077.](../figures/rigid_body_kinetics/problems/06-077.png){width=50%}
+![MKB 6/77.](../figures/rigid_body_kinetics/problems/06-077.png){width=50%}
 
 ### Set 22 – Impulse and Momentum for Rigid Bodies
 
-**1.** [MKB 06-136] *(ans. $\omega=1.811$ rad/s CCW)*
+**1.** [MKB 6/136] *(ans. $\omega=1.811$ rad/s CCW)*
 
-![MKB 06-136.](../figures/rigid_body_kinetics/problems/06-136.png){width=50%}
+![MKB 6/136.](../figures/rigid_body_kinetics/problems/06-136.png){width=50%}
 
-**2.** [MKB 06-142] *(ans. $\mathbf{v}=\frac{Mu_M\mathbf{E}_x+m\mathbf{v}_m}{M+m}$, $\omega=\frac{12vm}{L(4M+7m)}$ CCW)*
+**2.** [MKB 6/142] *(ans. $\mathbf{v}=\frac{Mu_M\mathbf{E}_x+m\mathbf{v}_m}{M+m}$, $\omega=\frac{12vm}{L(4M+7m)}$ CCW)*
 
-![MKB 06-142.](../figures/rigid_body_kinetics/problems/06-142.png){width=50%}
+![MKB 6/142.](../figures/rigid_body_kinetics/problems/06-142.png){width=50%}
 
-**3.** [06-145] *(ans. $\omega=\frac{3mv_1}{(M+m)L}$ CW)*
+**3.** [MKB 6/145] *(ans. $\omega=\frac{3mv_1}{(M+m)L}$ CW)*
 
-![MKB 06-145.](../figures/rigid_body_kinetics/problems/06-145.png){width=50%}
+![MKB 6/145.](../figures/rigid_body_kinetics/problems/06-145.png){width=50%}
 
-**4.** [06-146] *(ans. $N=2.04$ rev/s)*
+**4.** [MKB 6/146] *(ans. $N=2.04$ rev/s)*
 
-![MKB 06-146.](../figures/rigid_body_kinetics/problems/06-146.png){width=50%}
+![MKB 6/146.](../figures/rigid_body_kinetics/problems/06-146.png){width=50%}
 
-**5.** [06-148] *(ans. $\omega=1.593$ rad/s CCW, $n=91.7\%$)*
+**5.** [MKB 6/148] *(ans. $\omega=1.593$ rad/s CCW, $n=91.7\%$)*
 
-![MKB 06-148.](../figures/rigid_body_kinetics/problems/06-148.png){width=50%}
+![MKB 6/148.](../figures/rigid_body_kinetics/problems/06-148.png){width=50%}
 
-**6.** [06-155] *(ans. $t=\frac{2v_0}{g(7\mu_k\cos\theta-2\sin\theta)}$)*
+**6.** [MKB 6/155] *(ans. $t=\frac{2v_0}{g(7\mu_k\cos\theta-2\sin\theta)}$)*
 
-![MKB 06-155.](../figures/rigid_body_kinetics/problems/06-155.png){width=50%}
+![MKB 6/155.](../figures/rigid_body_kinetics/problems/06-155.png){width=50%}
 
-{{< video https://youtu.be/0N8tDgnrXNA title="Solution – Problem 06/155" >}}
+{{< video https://youtu.be/0N8tDgnrXNA title="Solution – MKB 6/155" >}}
 
 
 

@@ -350,42 +350,42 @@ Place each force in its category, then press **Check**.
 
 *The following problems are from Set 11 – Power, Work and Energy.*
 
-**1.** [MKB 03-128] Only the gravitational force acts on the spacecraft, so energy is conserved. Use conservation of energy. *(ans. $v_B = 26\,300$ km/h)*
+**1.** [MKB 3/128] Only the gravitational force acts on the spacecraft, so energy is conserved. Use conservation of energy. *(ans. $v_B = 26\,300$ km/h)*
 
-![MKB 03-128.](../figures/power_work_energy/03-128.png){width=50%}
+![MKB 3/128.](../figures/power_work_energy/03-128.png){width=50%}
 
-**2.** [MKB 03-080] *(ans. (a) no motion; (b) $v_B = 5.62$ m/s)*
+**2.** [MKB 3/80] *(ans. (a) no motion; (b) $v_B = 5.62$ m/s)*
 
-![MKB 03-080.](../figures/power_work_energy/03-080.png){width=50%}
+![MKB 3/80.](../figures/power_work_energy/03-080.png){width=50%}
 
-**3.** [MKB 03-084] *(ans. (a) $v=2.56$ m/s; (b) $x=98.9$ mm)*
+**3.** [MKB 3/84] *(ans. (a) $v=2.56$ m/s; (b) $x=98.9$ mm)*
 
-![MKB 03-084.](../figures/power_work_energy/03-084.png){width=50%}
+![MKB 3/84.](../figures/power_work_energy/03-084.png){width=50%}
 
-**4.** [MKB 03-094] *(ans. (a) $N_B=48$ N right; (b) $N_B'=29.4$ N right; (c) $N_C=17.63$ N down; (d) $N_D=29.4$ N left)*
+**4.** [MKB 3/94] *(ans. (a) $N_B=48$ N right; (b) $N_B'=29.4$ N right; (c) $N_C=17.63$ N down; (d) $N_D=29.4$ N left)*
 
-![MKB 03-094.](../figures/power_work_energy/03-094.png){width=50%}
+![MKB 3/94.](../figures/power_work_energy/03-094.png){width=50%}
 
-**5.** [MKB 03-101] *(ans. (a) $N_B=4mg$; (b) $N_C=7mg$; (c) $s=\frac{4R}{\sqrt{3}(1+\mu_k)}$)*
+**5.** [MKB 3/101] *(ans. (a) $N_B=4mg$; (b) $N_C=7mg$; (c) $s=\frac{4R}{\sqrt{3}(1+\mu_k)}$)*
 
-![MKB 03-101.](../figures/power_work_energy/03-101.png){width=50%}
+![MKB 3/101.](../figures/power_work_energy/03-101.png){width=50%}
 
-**6.** [MKB 03-263] *(ans. $R=46.7$ N)*
+**6.** [MKB 3/263] *(ans. $R=46.7$ N)*
 
-![MKB 03-263.](../figures/power_work_energy/03-263.png){width=50%}
+![MKB 3/263.](../figures/power_work_energy/03-263.png){width=50%}
 
 **7.** [OOR Exercise 5-1]
 
-![O'Reilly Primer, Exercise 5.1.](../figures/power_work_energy/oor_5_1.png){width=70%}
+![O'Reilly, Exercise 5.1.](../figures/power_work_energy/oor_5_1.png){width=70%}
 
 **8.** [OOR Exercise 5-4]
 
-![O'Reilly Primer, Exercise 5.4.](../figures/power_work_energy/oor_5_4.png){width=70%}
+![O'Reilly, Exercise 5.4.](../figures/power_work_energy/oor_5_4.png){width=70%}
 
 **9.** [OOR Exercises 5-6 & 5-7]
 
-![O'Reilly Primer, Exercises 5.6 and 5.7.](../figures/power_work_energy/oor_5_6_7.png){width=70%}
+![O'Reilly, Exercises 5.6 and 5.7.](../figures/power_work_energy/oor_5_6_7.png){width=70%}
 
 **10.** [OOR Exercises 5-8 & 5-9]
 
-![O'Reilly Primer, Exercises 5.8 and 5.9.](../figures/power_work_energy/oor_5_8_9.png){width=70%}
+![O'Reilly, Exercises 5.8 and 5.9.](../figures/power_work_energy/oor_5_8_9.png){width=70%}

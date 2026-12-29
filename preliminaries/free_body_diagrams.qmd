@@ -2,17 +2,326 @@
 title: "Free Body Diagrams"
 ---
 
-Recall the following table taken from the Hibbeler Statics textbook. It summarizes the constraint resultant forces and moments due to various types of supports.
+A support restricts the motion of a body, and it does so by exerting forces and moments on it.
 
-![](../figures/free_body_diagrams/fbd1.png){width=80%}
+::: {.content-visible when-format="html"}
+Choose a support below, then try to move the bar. Each motion is either free or blocked. When a motion is blocked, the reaction that blocks it appears in red on the free body diagram. The pale arrows are the reactions that the support can exert.
 
-![](../figures/free_body_diagrams/fbd2.png){width=80%}
+```{=html}
+<div id="support-sim" class="support-sim">
+  <div class="ss-chips" role="group" aria-label="Type of support"></div>
+  <svg viewBox="0 0 760 350" role="img" aria-label="Left: a bar held by the chosen support. Right: the free body diagram of the bar with the reactions of the support.">
+    <defs>
+      <marker id="ss-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker>
+      <marker id="ss-ghost" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d5b1ac"/></marker>
+      <marker id="ss-try" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+      <pattern id="ss-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#5d6d7e" stroke-width="1.6"/></pattern>
+    </defs>
+    <line x1="380" y1="14" x2="380" y2="338" stroke="#dee2e6"/>
+    <text x="190" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#27262b">Support: drag the bar</text>
+    <text x="570" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#27262b">Free body diagram of the bar</text>
+    <g class="ss-left"></g>
+    <g class="ss-right"></g>
+  </svg>
+  <div class="ss-status" aria-live="polite"></div>
+  <div class="ss-tests" role="group" aria-label="Motions to try"></div>
+  <div class="ss-controls">
+    <label class="ss-tilt">Tilt of the support, <i>&theta;</i> = <span class="ss-tilt-val"></span>&deg;
+      <input class="form-range ss-tilt-in" type="range" min="-50" max="50" step="1"></label>
+    <button type="button" class="btn btn-primary btn-sm ss-play">Pause</button>
+  </div>
+  <div class="ss-rule"></div>
+</div>
+<style>
+  .support-sim { border: 1px solid var(--bs-border-color, #dee2e6); border-radius: 0.5rem; padding: 0.75rem; margin: 1rem 0; }
+  .support-sim svg { width: 100%; height: auto; display: block; user-select: none; -webkit-user-select: none; }
+  .support-sim .ss-bar { cursor: grab; touch-action: none; }
+  .support-sim .ss-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.5rem; }
+  .support-sim .ss-status { font-weight: 600; min-height: 3em; margin: 0.25rem 0; }
+  .support-sim .ss-status.free { color: #1e8449; }
+  .support-sim .ss-status.blocked { color: #c0392b; }
+  .support-sim .ss-tests { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; }
+  .support-sim .ss-tests button { text-align: left; border: 2px solid transparent; background: #f8f9fa; border-radius: 0.375rem; padding: 0.4rem 0.6rem; font-size: 0.9rem; color: inherit; }
+  .support-sim .ss-tests button:hover { border-color: #ced4da; }
+  .support-sim .ss-tests button.on { border-color: #1f5fbf; }
+  .support-sim .ss-tests b { display: block; font-size: 1rem; }
+  .support-sim .ss-tests .free b { color: #1e8449; }
+  .support-sim .ss-tests .blocked b { color: #c0392b; }
+  .support-sim .ss-controls { display: flex; align-items: center; gap: 1rem; margin-top: 0.6rem; font-size: 0.9rem; min-height: 3rem; }
+  .support-sim .ss-tilt { flex: 1; }
+  .support-sim .ss-controls .ss-play { margin-left: auto; }
+  .support-sim .ss-rule { margin-top: 0.4rem; }
+  @media (max-width: 600px) { .support-sim .ss-tests { grid-template-columns: 1fr 1fr; } }
+</style>
+<script>
+(function () {
+  const root = document.getElementById("support-sim");
+  if (!root) return;
+  const NS = "http://www.w3.org/2000/svg", q = s => root.querySelector(s), svg = q("svg");
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+  const RAD = Math.PI / 180, clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+
+  // Local frame at the end A of the bar: x along the surface (rod, slot), y away from the support.
+  // Each support says which motions it blocks: slide (x), push (toward the support), pull (away), turn.
+  const S = {
+    cable:   { name: "Cable", tilt: 20, pull: 1, xmax: 45, slide: "Swing about the anchor", n: "along the cable",
+      rule: "<b>One unknown:</b> a tension <b>F</b> along the cable. A cable can only pull on the bar; pushed, it goes slack." },
+    link:    { name: "Weightless link", tilt: 30, push: 1, pull: 1, xmax: 45, slide: "Swing about the pin", n: "along the link",
+      rule: "<b>One unknown:</b> a force <b>F</b> along the link. Unlike a cable, a link can pull or push." },
+    roller:  { name: "Roller", tilt: 25, push: 1, xmax: 50, slide: "Slide along the surface", n: "perpendicular to the surface",
+      rule: "<b>One unknown:</b> a force <b>F</b> perpendicular to the surface, pushing on the bar." },
+    rocker:  { name: "Rocker", tilt: -20, push: 1, xmax: 24, slide: "Slide along the surface", n: "perpendicular to the surface",
+      rule: "<b>One unknown:</b> a force <b>F</b> perpendicular to the surface, pushing on the bar." },
+    surface: { name: "Smooth surface", tilt: -20, push: 1, xmax: 50, slide: "Slide along the surface", n: "perpendicular to the surface",
+      rule: "<b>One unknown:</b> a force <b>F</b> perpendicular to the surface. The surface is smooth, so there is no friction along it." },
+    slot:    { name: "Pin in a smooth slot", tilt: 30, push: 1, pull: 1, xmax: 50, slide: "Slide along the slot", n: "perpendicular to the slot",
+      rule: "<b>One unknown:</b> a force <b>F</b> perpendicular to the slot. Either side of the slot can push, so <b>F</b> can point either way." },
+    collar:  { name: "Collar, pinned", tilt: 25, push: 1, pull: 1, xmax: 50, slide: "Slide along the rod", n: "perpendicular to the rod",
+      rule: "<b>One unknown:</b> a force <b>F</b> perpendicular to the rod. The pin lets the bar rotate, so there is no moment." },
+    pin:     { name: "Pin or hinge", push: 1, pull: 1, hold: 1, slide: "Move sideways", n: "vertically", t: "horizontally", fn: "y", ft: "x", ts: 1,
+      rule: "<b>Two unknowns:</b> the components <b>F</b><sub>x</sub> and <b>F</b><sub>y</sub>. The resultant is not along the bar in general." },
+    fcollar: { name: "Collar, fixed to bar", tilt: 25, push: 1, pull: 1, turn: 1, xmax: 50, slide: "Slide along the rod", n: "perpendicular to the rod",
+      rule: "<b>Two unknowns:</b> a force <b>F</b> perpendicular to the rod and a moment <b>M</b>. The bar cannot rotate relative to the rod." },
+    fixed:   { name: "Fixed support", tilt: -90, locked: 1, push: 1, pull: 1, hold: 1, turn: 1, slide: "Move up or down", n: "horizontally", t: "vertically", fn: "x", ft: "y", ts: -1, beta: 90,
+      rule: "<b>Three unknowns:</b> the components <b>F</b><sub>x</sub> and <b>F</b><sub>y</sub>, and a moment <b>M</b>. Nothing can move." }
+  };
+  const TESTS = ["slide", "push", "pull", "turn"];
+  const reduced = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const st = { key: "cable", theta: 20, test: "slide", auto: true, playing: !reduced, phase: 0, drag: null };
+  const ARM = 95;                                   // length of the cable and of the link
+  const blocked = (s, t) => !!(t === "slide" ? s.hold : s[t]);
+
+  // What the bar is asked to do -> what moves and which reactions appear
+  function resolve(d) {
+    const s = S[st.key], r = { x: 0, y: 0, a: 0, Rt: 0, Rn: 0, M: 0 };
+    if (s.hold) r.Rt = -d.x / 45; else r.x = clamp(d.x, -s.xmax, s.xmax);
+    if (d.y > 0) { if (s.pull) r.Rn = -d.y / 45; else r.y = Math.min(d.y, 45); }
+    if (d.y < 0) { if (s.push) r.Rn = -d.y / 45; else r.y = Math.max(d.y, -35); }
+    if (s.turn) r.M = -d.a / 0.4; else r.a = clamp(d.a, -0.5, 0.5);
+    for (const k of ["Rt", "Rn", "M"]) r[k] = clamp(r[k], -1, 1);
+    return r;
+  }
+  function demand() {
+    if (st.drag) return st.drag.d;
+    const p = st.phase * 2 * Math.PI, one = (1 - Math.cos(p)) / 2, two = Math.sin(p);
+    return { x: st.test === "slide" ? 45 * two : 0, y: st.test === "push" ? -45 * one : st.test === "pull" ? 45 * one : 0, a: st.test === "turn" ? 0.4 * two : 0 };
+  }
+
+  // ---------- drawing ----------
+  const left = q(".ss-left"), right = q(".ss-right");
+  const LX = 190, RX = 570, AY = 205;
+  const steel = { fill: "#c9d3dc", stroke: "#34495e", "stroke-width": 1.6 };
+  function ground(g, y, w) {
+    el("rect", { x: -w, y, width: 2 * w, height: 12, fill: "url(#ss-hatch)" }, g);
+    el("line", { x1: -w, y1: y, x2: w, y2: y, stroke: "#34495e", "stroke-width": 2.2 }, g);
+  }
+  function bar(g, s, a, cls) {                       // a: rotation in radians, counterclockwise
+    const b = el("g", { transform: `rotate(${-(s.beta || 52) - a / RAD})`, class: cls || "" }, g);
+    el("path", { d: "M0 -12H135q7 6 0 12q-7 6 0 12H0" + (s.beta ? "z" : "a12 12 0 0 1 0 -24z"), fill: "#a9c9e8", stroke: "#1b4f72", "stroke-width": 1.8 }, b);
+    return b;
+  }
+  const dot = (g, y) => el("circle", { cx: 0, cy: y || 0, r: 4, fill: "#fff", stroke: "#1b4f72", "stroke-width": 1.8 }, g);
+
+  function drawLeft(r) {
+    left.textContent = "";
+    const s = S[st.key], k = st.key;
+    const f = el("g", { transform: `translate(${LX},${AY}) rotate(${-st.theta})` }, left);
+    let ax = r.x, ay = -r.y;                          // position of A in the frame, y down
+    const swing = k === "cable" || k === "link";
+    if (swing) { const c = r.x / ARM, L = ARM + r.y; ax = L * Math.sin(c); ay = ARM - L * Math.cos(c); }
+    const at = (x, y, rot) => el("g", { transform: `translate(${x},${y}) rotate(${rot || 0})` }, f);
+    const roll = (y, rad) => { const w = at(ax, ay + y, r.x / rad / RAD);
+      el("circle", { r: rad, ...steel }, w);
+      for (const u of [0, 90]) el("line", { x1: -rad, x2: rad, y1: 0, y2: 0, stroke: "#8596a6", transform: `rotate(${u})` }, w); };
+    if (k === "cable") {
+      ground(f, ARM, 50);
+      const sag = Math.sqrt(Math.max(0, -r.y) * 60);  // a pushed cable goes slack
+      el("path", { d: `M0 ${ARM}Q${ax / 2 - sag * 1.3} ${(ARM + ay) / 2} ${ax} ${ay}`, fill: "none", stroke: "#7d5021", "stroke-width": 3 }, f);
+      dot(f, ARM);
+    } else if (k === "link") {
+      ground(f, ARM + 14, 50);
+      el("path", { d: `M-14 ${ARM + 14}L0 ${ARM - 4}L14 ${ARM + 14}z`, ...steel }, f);
+      el("line", { x1: 0, y1: ARM, x2: ax, y2: ay, stroke: "#34495e", "stroke-width": 13, "stroke-linecap": "round" }, f);
+      el("line", { x1: 0, y1: ARM, x2: ax, y2: ay, stroke: "#c9d3dc", "stroke-width": 10, "stroke-linecap": "round" }, f);
+      dot(f, ARM);
+    } else if (k === "roller") { ground(f, 20, 105); roll(0, 20); }
+    else if (k === "rocker") {
+      ground(f, 42, 105);
+      const u = 42 * Math.sin(0.68), v = 42 * Math.cos(0.68);
+      el("path", { d: `M-11 -4L${-u} ${v}A42 42 0 0 0 ${u} ${v}L11 -4z`, ...steel }, at(ax, ay, r.x / 42 / RAD));
+    } else if (k === "surface") ground(f, 0, 105);
+    else if (k === "slot") {
+      ground(f, 17, 105);
+      const top = at(0, -17); el("rect", { x: -105, y: -12, width: 210, height: 12, fill: "url(#ss-hatch)" }, top);
+      el("line", { x1: -105, x2: 105, y1: 0, y2: 0, stroke: "#34495e", "stroke-width": 2.2 }, top);
+      roll(0, 15.5);
+    } else if (k === "collar" || k === "fcollar") {
+      for (const e of [-1, 1]) { const w = at(e * 105, 0, -90 * e); ground(w, 0, 20); }
+      el("rect", { x: -105, y: -4, width: 210, height: 8, ...steel }, f);
+      el("rect", { x: ax - 24, y: -14, width: 48, height: 28, rx: 3, ...steel }, f);
+    } else if (k === "pin") {
+      ground(f, 34, 45); el("path", { d: "M-24 34L-9 -5A10 10 0 0 1 9 -5L24 34z", ...steel }, f);
+    } else if (k === "fixed") ground(f, 0, 62);
+    const g = at(ax, k === "surface" ? ay - 13 : ay);
+    const b = bar(g, s, r.a, "ss-bar");
+    b.addEventListener("pointerdown", startDrag);
+    if (k === "fcollar") el("circle", { r: 5, fill: "#1b4f72" }, g);
+    else if (k !== "fixed" && k !== "surface") dot(g);
+
+    // the motion being tried, drawn only when the support blocks it
+    const d = demand(), tryIt = (x1, y1, x2, y2) => el("line", { x1, y1, x2, y2, stroke: "#1f5fbf", "stroke-width": 3, "stroke-dasharray": "6 4", "marker-end": "url(#ss-try)" }, f);
+    if (Math.abs(r.Rn) > 0.08) { const L = 22 + 30 * Math.abs(r.Rn); r.Rn > 0 ? tryIt(-36, -28 - L, -36, -28) : tryIt(-36, -28, -36, -28 - L); }
+    if (Math.abs(r.Rt) > 0.08) { const L = 22 + 30 * Math.abs(r.Rt), e = Math.sign(d.x); tryIt(-52 - e * L / 2, -28, -52 + e * L / 2, -28); }
+    if (Math.abs(r.M) > 0.08) arc(f, 78, 100, 100 + 45 * Math.abs(r.M), d.a > 0, "#1f5fbf", "ss-try", 3, "6 4");
+  }
+  // arc about the origin between two angles (degrees, counterclockwise from local x)
+  function arc(g, R, a1, a2, ccw, color, marker, w, dash) {
+    const P = a => `${R * Math.cos(a * RAD)} ${-R * Math.sin(a * RAD)}`;
+    el("path", { d: ccw ? `M${P(a1)}A${R} ${R} 0 0 0 ${P(a2)}` : `M${P(a2)}A${R} ${R} 0 0 1 ${P(a1)}`, fill: "none", stroke: color, "stroke-width": w, "stroke-dasharray": dash || "none", "marker-end": `url(#${marker})` }, g);
+  }
+  function drawRight(r) {
+    right.textContent = "";
+    const s = S[st.key], k = st.key;
+    const sw = k === "cable" || k === "link" ? r.x / ARM / RAD : 0;     // the force follows the cable or link
+    const rot = -st.theta + sw;
+    // the bar keeps the orientation it has on the left
+    const b0 = el("g", { transform: `translate(${RX},${AY}) rotate(${-st.theta})` }, right);
+    bar(k === "surface" ? el("g", { transform: "translate(0,-13)" }, b0) : b0, s, r.a);
+    if (k !== "fixed" && k !== "surface" && k !== "fcollar") dot(b0);
+    if (k === "fcollar") { el("rect", { x: -24, y: -14, width: 48, height: 28, rx: 3, ...steel }, b0); }
+    const f = el("g", { transform: `translate(${RX},${AY}) rotate(${rot})` }, right);
+    const label = (x, y, main, sub, color) => {
+      const c = Math.cos(rot * RAD), n = Math.sin(rot * RAD);
+      const t = el("text", { x: RX + x * c - y * n, y: AY + x * n + y * c + 6, "text-anchor": "middle", "font-size": 19, "font-family": "Georgia, serif", fill: color }, right);
+      el("tspan", { "font-weight": 700 }, t).textContent = main;
+      if (sub) el("tspan", { dy: 5, "font-size": 13, "font-style": "italic" }, t).textContent = sub;
+    };
+    const gap = k === "fcollar" ? 16 : 3;
+    // v in [-1, 1]: the reaction now; 0 shows a faint arrow for the reaction the support can give
+    const style = v => Math.abs(v) > 0.08 ? ["#c0392b", "ss-red", 4] : ["#d5b1ac", "ss-ghost", 3];
+    if (s.push || s.pull) {
+      const [c, m, w] = style(r.Rn), L = 42 + 30 * Math.abs(r.Rn);
+      const toward = Math.abs(r.Rn) > 0.08 ? r.Rn < 0 : !s.push;       // tension pulls the bar toward the support
+      el("line", toward ? { x1: 0, y1: gap, x2: 0, y2: gap + L, stroke: c, "stroke-width": w, "marker-end": `url(#${m})` }
+                        : { x1: 0, y1: gap + L, x2: 0, y2: gap, stroke: c, "stroke-width": w, "marker-end": `url(#${m})` }, f);
+      label(0, gap + L + 18, "F", s.fn, c);
+    }
+    if (s.hold) {
+      const [c, m, w] = style(r.Rt), e = Math.abs(r.Rt) > 0.08 ? Math.sign(r.Rt) : s.ts, L = 42 + 30 * Math.abs(r.Rt);
+      el("line", { x1: 0, y1: 0, x2: e * L, y2: 0, stroke: c, "stroke-width": w, "marker-end": `url(#${m})` }, f);
+      label(e * (L + 18), 0, "F", s.ft, c);
+    }
+    if (s.turn) {
+      const [c, m, w] = style(r.M);
+      arc(f, 50, 170, 255, Math.abs(r.M) > 0.08 ? r.M > 0 : true, c, m, w);
+      label(-58, 44, "M", "", c);
+    }
+  }
+
+  // ---------- text ----------
+  const chips = q(".ss-chips"), tests = q(".ss-tests"), status = q(".ss-status"), tiltIn = q(".ss-tilt-in"), play = q(".ss-play");
+  const force = (s, dir) => `<b>F</b>${dir ? `<sub>${dir}</sub>` : ""}`;
+  const words = {
+    slide: s => s.slide, push: () => "Push toward the support", pull: () => "Pull away from the support", turn: () => "Rotate about the end"
+  };
+  const answer = (s, t) => !blocked(s, t) ? (t === "slide" || t === "turn" ? "Free" : t === "push" ? "Free: goes slack" : "Free: lifts off")
+    : "Blocked: " + (t === "turn" ? "M" : "F" + (t === "slide" ? s.ft : s.fn || ""));
+  function say(t) {
+    const s = S[st.key];
+    if (!t) { status.className = "ss-status"; status.textContent = "Drag the bar near the support to move it, or near its free end to rotate it."; return; }
+    const b = blocked(s, t);
+    status.className = "ss-status " + (b ? "blocked" : "free");
+    if (t === "turn") status.innerHTML = b ? "Rotation is blocked, so the support exerts a moment <b>M</b> on the bar." : "The bar is free to rotate, so there is no reaction moment.";
+    else if (t === "slide") status.innerHTML = b ? `Translation is blocked, so the support exerts a force ${force(s, s.ft)} acting ${s.t}.` : "The bar is free to move this way, so there is no force in this direction.";
+    else status.innerHTML = b ? `Translation is blocked, so the support exerts a force ${force(s, s.fn)} acting ${s.n}.` : (t === "push" ? "The cable goes slack: it cannot push back." : "The bar lifts off: nothing holds it back, so there is no force.");
+  }
+  let shown = "";
+  function text() {
+    const active = st.drag ? st.drag.t : st.test, id = [st.key, active, !!st.drag].join();
+    if (id === shown) return; shown = id;
+    const s = S[st.key];
+    [...chips.children].forEach(c => { const on = c.dataset.k === st.key; c.className = "btn btn-sm " + (on ? "btn-primary" : "btn-outline-secondary"); c.setAttribute("aria-pressed", on); });
+    [...tests.children].forEach(c => { const t = c.dataset.t;
+      c.className = (blocked(s, t) ? "blocked" : "free") + (t === active ? " on" : ""); c.setAttribute("aria-pressed", t === active);
+      const a = answer(s, t); c.innerHTML = `${words[t](s)}<b>${a.replace(/F([xy])$/, "F<sub>$1</sub>")}</b>`; });
+    q(".ss-rule").innerHTML = s.rule;
+    q(".ss-tilt").style.visibility = s.tilt === undefined || s.locked ? "hidden" : "visible";
+    say(active);
+  }
+  function draw() { const r = resolve(demand()); drawLeft(r); drawRight(r); text();
+    tiltIn.value = st.theta; q(".ss-tilt-val").textContent = st.theta; play.textContent = st.playing ? "Pause" : "Play"; }
+
+  // ---------- controls ----------
+  function choose(k) { st.key = k; st.theta = S[k].tilt || 0; st.test = "slide"; st.phase = 0; st.auto = true; st.drag = null; if (reduced) st.phase = 0.25; draw(); }
+  function run(t) { st.test = t; st.auto = false; st.phase = reduced ? (t === "slide" || t === "turn" ? 0.25 : 0.5) : 0; st.playing = !reduced; draw(); }
+  for (const k in S) { const c = document.createElement("button"); c.type = "button"; c.dataset.k = k; c.textContent = S[k].name; c.addEventListener("click", () => choose(k)); chips.appendChild(c); }
+  for (const t of TESTS) { const c = document.createElement("button"); c.type = "button"; c.dataset.t = t; c.addEventListener("click", () => run(t)); tests.appendChild(c); }
+  tiltIn.addEventListener("input", () => { st.theta = +tiltIn.value; draw(); });
+  play.addEventListener("click", () => { st.playing = !st.playing; draw(); });
+
+  // drag the bar: near the support it translates, near the free end it rotates
+  function local(e) {
+    const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY;
+    const w = p.matrixTransform(svg.getScreenCTM().inverse()), x = w.x - LX, y = w.y - AY, c = Math.cos(st.theta * RAD), n = Math.sin(st.theta * RAD);
+    return { x: x * c - y * n, y: -(x * n + y * c) };
+  }
+  function startDrag(e) {
+    e.preventDefault(); const p = local(e);
+    st.drag = { p, mode: Math.hypot(p.x, p.y) > 85 ? "turn" : "move", d: { x: 0, y: 0, a: 0 }, t: "" }; draw();
+  }
+  window.addEventListener("pointermove", e => {
+    if (!st.drag) return;
+    const p = local(e), g = st.drag;
+    if (g.mode === "turn") { let a = Math.atan2(p.y, p.x) - Math.atan2(g.p.y, g.p.x); a = Math.atan2(Math.sin(a), Math.cos(a)); g.d.a = a; g.t = Math.abs(a) > 0.03 ? "turn" : ""; }
+    else { g.d.x = p.x - g.p.x; g.d.y = p.y - g.p.y; const X = Math.abs(g.d.x), Y = Math.abs(g.d.y); g.t = Math.max(X, Y) < 4 ? "" : X > Y ? "slide" : g.d.y > 0 ? "pull" : "push"; }
+    draw();
+  });
+  const stop = () => { if (!st.drag) return; if (st.drag.t) { st.test = st.drag.t; st.auto = false; } st.drag = null; st.phase = 0; st.playing = false; draw(); };
+  window.addEventListener("pointerup", stop); window.addEventListener("pointercancel", stop);
+  svg.addEventListener("touchmove", e => { if (st.drag) e.preventDefault(); }, { passive: false });
+
+  // ---------- animation ----------
+  let last = null, seen = true;
+  if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => { seen = e.isIntersecting; last = null; })).observe(root);
+  function tick(t) {
+    if (st.playing && seen && !st.drag) {
+      if (last !== null) {
+        st.phase += Math.min(0.05, (t - last) / 1000) / 3;
+        if (st.phase >= 1) { st.phase = 0; if (st.auto) st.test = TESTS[(TESTS.indexOf(st.test) + 1) % 4]; }
+        draw();
+      }
+      last = t;
+    } else last = null;
+    requestAnimationFrame(tick);
+  }
+  const title2 = svg.querySelectorAll(":scope > text")[1];
+  // stack the two panels on narrow screens
+  const fit = () => { const n = root.clientWidth < 520; svg.setAttribute("viewBox", n ? "0 0 380 690" : "0 0 760 350");
+    right.setAttribute("transform", n ? "translate(-380,340)" : ""); const h = title2; h.setAttribute("transform", n ? "translate(-380,340)" : ""); svg.querySelector("line[x1='380']").style.display = n ? "none" : ""; };
+  fit(); window.addEventListener("resize", fit);
+  choose("cable");
+  requestAnimationFrame(tick);
+  root.supportSim = { st, S, TESTS, resolve, demand, choose, run, draw, blocked };   // used by tests
+})();
+</script>
+```
+
+*The supports are those of Hibbeler, Statics, Table 5–1.*
+:::
+
+::: {.content-visible unless-format="html"}
+The following table summarizes the constraint resultant forces and moments due to various types of supports. *An interactive version is available in the online version of these notes.*
+
+![Supports and their reactions. Source: Hibbeler, *Statics*, Table 5–1.](../figures/free_body_diagrams/fbd1.png){width=80%}
+
+![Supports and their reactions (continued). Source: Hibbeler, *Statics*, Table 5–1.](../figures/free_body_diagrams/fbd2.png){width=80%}
+:::
 
 ::: {.callout-tip title="Think!"}
-**Question:** What is the general rule which encompasses all the cases in the above table and more?
+**Question:** What is the general rule which encompasses all the above supports and more?
 
 ::: {.callout-note title="Answer" collapse="true"}
-Whenever translation in a certain direction is constrained, a constraint force in that direction enforces the constraint. Whenever rotation along a certain axis is constrained, a constraint moment along the same axis results.
+Whenever translation in a certain direction is constrained, a constraint force in that direction enforces the constraint. Whenever rotation about a certain axis is constrained, a constraint moment about the same axis results.
 :::
 :::
 
@@ -35,7 +344,7 @@ Choose one answer per question and press **Check answer**. You have two attempts
 ::::: {.quiz-question qid="fbd-q1" answer="b"}
 **1.** How many unknown reaction components act on the beam?
 
-![](../figures/free_body_diagrams/quiz/p1.png){width=55%}
+![](../figures/free_body_diagrams/problems/p1_setup){width=55%}
 
 a. 2
 b. 3
@@ -52,7 +361,7 @@ The pin at $O$ gives two components, $O_x$ and $O_y$; the roller gives one norma
 ::::: {.quiz-question qid="fbd-q2" answer="c"}
 **2.** What does the fixed support at $O$ exert on the beam?
 
-![](../figures/free_body_diagrams/quiz/p2.png){width=55%}
+![](../figures/free_body_diagrams/problems/p2_setup){width=55%}
 
 a. A force only
 b. A moment only
@@ -69,7 +378,7 @@ A fixed support prevents both translation and rotation, so it exerts a force and
 ::::: {.quiz-question qid="fbd-q3" answer="b"}
 **3.** The roller at $B$ pushes on the beam in which direction?
 
-![](../figures/free_body_diagrams/quiz/p3.png){width=40%}
+![](../figures/free_body_diagrams/problems/p3_setup){width=40%}
 
 a. Vertically
 b. Horizontally
@@ -86,7 +395,7 @@ A roller pushes normal to the surface it rolls on, here the vertical wall.
 ::::: {.quiz-question qid="fbd-q4" answer="c"}
 **4.** The cable at $B$ pulls on the beam
 
-![](../figures/free_body_diagrams/quiz/p5.png){width=50%}
+![](../figures/free_body_diagrams/problems/p5_setup){width=50%}
 
 a. straight up.
 b. along the beam, toward $A$.
@@ -103,7 +412,7 @@ A cable can only pull, and only along its own length.
 ::::: {.quiz-question qid="fbd-q5" answer="c"}
 **5.** How many forces act on disk $A$? The surfaces are smooth.
 
-![](../figures/free_body_diagrams/quiz/p6.png){width=40%}
+![](../figures/free_body_diagrams/problems/p6_setup){width=40%}
 
 a. 2
 b. 3
@@ -120,7 +429,7 @@ The weight, the normal force from the left wall, the normal force from the incli
 ::::: {.quiz-question qid="fbd-q6" answer="a"}
 **6.** One rope runs from $B$ over the pulley at $D$ down to the bar. How do the tensions in the two rope segments compare?
 
-![](../figures/free_body_diagrams/quiz/p8.png){width=45%}
+![](../figures/free_body_diagrams/problems/p8_setup){width=45%}
 
 a. They are equal.
 b. They are in the ratio $2:1$.
@@ -153,112 +462,112 @@ This is the general rule: a constrained translation gives a constraint force, an
 
 **1.** Draw the FBD of the horizontal beam.
 
-![](../figures/free_body_diagrams/problems/p1_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p1_setup){width=60%}
 
 <!-- ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p1_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p1_fbd){width=60%}
 ::: -->
 
 **2.** Draw the FBD of the horizontal beam.
 
-![](../figures/free_body_diagrams/problems/p2_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p2_setup){width=50%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p2_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p2_fbd){width=50%}
 :::
 
 **3.** Draw the FBD of angled beam $AB$.
 
-![](../figures/free_body_diagrams/problems/p3_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p3_setup){width=35%}
 
 <!-- ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p3_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p3_fbd){width=35%}
 ::: -->
 
 **4.** Draw the FBD of the bar.
 
-![](../figures/free_body_diagrams/problems/p4_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p4_setup){width=65%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p4_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p4_fbd){width=50%}
 :::
 
 **5.** Draw the FBD of beam $AB$.
 
-![](../figures/free_body_diagrams/problems/p5_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p5_setup){width=50%}
 
 <!-- ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p5_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p5_fbd){width=50%}
 ::: -->
 
 **6.** Draw the FBDs of disks $A$ and $B$ each separately.
 
-![](../figures/free_body_diagrams/problems/p6_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p6_setup){width=40%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p6_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p6_fbd){width=50%}
 :::
 
 **7.** Draw the FBD of the bar.
 
-![](../figures/free_body_diagrams/problems/p7_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p7_setup){width=50%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p7_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p7_fbd){width=50%}
 :::
 
-**8.** Draw the FBD of bar $AB$.
+**8.** Draw the FBD of bar $AC$.
 
-![](../figures/free_body_diagrams/problems/p8_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p8_setup){width=50%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p8_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p8_fbd){width=50%}
 :::
 
 **9.** Draw the FBD of the horizontal beam. What are the forces acting at $A$ and $B$?
 
-![](../figures/free_body_diagrams/problems/p9_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p9_setup){width=50%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p9_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p9_fbd){width=60%}
 :::
 
 **10.** The cylinder of mass $m$ is in equilibrium. What forces act on it? Gravity acts vertically downwards (same direction as the drawn force $\mathbf{P}$).
 
-![](../figures/free_body_diagrams/problems/p10_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p10_setup){width=38%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p10_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p10_fbd){width=50%}
 :::
 
 **11.** Draw the FBD of the beam.
 
-![](../figures/free_body_diagrams/problems/p11_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p11_setup){width=50%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p11_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p11_fbd){width=50%}
 :::
 
 **12.** Draw the FBDs of bars $AB$ and $BC$.
 
-![](../figures/free_body_diagrams/problems/p12_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p12_setup){width=50%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p12_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p12_fbd){width=60%}
 :::
 
 **13.** Draw the FBDs of bars $AC$ and $ED$.
 
-![](../figures/free_body_diagrams/problems/p13_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p13_setup){width=35%}
 
 <!-- ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p13_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p13_fbd){width=60%}
 ::: -->
 
 <!-- **14.** Draw the FBD of each pulley.
 
-![](../figures/free_body_diagrams/problems/p14_setup.png){width=50%}
+![](../figures/free_body_diagrams/problems/p14_setup){width=25%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p14_fbd.png){width=50%}
+![](../figures/free_body_diagrams/problems/p14_fbd){width=50%}
 ::: -->

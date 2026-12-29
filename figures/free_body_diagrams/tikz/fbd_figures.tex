@@ -1,0 +1,344 @@
+% Figures for the Free Body Diagrams exercises and quiz.
+% One page per figure, in the order p1_setup, p1_fbd, ..., p14_setup, p14_fbd.
+% Run ./build.sh in this folder to regenerate the SVG files.
+\documentclass[tikz,multi=tikzpicture,border=4pt]{standalone}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,patterns,decorations.pathmorphing,calc}
+\newcommand{\bv}[1]{\mathbf{#1}}
+\tikzset{
+  >={Latex[length=2.2mm]},
+  body/.style={draw,thick,fill=gray!30,line join=round},
+  part/.style={draw,semithick,fill=gray!55},
+  frc/.style={->,very thick,blue!75!black},
+  load/.style={->,very thick},
+  cord/.style={line width=1.3pt,brown!65!black},
+  dimn/.style={<->,>={Latex[length=1.6mm]},thin},
+  ext/.style={very thin,gray},
+  hatch/.style={pattern=north east lines,draw=none},
+  spr/.style={semithick,decorate,decoration={zigzag,amplitude=1.6mm,segment length=2.2mm,pre length=4mm,post length=4mm}},
+  % pin support: hinge at the origin, ground 0.45 below
+  pinsup/.pic={\path[part] (0,0)--(-.26,-.45)--(.26,-.45)--cycle; \fill[hatch] (-.5,-.62) rectangle (.5,-.45);
+    \draw[thick] (-.5,-.45)--(.5,-.45); \draw[thick,fill=white] (0,0) circle (.075);},
+  % roller: contact with the body at the origin, ground 0.3 below
+  rollersup/.pic={\path[part] (0,-.15) circle (.15); \fill[hatch] (-.45,-.47) rectangle (.45,-.3); \draw[thick] (-.45,-.3)--(.45,-.3);},
+  % wheel: axle at the origin, ground 0.45 below
+  wheel/.pic={\path[part] (0,0) circle (.45); \draw[fill=gray!15] (0,0) circle (.3); \fill[hatch] (-.7,-.62) rectangle (.7,-.45);
+    \draw[thick] (-.7,-.45)--(.7,-.45); \draw[thick,fill=white] (0,0) circle (.075);},
+  % fixed pulley hanging from a ceiling 0.65 above its center
+  hangpulley/.pic={\path[part,fill=gray!20] (0,0) circle (.25); \path[part] (0,-.05)--(-.16,.65)--(.16,.65)--cycle;
+    \fill[hatch] (-.6,.65) rectangle (.6,.82); \draw[thick] (-.6,.65)--(.6,.65); \draw[thick,fill=white] (0,0) circle (.06);},
+}
+\newcommand{\dimline}[3]{\draw[dimn] #1 -- #2 node[midway,fill=white,inner sep=1.5pt] {#3};}
+\newcommand{\joint}[1]{\draw[thick,fill=white] #1 circle (.075);}
+% bar between two points
+\newcommand{\bbar}[2]{\draw[line width=8pt,line cap=round] #1--#2; \draw[line width=6.4pt,line cap=round,gray!30] #1--#2;}
+\begin{document}
+
+%% p1_setup
+\begin{tikzpicture}
+  \pic at (0,0) {pinsup}; \pic at (6,-.15) {rollersup};
+  \path[body] (-.2,-.15) rectangle (6.2,.15); \joint{(0,0)} \node[above left] at (0,.1) {$O$};
+  \draw[load] (3.2,1.05)--(2,.15); \node[above] at (3.2,1.05) {$\bv F_1$};
+  \draw (2.4,.45)--(2.8,.45) node[midway,below,font=\scriptsize,inner sep=1pt]{4}--(2.8,.75) node[midway,right,font=\scriptsize,inner sep=1pt]{3};
+  \node[font=\scriptsize] at (2.48,.75) {5};
+  \draw[load] (4,1.25)--(4,.15); \node[above] at (4,1.25) {$\bv F_2$};
+  \draw[load] (6.2,0)--(7.3,0) node[right]{$\bv F_3$};
+  \foreach \x in {0,2,4,6} \draw[ext] (\x,-.8)--(\x,-1.2);
+  \dimline{(0,-1)}{(2,-1)}{2 m} \dimline{(2,-1)}{(4,-1)}{2 m} \dimline{(4,-1)}{(6,-1)}{2 m}
+\end{tikzpicture}
+
+%% p1_fbd
+\begin{tikzpicture}
+  \path[body] (-.2,-.15) rectangle (6.2,.15);
+  \draw[frc] (-.8,-.9)--(0,0); \node[below] at (-.8,-.9) {$\bv R_O$};
+  \draw[frc] (3.2,1.05)--(2,.15); \node[above] at (3.2,1.05) {$\bv F_1$};
+  \draw[frc] (4,1.25)--(4,.15); \node[above] at (4,1.25) {$\bv F_2$};
+  \draw[frc] (6.2,0)--(7.3,0) node[right,black]{$\bv F_3$};
+  \draw[frc] (3,0)--(3,-1.1) node[below,black]{$\bv W$};
+  \draw[frc] (6,-1.2)--(6,-.15); \node[below] at (6,-1.2) {$\bv N$};
+\end{tikzpicture}
+
+%% p2_setup
+\begin{tikzpicture}
+  \fill[hatch] (-.2,-.6) rectangle (0,.6); \draw[thick] (0,-.6)--(0,.6);
+  \path[body] (0,-.15) rectangle (5,.15); \node[above right] at (0,.12) {$O$};
+  \draw[load] (2.5,1.25)--(2.5,.15); \node[above] at (2.5,1.25) {$\bv F_1$};
+  \draw[load] (3.8,1.05)--(5,.15); \node[above] at (3.8,1.05) {$\bv F_2$};
+  \draw (4.2,.75)--(4.2,.45) node[midway,left,font=\scriptsize,inner sep=1pt]{3}--(4.6,.45) node[midway,below,font=\scriptsize,inner sep=1pt]{4};
+  \node[font=\scriptsize] at (4.52,.75) {5};
+  \draw[load] (5,0) ++(50:.65) arc[start angle=50,end angle=-50,radius=.65]; \node[right] at (5.7,0) {$\bv M_1$};
+  \foreach \x in {0,2.5,5} \draw[ext] (\x,-.75)--(\x,-1.15);
+  \dimline{(0,-.95)}{(2.5,-.95)}{2 m} \dimline{(2.5,-.95)}{(5,-.95)}{2 m}
+\end{tikzpicture}
+
+%% p2_fbd
+\begin{tikzpicture}
+  \path[body] (0,-.15) rectangle (5,.15);
+  \draw[frc] (0,0)--(.75,.95) node[above,black]{$\bv R_O$};
+  \draw[frc] (0,0) ++(130:.65) arc[start angle=130,end angle=230,radius=.65]; \node[left] at (-.7,0) {$\bv M_O$};
+  \draw[frc] (2.5,1.25)--(2.5,.15); \node[above] at (2.5,1.25) {$\bv F_1$};
+  \draw[frc] (3.8,1.05)--(5,.15); \node[above] at (3.8,1.05) {$\bv F_2$};
+  \draw[frc] (2.5,0)--(2.5,-1.1) node[below,black]{$\bv W$};
+  \draw[frc] (5,0) ++(50:.65) arc[start angle=50,end angle=-50,radius=.65]; \node[right] at (5.7,0) {$\bv M_1$};
+\end{tikzpicture}
+
+%% p3_setup
+\begin{tikzpicture}
+  \pic at (0,0) {pinsup};
+  \path[body] (-.2,.15)--(2.15,.15)--(2.15,-3.35)--(1.85,-3.35)--(1.85,-.15)--(-.2,-.15)--cycle;
+  \joint{(0,0)} \node[left] at (-.25,0) {$A$};
+  \pic[rotate=-90] at (1.85,-3) {rollersup}; \node[left] at (1.35,-3) {$B$};
+  \draw[load] (2,0) ++(105:.7) arc[start angle=105,end angle=-15,radius=.7]; \node at (2.95,.55) {$\bv M_1$};
+  \foreach \x in {0,2} \draw[ext] (\x,1.05)--(\x,1.45);
+  \dimline{(0,1.25)}{(2,1.25)}{2 m}
+  \draw[ext] (2.9,0)--(3.5,0); \draw[ext] (2.3,-3)--(3.5,-3); \dimline{(3.3,0)}{(3.3,-3)}{3 m}
+\end{tikzpicture}
+
+%% p3_fbd
+\begin{tikzpicture}
+  \path[body] (-.2,.15)--(2.15,.15)--(2.15,-3.35)--(1.85,-3.35)--(1.85,-.15)--(-.2,-.15)--cycle;
+  \draw[frc] (0,0)--(.75,.95) node[above,black]{$\bv R_A$};
+  \draw[frc] (.75,-3)--(1.85,-3); \node[left] at (.75,-3) {$\bv N_B$};
+  \fill (1.6,-.9) circle (.05); \draw[frc] (1.6,-.9)--(1.6,-2) node[left,black]{$\bv W$};
+  \draw[frc] (2,0) ++(105:.7) arc[start angle=105,end angle=-15,radius=.7]; \node at (2.95,.55) {$\bv M_1$};
+\end{tikzpicture}
+
+%% p4_setup
+\begin{tikzpicture}
+  \foreach \x in {0,6} {\fill[hatch] (\x-.45,2.5) rectangle (\x+.45,2.67); \draw[thick] (\x-.45,2.5)--(\x+.45,2.5);
+    \draw[spr] (\x,2.5)--(\x,.15);}
+  \path[body] (-.2,-.15) rectangle (6.2,.15);
+  \joint{(0,2.5)} \joint{(6,2.5)} \joint{(0,.15)} \joint{(6,.15)}
+  \node[right] at (.05,2.25) {$A$}; \node[left] at (5.95,2.25) {$B$}; \node[left] at (-.2,0) {$C$}; \node[right] at (6.2,0) {$D$};
+  \node[left] at (-.2,1.35) {$k_A=1$ kN/m}; \node[right] at (6.2,1.35) {$k_B=1.5$ kN/m};
+  \draw[thick] (0,.15)--(3,1.35);
+  \foreach \x in {.75,1.2,1.65,2.1,2.55,3} \draw[->,thick,>={Latex[length=1.6mm]}] (\x,.15+.4*\x)--(\x,.15);
+  \node[above] at (3,1.35) {$\bv f$};
+  \foreach \x in {0,3,6} \draw[ext] (\x,-.55)--(\x,-.95);
+  \dimline{(0,-.75)}{(3,-.75)}{3 m} \dimline{(3,-.75)}{(6,-.75)}{3 m}
+\end{tikzpicture}
+
+%% p4_fbd
+\begin{tikzpicture}
+  \path[body] (-.2,-.15) rectangle (6.2,.15);
+  \draw[frc] (0,.15)--(0,1.35) node[above,black]{$\bv F_{s1}$}; \draw[frc] (6,.15)--(6,1.35) node[above,black]{$\bv F_{s2}$};
+  \draw[thick,blue!75!black] (0,.15)--(3,1.35);
+  \foreach \x in {.75,1.2,1.65,2.1,2.55,3} \draw[->,thick,blue!75!black,>={Latex[length=1.6mm]}] (\x,.15+.4*\x)--(\x,.15);
+  \node[above] at (3,1.35) {$\bv f$};
+  \draw[frc] (3,0)--(3,-1.1) node[below,black]{$\bv W$};
+\end{tikzpicture}
+
+%% p5_setup
+\begin{tikzpicture}
+  \pic at (0,0) {pinsup}; \pic[rotate=90] at (6.6,1.2) {pinsup};
+  \path[body] (-.2,-.15) rectangle (5.2,.15); \joint{(0,0)} \node[left] at (-.25,0) {$A$};
+  \draw[cord] (5,0)--(6.6,1.2); \joint{(5,0)} \joint{(6.6,1.2)} \node[right] at (5.2,-.1) {$B$};
+  \draw (5.6,.45)--(6,.45) node[midway,below,font=\scriptsize,inner sep=1pt]{4}--(6,.75) node[midway,right,font=\scriptsize,inner sep=1pt]{3};
+  \node[font=\scriptsize] at (5.68,.75) {5};
+  \draw[load] (3,1.25)--(3,.15); \node[above] at (3,1.25) {$\bv F_1$};
+  \foreach \x in {0,3,5} \draw[ext] (\x,-.8)--(\x,-1.2);
+  \dimline{(0,-1)}{(3,-1)}{3 m} \dimline{(3,-1)}{(5,-1)}{2 m}
+\end{tikzpicture}
+
+%% p5_fbd
+\begin{tikzpicture}
+  \path[body] (-.2,-.15) rectangle (5.2,.15);
+  \draw[frc] (0,0)--(.75,.95) node[above,black]{$\bv R_A$};
+  \draw[frc] (3,1.25)--(3,.15); \node[above] at (3,1.25) {$\bv F_1$};
+  \draw[frc] (2.5,0)--(2.5,-1.1) node[below,black]{$\bv W$};
+  \draw[frc] (5,0)--(6.2,.9) node[above right,black,inner sep=1pt]{$\bv T$};
+\end{tikzpicture}
+
+%% p6_setup
+\begin{tikzpicture}
+  \begin{scope}[rotate=30]
+    \path[part] (-.14,-.14) rectangle (5,0); \path[part] (-.14,-.14) rectangle (0,2.3);
+    \foreach \x/\n in {.95/A,2.85/B} {\draw[thick,fill=gray!50] (\x,.95) circle (.95); \draw[thick,fill=white] (\x,.95) circle (.83);
+      \fill (\x,.95) circle (.04);}
+  \end{scope}
+  \foreach \x/\n in {.95/A,2.85/B} {\coordinate (c) at ($(30:\x)+(120:.95)$); \draw[->,thin] (c)--+(-100:.83); \node[above,font=\small] at (c) {0.35 m};
+    \node at ($(c)+(130:1.2)$) {$\n$};}
+  \draw[thin] (0,-.16)--(1.9,-.16); \draw[thin] (1.5,-.16) arc[start angle=0,end angle=27.5,radius=1.6]; \node at (1.85,.28) {$30^\circ$};
+\end{tikzpicture}
+
+%% p6_fbd
+\begin{tikzpicture}
+  \coordinate (A) at (0,0); \coordinate (B) at (30:4.4);
+  \foreach \c in {A,B} \path[body] (\c) circle (.95);
+  \draw[frc] (A)--+(0,-.75) node[midway,left,black]{$\bv W_A$}; \draw[frc] (B)--+(0,-.75) node[midway,left,black]{$\bv W_B$};
+  \draw[frc] ($(A)+(210:1.9)$)--($(A)+(210:.95)$); \node[left] at ($(A)+(210:1.9)$) {$\bv R_1$};
+  \draw[frc] ($(A)+(-60:1.9)$)--($(A)+(-60:.95)$); \node[below] at ($(A)+(-60:1.9)$) {$\bv R_2$};
+  \draw[frc] ($(B)+(-60:1.9)$)--($(B)+(-60:.95)$); \node[below] at ($(B)+(-60:1.9)$) {$\bv R_3$};
+  \draw[frc] ($(A)+(30:1.95)$)--($(A)+(30:.95)$); \node[above,xshift=-2mm] at ($(A)+(30:1.6)$) {$\bv R_4$};
+  \draw[frc] ($(B)+(210:1.95)$)--($(B)+(210:.95)$); \node[above,xshift=-3mm] at ($(B)+(210:1.45)$) {$-\bv R_4$};
+\end{tikzpicture}
+
+%% p7_setup
+\begin{tikzpicture}
+  \draw[thin] (0,0)--(3.6,0); \pic[rotate=180] at (0,0) {pinsup};
+  \begin{scope}[rotate=-13] \path[body] (-.15,-.12) rectangle (5,.12); \draw[ext] (0,-.65)--(0,-1.1); \draw[ext] (5,-.2)--(5,-1.1);
+    \draw[dimn] (0,-.95)--(5,-.95) node[midway,fill=white,inner sep=1.5pt]{0.5 m}; \end{scope}
+  \draw[semithick] plot[domain=0:900,samples=120,smooth] ({(.1+.42*\x/900)*cos(\x)},{(.1+.42*\x/900)*sin(\x)});
+  \joint{(0,0)} \node[left] at (-.5,.3) {$A$}; \node[left] at (-.6,-.35) {$M=(20\,\theta)$ N$\cdot$m};
+  \draw[->,thin] (3.2,0) arc[start angle=0,end angle=-11,radius=3.2]; \node[right] at (3.25,-.3) {$\theta$};
+\end{tikzpicture}
+
+%% p7_fbd
+\begin{tikzpicture}
+  \begin{scope}[rotate=-13] \path[body] (-.15,-.12) rectangle (5,.12); \coordinate (G) at (2.5,0); \end{scope}
+  \draw[frc] (0,0)--(.85,.85) node[above right,black,inner sep=1pt]{$\bv R_A$};
+  \draw[frc] (110:.6) arc[start angle=110,end angle=250,radius=.6]; \node[left] at (-.65,0) {$\bv M$};
+  \draw[frc] (G)--+(0,-1.1) node[below,black]{$\bv W$};
+\end{tikzpicture}
+
+%% p8_setup
+\begin{tikzpicture}
+  \pic[rotate=-90] at (0,0) {pinsup}; \pic at (2.25,3.091) {hangpulley};
+  \draw[cord] (2,.15)--(2,3.091) arc[start angle=180,end angle=26.57,radius=.25]--(4,.15);
+  \draw[cord] (5.2,-.15)--(5.2,-1.35); \path[body,fill=gray!55] (4.85,-2.3) rectangle (5.55,-1.35);
+  \path[body] (-.15,-.15) rectangle (5.35,.15); \joint{(0,0)}
+  \node[above] at (0,.15) {$A$}; \node[above left] at (2,.12) {$B$}; \node[right] at (5.35,0) {$C$}; \node[left] at (1.95,3.15) {$D$};
+  \draw (3,2.15)--(3,1.55) node[midway,left,font=\scriptsize,inner sep=1pt]{2}--(3.3,1.55) node[midway,below,font=\scriptsize,inner sep=1pt]{1};
+  \foreach \x in {0,2,4} \draw[ext] (\x,-.65)--(\x,-1.05);
+  \dimline{(0,-.85)}{(2,-.85)}{5 ft} \dimline{(2,-.85)}{(4,-.85)}{5 ft} \dimline{(4,-.85)}{(5.2,-.85)}{3 ft}
+\end{tikzpicture}
+
+%% p8_fbd
+\begin{tikzpicture}
+  \path[body] (-.15,-.15) rectangle (5.35,.15);
+  \draw[frc] (0,0)--(.75,.95) node[above,black]{$\bv R_A$};
+  \draw[frc] (2,.15)--(2,1.35) node[above,black]{$\bv T_2$}; \draw[frc] (4,.15)--(3.463,1.223) node[above,black]{$\bv T_3$};
+  \draw[frc] (2.6,0)--(2.6,-1.1) node[below,black]{$\bv W$}; \draw[frc] (5.2,-.15)--(5.2,-1.25) node[below,black]{$\bv T_1$};
+  \node at (2.6,-2.1) {$\|\bv T_2\|=\|\bv T_3\|$};
+\end{tikzpicture}
+
+%% p9_setup
+\begin{tikzpicture}
+  \pic at (0,3.2) {hangpulley}; \pic at (4.5,3.2) {hangpulley};
+  \path[part,fill=gray!20] (4.75,1.9) circle (.25);
+  \draw[cord] (-.25,.1)--(-.25,3.2) arc[start angle=180,end angle=90,radius=.25]--(4.5,3.45) arc[start angle=90,end angle=0,radius=.25]--(4.75,1.9);
+  \draw[cord] (4.5,.1)--(4.5,1.9) arc[start angle=180,end angle=0,radius=.25]--(5,1.5); \draw[load] (5,1.5)--(5,.7) node[right]{$\bv P$};
+  \joint{(4.75,1.9)}
+  \path[body] (-1,-.45) rectangle (5.6,0); \draw (-1,-.08)--(5.6,-.08) (-1,-.37)--(5.6,-.37);
+  \joint{(-.25,.07)} \joint{(4.5,.07)} \node[left] at (-.35,.25) {$A$}; \node[left] at (4.4,.25) {$B$}; \node[right] at (5.05,2) {$C$};
+  \node[left,font=\small] at (-.3,3.2) {100 mm}; \node[left,font=\small] at (4.2,3.15) {100 mm}; \node[left,font=\small] at (4.4,1.9) {100 mm};
+  \draw[load] (1.6,-.45)--(1.6,-1.6) node[below]{$\bv F_1$};
+  \draw[ext] (-.25,-.6)--(-.25,-1.2); \dimline{(-.25,-1)}{(1.6,-1)}{$x$}
+  \draw[ext] (0,4.1)--(0,4.5) (4.5,4.1)--(4.5,4.5); \dimline{(0,4.3)}{(4.5,4.3)}{0.9 m}
+\end{tikzpicture}
+
+%% p9_fbd
+\begin{tikzpicture}
+  \path[body] (-1,-.225) rectangle (5.6,.225);
+  \draw[frc] (-.25,.225)--(-.25,1.6) node[above,black]{$-2\bv P$}; \draw[frc] (4.5,.225)--(4.5,1.1) node[above,black]{$-\bv P$};
+  \node[left] at (-.3,.45) {$A$}; \node[left] at (4.45,.45) {$B$};
+  \draw[frc] (1.6,-.225)--(1.6,-1.3) node[below,black]{$\bv F_1$}; \draw[frc] (2.3,0)--(2.3,-1.3) node[below,black]{$\bv W$};
+  \begin{scope}[shift={(7.6,.6)}] \path[body] (0,0) circle (.5); \fill (0,0) circle (.05); \node[right] at (.5,.2) {$C$};
+    \draw[frc] (0,0)--(0,1.4) node[above,black]{$-2\bv P$}; \draw[frc] (-.5,0)--(-.5,-1) node[below,black]{$\bv P$}; \draw[frc] (.5,0)--(.5,-1) node[below,black]{$\bv P$}; \end{scope}
+\end{tikzpicture}
+
+%% p10_setup
+\begin{tikzpicture}[scale=1.5,transform shape=false]
+  \fill[hatch] (-.5,3.55) rectangle (1.5,3.7); \draw[thick] (-.5,3.55)--(1.5,3.55);
+  \foreach \x in {0,1} {\path[part,fill=gray!20] (\x,3) circle (.25); \path[part] (\x,2.95)--(\x-.12,3.55)--(\x+.12,3.55)--cycle; \joint{(\x,3)}}
+  \path[part,fill=gray!20] (.75,1.5) circle (.5); \draw (.75,1.5) circle (.4);
+  \draw[cord] (-.25,1.6)--(-.25,3) arc[start angle=180,end angle=0,radius=.25]--(.25,1.5) arc[start angle=180,end angle=360,radius=.5]--(1.25,3)
+     arc[start angle=0,end angle=180,radius=.25]--(.75,1.5);
+  \draw[load] (-.25,1.7)--(-.25,1.05) node[below]{$\bv P$};
+  \draw[cord,blue!50!black] (.75,1.5)--(.75,.35); \joint{(.75,1.5)}
+  \path[body,fill=gray!55] (.5,-.4) rectangle (1,.35); \node at (.75,-.02) {$m$};
+  \node[right,font=\small] (t) at (1.8,1.35) {different cords}; \draw[->,thin] (t.west)--(1.29,2); \draw[->,thin] (t.west)--(.8,.72);
+\end{tikzpicture}
+
+%% p10_fbd
+\begin{tikzpicture}
+  \path[body] (-.35,-.5) rectangle (.35,.5); \draw[frc] (0,.5)--(0,1.5) node[above,black]{$\bv F$}; \draw[frc] (0,0)--(0,-1.4) node[below,black]{$\bv W$};
+  \begin{scope}[shift={(3,0)}] \path[body] (0,0) circle (.75); \fill (0,0) circle (.05);
+    \foreach \x in {-.75,0,.75} \draw[frc] (\x,0)--(\x,1.5) node[above,black]{$-\bv P$};
+    \draw[frc] (0,0)--(0,-1.4) node[below,black]{$-\bv F$}; \end{scope}
+  \node at (1.5,-2.4) {$\bv F=-3\bv P$};
+\end{tikzpicture}
+
+%% p11_setup
+\begin{tikzpicture}
+  \coordinate (A) at (0,0); \coordinate (E) at (220:5.5); \coordinate (B) at (-3.2,0); \coordinate (C) at (220:2.451);
+  \pic[rotate=90] at (A) {pinsup}; \pic[rotate=180] at (B) {pinsup};
+  \bbar{(A)}{(E)}
+  \begin{scope}[shift={(C)},rotate=40] \path[part] (-.24,-.2) rectangle (.24,.2); \end{scope}
+  \draw[spr] (B)--(C); \draw[thin] (B)--(A);
+  \joint{(A)} \joint{(B)} \joint{(C)} \joint{(E)}
+  \node[above] at (-.1,.12) {$A$}; \node[left] at (-3.3,0) {$B$}; \node[below right] at ($(C)+(.05,-.12)$) {$C$}; \node[left] at (-2.75,-.95) {$k$};
+  \draw[->,thin] (-1.15,0) arc[start angle=180,end angle=218,radius=1.15]; \node at (200:1.45) {$\theta$};
+  \draw[load] (E)--+(0,-1.2) node[below]{$\bv P$};
+  \draw[ext] ($(A)+(-50:.35)$)--($(A)+(-50:1.15)$) ($(E)+(-50:.25)$)--($(E)+(-50:1.15)$); \dimline{($(A)+(-50:1)$)}{($(E)+(-50:1)$)}{$l$}
+  \draw[ext] (0,.6)--(0,1.3) (-3.2,.7)--(-3.2,1.3); \dimline{(-3.2,1.1)}{(0,1.1)}{$a$}
+\end{tikzpicture}
+
+%% p11_fbd
+\begin{tikzpicture}
+  \coordinate (A) at (0,0); \coordinate (E) at (220:5.5); \coordinate (C) at (220:2.451); \coordinate (G) at (220:2.75);
+  \bbar{(A)}{(E)}
+  \draw[frc] (A)--(.9,.75) node[above right,black,inner sep=1pt]{$\bv R_A$}; \draw[frc] (C)--+(130:1.3) node[above,black]{$\bv F_s$};
+  \draw[frc] (G)--+(0,-1.2) node[below,black]{$\bv W$}; \draw[frc] (E)--+(0,-1.2) node[below,black]{$\bv P$};
+\end{tikzpicture}
+
+%% p12_setup
+\begin{tikzpicture}
+  \coordinate (A) at (0,0); \coordinate (B) at (2.4,2.4); \coordinate (C) at (4.8,0);
+  \pic at (A) {pinsup}; \pic at (C) {wheel}; \draw[spr] (A)--(C); \bbar{(A)}{(B)} \bbar{(B)}{(C)} \joint{(A)} \joint{(B)} \joint{(C)}
+  \node[left] at (-.15,.05) {$A$}; \node[above] at (2.4,2.55) {$B$}; \node[right] at (5.3,0) {$C$}; \node[above] at (2.4,.2) {$k$};
+  \draw[->,thin] (.95,0) arc[start angle=0,end angle=38,radius=.95]; \node at (22:1.2) {$\theta$};
+  \draw[ext] (135:.25)--(135:.8) ($(B)+(135:.25)$)--($(B)+(135:.8)$) ($(B)+(45:.25)$)--($(B)+(45:.8)$) ($(C)+(45:.5)$)--($(C)+(45:.8)$);
+  \dimline{(135:.65)}{($(B)+(135:.65)$)}{2 ft} \dimline{($(B)+(45:.65)$)}{($(C)+(45:.65)$)}{2 ft}
+\end{tikzpicture}
+
+%% p12_fbd
+\begin{tikzpicture}
+  \coordinate (A) at (0,0); \coordinate (B) at (2.4,2.4); \bbar{(A)}{(B)}
+  \draw[frc] (-.6,-1)--(A); \node[below] at (-.6,-1) {$\bv R_A$}; \draw[frc] (A)--(1.2,0) node[right,black]{$\bv F_s$};
+  \draw[frc] (1.2,1.2)--(1.2,.35) node[midway,right,black]{$\bv W_1$}; \draw[frc] (B)--+(120:1.1) node[above,black]{$\bv R_B$};
+  \begin{scope}[shift={(2.4,0)}] \coordinate (Bb) at (2.4,2.4); \coordinate (C) at (4.8,0); \bbar{(Bb)}{(C)}
+    \draw[frc] ($(Bb)+(120:1.1)$)--(Bb); \node[above] at ($(Bb)+(120:1.1)$) {$-\bv R_B$}; \draw[frc] (3.6,1.2)--(3.6,.35) node[midway,left,black]{$\bv W_2$};
+    \draw[frc] (C)--(3.6,0) node[left,black]{$-\bv F_s$}; \draw[frc] (4.8,-1.1)--(C); \node[below] at (4.8,-1.1) {$\bv N_C$}; \end{scope}
+\end{tikzpicture}
+
+%% p13_setup
+\begin{tikzpicture}
+  \coordinate (A) at (0,0); \coordinate (C) at (3.4,3.4); \coordinate (E) at (0,3.4); \coordinate (D) at (3.4,0); \coordinate (B) at (1.7,1.7);
+  \pic at (A) {pinsup}; \pic at (D) {wheel}; \draw[spr] (E)--(C); \bbar{(E)}{(D)} \bbar{(A)}{(C)} \foreach \p in {A,B,C,D,E} {\joint{(\p)}}
+  \node[left] at (-.15,.05) {$A$}; \node[below] at (1.7,1.5) {$B$}; \node[right] at (3.55,3.4) {$C$}; \node[right] at (3.9,0) {$D$}; \node[left] at (-.15,3.4) {$E$};
+  \node[below,font=\small] at (1.7,3.2) {$k=200$ lb/ft};
+  \node[left] at (.7,2.45) {2 ft}; \node[right] at (2.7,2.45) {2 ft}; \node[left] at (.75,1) {2 ft}; \node[right] at (2.65,1) {2 ft};
+  \draw[thin] (.1,0)--(1.2,0); \draw[->,thin] (.95,0) arc[start angle=0,end angle=38,radius=.95]; \node at (22:1.2) {$\theta$};
+  \draw[load] (0,4.65)--(0,3.5); \node[above] at (0,4.65) {$\bv P_1$}; \draw[load] (3.4,4.65)--(3.4,3.5); \node[above] at (3.4,4.65) {$\bv P_2$};
+\end{tikzpicture}
+
+%% p13_fbd
+\begin{tikzpicture}
+  \begin{scope} \coordinate (A) at (0,0); \coordinate (C) at (3.4,3.4); \coordinate (B) at (1.7,1.7); \bbar{(A)}{(C)}
+    \draw[frc] (-.6,-1)--(A); \node[below] at (-.6,-1) {$\bv R_A$}; \draw[frc] (C)--+(-1.2,0) node[left,black]{$\bv F_s$};
+    \draw[frc] ($(C)+(0,1.2)$)--(C); \node[above] at ($(C)+(0,1.2)$) {$\bv P_2$};
+    \draw[frc] (B)--+(0,-1) node[below,black]{$\bv W_1$}; \draw[frc] (B)--+(160:1.15) node[left,black]{$-\bv R_B$}; \end{scope}
+  \begin{scope}[shift={(5.6,0)}] \coordinate (E) at (0,3.4); \coordinate (D) at (3.4,0); \coordinate (B) at (1.7,1.7); \bbar{(E)}{(D)}
+    \draw[frc] ($(E)+(0,1.2)$)--(E); \node[above] at ($(E)+(0,1.2)$) {$\bv P_1$}; \draw[frc] (E)--+(1.2,0) node[right,black]{$-\bv F_s$};
+    \draw[frc] (B)--+(0,-1) node[below,black]{$\bv W_2$}; \draw[frc] ($(B)$)--+(-20:1.15) node[right,black]{$\bv R_B$};
+    \draw[frc] (3.4,-1.1)--(D); \node[below] at (3.4,-1.1) {$\bv N_D$}; \end{scope}
+\end{tikzpicture}
+
+%% p14_setup
+\begin{tikzpicture}
+  \fill[hatch] (-1.8,1.7) rectangle (1.8,1.87); \draw[thick] (-1.8,1.7)--(1.8,1.7); \draw[cord] (0,1.7)--(0,0);
+  \path[part,fill=gray!20] (0,0) circle (.8); \path[part,fill=gray!20] (-.8,-2.4) circle (.6);
+  \draw[cord] (0,1.7)--(0,0); \draw[cord] (-.8,-2.4)--(-.8,0) arc[start angle=180,end angle=0,radius=.8]--(.8,-3.9);
+  \draw[cord] (-1.4,-3.9)--(-1.4,-2.4) arc[start angle=180,end angle=0,radius=.6]--(-.2,-3.9); \joint{(0,0)} \joint{(-.8,-2.4)}
+\end{tikzpicture}
+
+%% p14_fbd
+\begin{tikzpicture}
+  \path[body] (0,0) circle (.6); \fill (0,0) circle (.05); \draw[frc] (0,0)--(0,1.4) node[above,black]{$\bv T_2$};
+  \foreach \x in {-.6,.6} \draw[frc] (\x,0)--(\x,-1.3) node[below,black]{$\bv T_1$};
+  \begin{scope}[shift={(3.4,.4)}] \path[body] (0,0) circle (.8); \fill (0,0) circle (.05); \draw[frc] (0,0)--(0,1.6) node[above,black]{$\bv T_3$};
+    \foreach \x in {-.8,.8} \draw[frc] (\x,0)--(\x,-1.4) node[below,black]{$-\bv T_2$}; \end{scope}
+\end{tikzpicture}
+
+\end{document}

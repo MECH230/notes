@@ -25,9 +25,9 @@ book:
       - text: Calendar
         href: https://mech230.github.io/S27/calendar/
       - text: Schedule
-        href: https://mech230.github.io/S27/schedule/
+        href: https://mech230.github.io/S27/#weekly-schedule
       - text: Staff
-        href: https://mech230.github.io/S27/staff/
+        href: https://mech230.github.io/S27/#staff
       - text: Syllabus
         href: https://mech230.github.io/S27/about/
       - text: Notes
@@ -90,6 +90,10 @@ bibliography: references.bib
 
 format:
   live-html:
+    default-image-extension: svg
+    # links to other websites open in a new tab; links within the course sites do not
+    link-external-newwindow: true
+    link-external-filter: '^https?://mech230\.github\.io'
     include-after-body:
       - _includes/auth.html
       - _includes/quiz.html
@@ -224,6 +228,7 @@ format:
         });
         </script>
   pdf:
+    default-image-extension: pdf
     documentclass: scrreprt
     include-in-header:
       text: |
