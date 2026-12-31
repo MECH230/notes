@@ -506,15 +506,15 @@ This is the general rule: a constrained translation gives a constraint force, an
 
 ## Exercises
 
-*The following problems are from Set 00 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.*
+*Problems 1 to 14 are from Set 00 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.*
 
 **1.** Draw the FBD of the horizontal beam.
 
 ![](../figures/free_body_diagrams/problems/p1_setup){width=60%}
 
-<!-- ::: {.callout-note title="Answer" collapse="true"}
+::: {.callout-note title="Answer" collapse="true"}
 ![](../figures/free_body_diagrams/problems/p1_fbd){width=60%}
-::: -->
+:::
 
 **2.** Draw the FBD of the horizontal beam.
 
@@ -528,9 +528,9 @@ This is the general rule: a constrained translation gives a constraint force, an
 
 ![](../figures/free_body_diagrams/problems/p3_setup){width=35%}
 
-<!-- ::: {.callout-note title="Answer" collapse="true"}
+::: {.callout-note title="Answer" collapse="true"}
 ![](../figures/free_body_diagrams/problems/p3_fbd){width=35%}
-::: -->
+:::
 
 **4.** Draw the FBD of the bar.
 
@@ -544,9 +544,9 @@ This is the general rule: a constrained translation gives a constraint force, an
 
 ![](../figures/free_body_diagrams/problems/p5_setup){width=50%}
 
-<!-- ::: {.callout-note title="Answer" collapse="true"}
+::: {.callout-note title="Answer" collapse="true"}
 ![](../figures/free_body_diagrams/problems/p5_fbd){width=50%}
-::: -->
+:::
 
 **6.** Draw the FBDs of disks $A$ and $B$ each separately.
 
@@ -608,14 +608,34 @@ This is the general rule: a constrained translation gives a constraint force, an
 
 ![](../figures/free_body_diagrams/problems/p13_setup){width=35%}
 
-<!-- ::: {.callout-note title="Answer" collapse="true"}
+::: {.callout-note title="Answer" collapse="true"}
 ![](../figures/free_body_diagrams/problems/p13_fbd){width=60%}
-::: -->
+:::
 
-<!-- **14.** Draw the FBD of each pulley.
+**14.** Draw the FBD of each pulley. The pulleys are massless and frictionless.
 
 ![](../figures/free_body_diagrams/problems/p14_setup){width=25%}
 
 ::: {.callout-note title="Answer" collapse="true"}
 ![](../figures/free_body_diagrams/problems/p14_fbd){width=50%}
-::: -->
+:::
+
+**15.** A block of mass $m$ slides on a smooth horizontal surface. It is attached to a wall by a linear spring of stiffness $k$ and unstretched length $\ell_0$. This system is a simple harmonic oscillator. Draw the FBD of the block when the spring is stretched.
+
+![](../figures/free_body_diagrams/problems/p15_setup){width=55%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p15_fbd){width=40%}
+
+The spring is stretched, so it pulls the block toward the wall: $\mathbf{F}_s = -k(x-\ell_0)\,\mathbf{E}_x$, where $\mathbf{E}_x$ points to the right. If the spring is compressed, $x<\ell_0$ and the same expression gives a force that pushes the block away from the wall.
+:::
+
+**16.** A simple pendulum consists of a particle of mass $m$ attached to a fixed point $O$ by a massless inextensible string of length $\ell$. Draw the FBD of the particle.
+
+![](../figures/free_body_diagrams/problems/p16_setup){width=30%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p16_fbd){width=18%}
+
+The tension $\mathbf{T}$ acts along the string, toward $O$. The weight $\mathbf{W}$ acts vertically down.
+:::
