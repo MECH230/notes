@@ -506,121 +506,9 @@ This is the general rule: a constrained translation gives a constraint force, an
 
 ## Exercises
 
-*Problems 1 to 14 are from Set 00 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.*
+*Problems 3 to 15 are from Set 00 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.*
 
-**1.** Draw the FBD of the horizontal beam.
-
-![](../figures/free_body_diagrams/problems/p1_setup){width=60%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p1_fbd){width=60%}
-:::
-
-**2.** Draw the FBD of the horizontal beam.
-
-![](../figures/free_body_diagrams/problems/p2_setup){width=50%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p2_fbd){width=50%}
-:::
-
-**3.** Draw the FBD of angled beam $AB$.
-
-![](../figures/free_body_diagrams/problems/p3_setup){width=35%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p3_fbd){width=35%}
-:::
-
-**4.** Draw the FBD of the bar.
-
-![](../figures/free_body_diagrams/problems/p4_setup){width=65%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p4_fbd){width=50%}
-:::
-
-**5.** Draw the FBD of beam $AB$.
-
-![](../figures/free_body_diagrams/problems/p5_setup){width=50%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p5_fbd){width=50%}
-:::
-
-**6.** Draw the FBDs of disks $A$ and $B$ each separately.
-
-![](../figures/free_body_diagrams/problems/p6_setup){width=40%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p6_fbd){width=50%}
-:::
-
-**7.** Draw the FBD of the bar.
-
-![](../figures/free_body_diagrams/problems/p7_setup){width=50%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p7_fbd){width=50%}
-:::
-
-**8.** Draw the FBD of bar $AC$.
-
-![](../figures/free_body_diagrams/problems/p8_setup){width=50%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p8_fbd){width=50%}
-:::
-
-**9.** Draw the FBD of the horizontal beam. What are the forces acting at $A$ and $B$?
-
-![](../figures/free_body_diagrams/problems/p9_setup){width=50%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p9_fbd){width=60%}
-:::
-
-**10.** The cylinder of mass $m$ is in equilibrium. What forces act on it? Gravity acts vertically downwards (same direction as the drawn force $\mathbf{P}$).
-
-![](../figures/free_body_diagrams/problems/p10_setup){width=38%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p10_fbd){width=50%}
-:::
-
-**11.** Draw the FBD of the beam.
-
-![](../figures/free_body_diagrams/problems/p11_setup){width=50%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p11_fbd){width=50%}
-:::
-
-**12.** Draw the FBDs of bars $AB$ and $BC$.
-
-![](../figures/free_body_diagrams/problems/p12_setup){width=50%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p12_fbd){width=60%}
-:::
-
-**13.** Draw the FBDs of bars $AC$ and $ED$.
-
-![](../figures/free_body_diagrams/problems/p13_setup){width=35%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p13_fbd){width=60%}
-:::
-
-**14.** Draw the FBD of each pulley. The pulleys are massless and frictionless.
-
-![](../figures/free_body_diagrams/problems/p14_setup){width=25%}
-
-::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/p14_fbd){width=50%}
-:::
-
-**15.** A block of mass $m$ slides on a smooth horizontal surface. It is attached to a wall by a linear spring of stiffness $k$ and unstretched length $\ell_0$. This system is a simple harmonic oscillator. Draw the FBD of the block when the spring is stretched.
+**1.** A block of mass $m$ slides on a smooth horizontal surface. It is attached to a wall by a linear spring of stiffness $k$ and unstretched length $\ell_0$. This system is a simple harmonic oscillator. Draw the FBD of the block when the spring is stretched.
 
 ![](../figures/free_body_diagrams/problems/p15_setup){width=55%}
 
@@ -630,7 +518,7 @@ This is the general rule: a constrained translation gives a constraint force, an
 The spring is stretched, so it pulls the block toward the wall: $\mathbf{F}_s = -k(x-\ell_0)\,\mathbf{E}_x$, where $\mathbf{E}_x$ points to the right. If the spring is compressed, $x<\ell_0$ and the same expression gives a force that pushes the block away from the wall.
 :::
 
-**16.** A simple pendulum consists of a particle of mass $m$ attached to a fixed point $O$ by a massless inextensible string of length $\ell$. Draw the FBD of the particle.
+**2.** A simple pendulum consists of a particle of mass $m$ attached to a fixed point $O$ by a massless inextensible string of length $\ell$. Draw the FBD of the particle.
 
 ![](../figures/free_body_diagrams/problems/p16_setup){width=30%}
 
@@ -638,4 +526,108 @@ The spring is stretched, so it pulls the block toward the wall: $\mathbf{F}_s = 
 ![](../figures/free_body_diagrams/problems/p16_fbd){width=18%}
 
 The tension $\mathbf{T}$ acts along the string, toward $O$. The weight $\mathbf{W}$ acts vertically down.
+:::
+
+**3.** Draw the FBD of the horizontal beam.
+
+![](../figures/free_body_diagrams/problems/p1_setup){width=60%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p1_fbd){width=60%}
+:::
+
+**4.** Draw the FBD of the horizontal beam.
+
+![](../figures/free_body_diagrams/problems/p2_setup){width=50%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p2_fbd){width=50%}
+:::
+
+**5.** Draw the FBD of angled beam $AB$.
+
+![](../figures/free_body_diagrams/problems/p3_setup){width=35%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p3_fbd){width=35%}
+:::
+
+**6.** Draw the FBD of the bar.
+
+![](../figures/free_body_diagrams/problems/p4_setup){width=65%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p4_fbd){width=50%}
+:::
+
+**7.** Draw the FBD of beam $AB$.
+
+![](../figures/free_body_diagrams/problems/p5_setup){width=50%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p5_fbd){width=50%}
+:::
+
+**8.** Draw the FBDs of disks $A$ and $B$ each separately.
+
+![](../figures/free_body_diagrams/problems/p6_setup){width=40%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p6_fbd){width=50%}
+:::
+
+**9.** Draw the FBD of the bar.
+
+![](../figures/free_body_diagrams/problems/p7_setup){width=50%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p7_fbd){width=50%}
+:::
+
+**10.** Draw the FBD of bar $AC$.
+
+![](../figures/free_body_diagrams/problems/p8_setup){width=50%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p8_fbd){width=50%}
+:::
+
+**11.** Draw the FBD of the horizontal beam. What are the forces acting at $A$ and $B$?
+
+![](../figures/free_body_diagrams/problems/p9_setup){width=50%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p9_fbd){width=60%}
+:::
+
+**12.** The cylinder of mass $m$ is in equilibrium. What forces act on it? Gravity acts vertically downwards (same direction as the drawn force $\mathbf{P}$).
+
+![](../figures/free_body_diagrams/problems/p10_setup){width=38%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p10_fbd){width=50%}
+:::
+
+**13.** Draw the FBD of the beam.
+
+![](../figures/free_body_diagrams/problems/p11_setup){width=50%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p11_fbd){width=50%}
+:::
+
+**14.** Draw the FBDs of bars $AB$ and $BC$.
+
+![](../figures/free_body_diagrams/problems/p12_setup){width=50%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p12_fbd){width=60%}
+:::
+
+**15.** Draw the FBDs of bars $AC$ and $ED$.
+
+![](../figures/free_body_diagrams/problems/p13_setup){width=35%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/p13_fbd){width=60%}
 :::

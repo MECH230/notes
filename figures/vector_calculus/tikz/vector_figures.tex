@@ -1,0 +1,139 @@
+% Figures for the Vector Calculus chapter. Run ./build.sh in this folder to regenerate the SVG and PDF files.
+% Colors, the same in every figure:
+%   veca  (blue)   first vector: a, F, T_1          vecb (red)    second vector: b, T_2
+%   unitv (green)  unit vectors and basis vectors   resv (purple) results: scaled vectors, sums, differences, components,
+%                  and the moving basis e_r, e_theta
+%   helper (gray)  construction lines
+\documentclass[tikz,multi=tikzpicture,border=4pt]{standalone}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{veca}{HTML}{1F5FBF}
+\definecolor{vecb}{HTML}{C0392B}
+\definecolor{unitv}{HTML}{1E8449}
+\definecolor{resv}{HTML}{7D3C98}
+\definecolor{helper}{HTML}{6C757D}
+\definecolor{cordc}{HTML}{7D5021}
+\newcommand{\bv}[1]{\mathbf{#1}}
+\tikzset{
+  >={Latex[length=2.2mm]},
+  vec/.style={->,very thick,#1},
+  help/.style={dashed,thin,helper},
+  ang/.style={thin},
+  dimn/.style={<->,>={Latex[length=1.6mm]},thin,helper,text=black},
+}
+\newcommand{\pt}[1]{\fill #1 circle (1.4pt);}
+\begin{document}
+
+%% scaling
+\begin{tikzpicture}
+  \draw[help] (0,.3)--(0,-2.4);
+  \draw[vec=veca] (0,0)--(2,0) node[right]{$\bv a$};
+  \draw[vec=resv] (0,-.7)--(4,-.7) node[right]{$2\bv a$};
+  \draw[vec=resv] (0,-1.4)--(-2,-1.4) node[left]{$-\bv a$};
+  \draw[vec=resv] (0,-2.1)--(1,-2.1) node[right]{$\frac12\bv a$};
+\end{tikzpicture}
+
+%% unit_vectors
+\begin{tikzpicture}
+  \draw[help] (0,.3)--(0,-1.05);
+  \draw[vec=veca] (0,0)--(4,0) node[right]{$\bv a$};
+  \draw[vec=unitv] (0,-.75)--(1.2,-.75) node[right]{$\dfrac{\bv a}{\|\bv a\|}$};
+  \draw[vec=unitv] (0,-.75)--(-1.2,-.75) node[left]{$-\dfrac{\bv a}{\|\bv a\|}$};
+\end{tikzpicture}
+
+%% addition
+\begin{tikzpicture}
+  \coordinate (O) at (0,0); \coordinate (A) at (1.7,2.1); \coordinate (B) at (3,.7); \coordinate (S) at ($(A)+(B)$);
+  \draw[dashed,thick,vecb] (A)--(S); \draw[dashed,thick,veca] (B)--(S);
+  \draw[vec=veca] (O)--(A) node[midway,above left]{$\bv a$}; \draw[vec=vecb] (O)--(B) node[midway,below right]{$\bv b$};
+  \draw[vec=resv] (O)--(S) node[pos=.62,sloped,above]{$\bv a+\bv b$};
+  \pt{(O)} \node[below left] at (O) {$O$};
+\end{tikzpicture}
+
+%% subtraction
+\begin{tikzpicture}
+  \coordinate (O) at (0,0); \coordinate (A) at (1.7,2.1); \coordinate (B) at (3,.7); \coordinate (S) at ($(A)+(B)$);
+  \draw[dashed,thick,vecb] (A)--(S); \draw[dashed,thick,veca] (B)--(S);
+  \draw[vec=veca] (O)--(A) node[midway,above left]{$\bv a$}; \draw[vec=vecb] (O)--(B) node[midway,below right]{$\bv b$};
+  \draw[vec=resv] (B)--(A) node[midway,above right,inner sep=2pt]{$\bv a-\bv b$};
+  \pt{(O)} \node[below left] at (O) {$O$};
+\end{tikzpicture}
+
+%% angle
+\begin{tikzpicture}
+  \draw[ang] (.9,0) arc[start angle=0,end angle=35,radius=.9]; \node at (17.5:1.15) {$\theta$};
+  \draw[vec=veca] (0,0)--(3.4,0) node[right]{$\bv a$}; \draw[vec=vecb] (0,0)--(35:3) node[above right,inner sep=2pt]{$\bv b$}; \pt{(0,0)}
+\end{tikzpicture}
+
+%% projection
+\begin{tikzpicture}
+  \draw[help] (0,0)--(4,0)--(4,3)--(0,3)--cycle;
+  \draw[ang] (1.6,0) arc[start angle=0,end angle=36.87,radius=1.6]; \node at (18.4:1.85) {$\theta$};
+  \draw[vec=vecb] (0,0)--(4,3) node[midway,above left,inner sep=2pt]{$\bv b$};
+  \draw[vec=unitv] (0,0)--(1.1,0) node[midway,above]{$\bv u$}; \draw[vec=unitv] (0,0)--(0,1.1) node[midway,right]{$\bv v$};
+  \draw[dimn,resv,text=resv] (0,-.3)--(4,-.3) node[midway,below]{$\bv b\cdot\bv u$}; \draw[dimn,resv,text=resv] (-.3,0)--(-.3,3) node[midway,left]{$\bv b\cdot\bv v$};
+  \pt{(0,0)}
+\end{tikzpicture}
+
+%% cartesian_components
+\begin{tikzpicture}[x={(-.55cm,-.38cm)},y={(1cm,0cm)},z={(0cm,1cm)}]
+  \draw[help] (0,0,0)--(2.4,0,0)--(2.4,3.4,0)--(0,3.4,0)--cycle; \draw[help] (0,0,0)--(2.4,3.4,0);
+  \draw[thick,dashed,resv] (0,0,0)--(2.4,0,0); \draw[thick,dashed,resv] (0,3.4,0)--(2.4,3.4,0) node[midway,below right,inner sep=1pt]{$b_x$}; \draw[thick,dashed,resv] (2.4,0,0)--(2.4,3.4,0) node[midway,below]{$b_y$};
+  \draw[thick,dashed,resv] (2.4,3.4,0)--(2.4,3.4,2.9) node[midway,right]{$b_z$};
+  \draw[vec=vecb] (0,0,0)--(2.4,3.4,2.9) node[midway,above left,inner sep=2pt]{$\bv b$};
+  \draw[vec=unitv] (0,0,0)--(1.25,0,0) node[left]{$\bv E_x$}; \draw[vec=unitv] (0,0,0)--(0,1.1,0) node[above right,inner sep=1pt]{$\bv E_y$}; \draw[vec=unitv] (0,0,0)--(0,0,1.1) node[above]{$\bv E_z$};
+  \pt{(0,0,0)}
+\end{tikzpicture}
+
+%% triangle
+\begin{tikzpicture}
+  \coordinate (A) at (0,0); \coordinate (B) at (4.2,0); \coordinate (C) at (3,1.8);
+  \draw[thick] (A)--(B) node[midway,below]{$c$}--(C) node[midway,above right,inner sep=2pt]{$a$}--(A) node[midway,above left,inner sep=2pt]{$b$}--cycle;
+  \node[left] at (A) {$A$}; \node[right] at (B) {$B$}; \node[above] at (C) {$C$};
+\end{tikzpicture}
+
+%% ex1_hook
+\begin{tikzpicture}
+  % hook: the cords pull at the origin
+  \draw[line width=3pt,helper!70] (0,-1.7)--(0,-.9) .. controls (.75,-.75) and (.7,.05) .. (0,.05) .. controls (-.3,.05) and (-.48,-.15) .. (-.45,-.42);
+  \draw[help] (-2.6,0)--(3,0);
+  \draw[ang] (.75,0) arc[start angle=0,end angle=45,radius=.75]; \node at (22.5:1.1) {$45^\circ$};
+  \draw[ang] (-.75,0) arc[start angle=180,end angle=120,radius=.75]; \node at (150:1.1) {$60^\circ$};
+  \draw[vec=veca] (0,0)--(45:3.4) node[right]{$\bv T_1$}; \draw[vec=vecb] (0,0)--(120:1.7) node[above left,inner sep=2pt]{$\bv T_2$};
+\end{tikzpicture}
+
+%% ex2_components
+\begin{tikzpicture}
+  \draw[help] (-.7,-.7)--(3,3); \draw[help] (-1.2,.6)--(3.4,-1.7);
+  \draw[vec=veca] (0,0)--(3,0) node[right]{$\bv F$};
+  \draw[vec=unitv] (0,0)--(45:1.2) node[above left,inner sep=1pt]{$\bv u$}; \draw[vec=unitv] (0,0)--(-26.57:1.2) node[below left,inner sep=2pt]{$\bv v$};
+  \draw (1.7,1.7)--(2.5,1.7) node[midway,below,font=\small]{1}--(2.5,2.5) node[midway,right,font=\small]{1};
+  \draw (1.9,-.95)--(2.9,-.95) node[midway,above,font=\small]{1}--(2.9,-1.45) node[midway,right,font=\small]{0.5};
+  \pt{(0,0)}
+\end{tikzpicture}
+
+%% ex5_cord
+\begin{tikzpicture}[x={(-.2cm,-.11cm)},y={(.25cm,0cm)},z={(0cm,.2cm)}]
+  \draw (0,0,0)--(14.5,0,0) (0,0,0)--(0,5,0) (0,0,0)--(0,0,33);
+  \draw[help] (12,0,0)--(12,-8,0)--(12,-8,6)--(12,0,6)--cycle (12,0,6)--(0,0,6)--(0,-8,6)--(12,-8,6);
+  \draw[very thick,cordc] (0,0,30)--(12,-8,6) node[midway,above left,black]{cord};
+  \draw[dimn] ($(0,0,0)+(.12cm,-.22cm)$)--($(12,0,0)+(.12cm,-.22cm)$) node[midway,below right,inner sep=1pt]{12 ft};
+  \draw[dimn] ($(12,-8,0)+(0cm,-.25cm)$)--($(12,0,0)+(0cm,-.25cm)$) node[midway,below]{8 ft};
+  \draw[dimn] ($(12,-8,0)+(-.25cm,0cm)$)--($(12,-8,6)+(-.25cm,0cm)$) node[midway,left]{6 ft};
+  \draw[dimn] ($(0,0,0)+(.3cm,0cm)$)--($(0,0,30)+(.3cm,0cm)$) node[midway,right]{30 ft};
+  \fill (0,0,30) circle (2pt) node[above left]{$A$}; \fill (12,-8,6) circle (2pt) node[above left]{$B$}; \node[below right,inner sep=2pt] at (0,1.4,0) {$O$};
+  \begin{scope}[shift={(3.2cm,3cm)}]
+    \draw[vec=unitv] (0,0,0)--(4.4,0,0) node[left]{$\bv E_x$}; \draw[vec=unitv] (0,0,0)--(0,4,0) node[right]{$\bv E_y$}; \draw[vec=unitv] (0,0,0)--(0,0,5) node[above]{$\bv E_z$};
+  \end{scope}
+\end{tikzpicture}
+
+%% polar_basis
+\begin{tikzpicture}
+  \draw[ang] (.75,0) arc[start angle=0,end angle=35,radius=.75]; \node at (17.5:1) {$\theta$};
+  \draw[ang] (0,.75) arc[start angle=90,end angle=125,radius=.75]; \node at (107.5:1) {$\theta$};
+  \draw[vec=unitv] (0,0)--(2,0) node[right]{$\bv E_x$}; \draw[vec=unitv] (0,0)--(0,2) node[above]{$\bv E_y$};
+  \draw[vec=resv] (0,0)--(35:2) node[above right,inner sep=1pt]{$\bv e_r$}; \draw[vec=resv] (0,0)--(125:2) node[above left,inner sep=1pt]{$\bv e_\theta$};
+  \pt{(0,0)}
+\end{tikzpicture}
+
+\end{document}
