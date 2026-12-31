@@ -475,18 +475,18 @@ The weight, the normal force from the left wall, the normal force from the incli
 :::::
 
 ::::: {.quiz-question qid="fbd-q6" answer="a"}
-**6.** One rope runs from $B$ over the pulley at $D$ down to the bar. How do the tensions in the two rope segments compare?
+**6.** One rope runs from $B$ over the pulley at $D$ down to the bar. How do the magnitudes of the tensions in the two rope segments compare?
 
 ![](../figures/free_body_diagrams/problems/p8_setup){width=45%}
 
-a. They are equal.
+a. The tensions are equal in magnitude.
 b. They are in the ratio $2:1$.
 c. They are in the ratio $1:2$.
 d. It is impossible to tell.
 
 :::: {.content-visible when-format="html"}
 ::: {.quiz-explanation}
-For a massless rope over a frictionless massless pulley, the tension is the same on both sides.
+For a massless rope over a frictionless massless pulley, the tensions on both sides are equal in magnitude. Their directions differ, since each one acts along its own rope segment.
 :::
 ::::
 :::::
