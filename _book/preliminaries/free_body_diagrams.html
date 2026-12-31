@@ -673,7 +673,7 @@ window.Quarto = {
     fcollar: { name: "Collar, fixed to bar", tilt: 25, push: 1, pull: 1, turn: 1, xmax: 50, slide: "Slide along the rod", n: "perpendicular to the rod",
       rule: "<b>Two unknowns:</b> a force <b>F</b> perpendicular to the rod and a moment <b>M</b>. The bar cannot rotate relative to the rod." },
     fixed:   { name: "Fixed support", tilt: -90, locked: 1, push: 1, pull: 1, hold: 1, turn: 1, slide: "Move up or down", n: "horizontally", t: "vertically", fn: "x", ft: "y", ts: -1, beta: 90,
-      rule: "<b>Three unknowns:</b> the components <b>F</b><sub>x</sub> and <b>F</b><sub>y</sub>, and a moment <b>M</b>. Nothing can move." }
+      rule: "<b>Three unknowns:</b> the components <b>F</b><sub>x</sub> and <b>F</b><sub>y</sub>, and a moment <b>M</b>. Nothing can move. <a href=\"#supports-3d\" data-support3d=\"fixed\">See it in 3D</a>" }
   };
   const TESTS = ["slide", "push", "pull", "turn"];
   const reduced = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -897,7 +897,55 @@ window.Quarto = {
   root.supportSim = { st, S, TESTS, resolve, demand, choose, run, draw, blocked };   // used by tests
 })();
 </script>
-<p><em>The supports are those of Hibbeler, Statics, Table 5–1.</em></p>
+<p>The same supports are summarized in the following table.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../figures/free_body_diagrams/fbd1.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Supports and their reactions. Source: Hibbeler, <em>Statics</em>, Table 5–1.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../figures/free_body_diagrams/fbd2.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Supports and their reactions (continued). Source: Hibbeler, <em>Statics</em>, Table 5–1.</figcaption>
+</figure>
+</div>
+<p><strong>Supports in 3D.</strong> In three dimensions, a support can block up to three translations, along <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> and <span class="math inline">\(z\)</span>, and up to three rotations, about <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> and <span class="math inline">\(z\)</span>. Choose a support and watch each of the six motions. Drag the picture to look at it from another side.</p>
+<div id="supports-3d" class="supports-3d">
+  <div class="s3-chips" role="group" aria-label="Type of 3D support"></div>
+  <div class="s3-view"><span class="s3-t1">Support</span><span class="s3-t2">Free body diagram</span>
+    <canvas tabindex="0" role="img" aria-label="Left: a body held by the chosen support, in 3D. Right: its free body diagram with the reactions of the support. Use the arrow keys to turn the view."></canvas></div>
+  <div class="s3-status" aria-live="polite"></div>
+  <div class="s3-tests" role="group" aria-label="Motions to try"></div>
+  <div class="s3-controls"><span>Drag the picture to turn it.</span>
+    <button type="button" class="btn btn-outline-secondary btn-sm s3-reset">Reset view</button>
+    <button type="button" class="btn btn-primary btn-sm s3-play">Pause</button></div>
+  <div class="s3-rule"></div>
+</div>
+<style>
+  .supports-3d { border: 1px solid var(--bs-border-color, #dee2e6); border-radius: 0.5rem; padding: 0.75rem; margin: 1rem 0; }
+  .supports-3d .s3-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.5rem; }
+  .supports-3d .s3-view { position: relative; }
+  .supports-3d canvas { width: 100%; display: block; cursor: grab; touch-action: pan-y; }
+  .supports-3d canvas:active { cursor: grabbing; }
+  .supports-3d .s3-t1, .supports-3d .s3-t2 { position: absolute; top: 0; width: 50%; text-align: center; font-weight: 600; pointer-events: none; }
+  .supports-3d .s3-t1 { left: 0; } .supports-3d .s3-t2 { left: 50%; }
+  .supports-3d .narrow .s3-t1, .supports-3d .narrow .s3-t2 { width: 100%; left: 0; } .supports-3d .narrow .s3-t2 { top: 50%; }
+  .supports-3d .s3-status { font-weight: 600; min-height: 3em; margin: 0.25rem 0; }
+  .supports-3d .free b, .supports-3d .s3-status.free { color: #1e8449; }
+  .supports-3d .blocked b, .supports-3d .s3-status.blocked { color: #c0392b; }
+  .supports-3d .s3-tests { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+  .supports-3d .s3-tests button { text-align: left; border: 2px solid transparent; background: #f8f9fa; border-radius: 0.375rem; padding: 0.4rem 0.6rem; font-size: 0.9rem; color: inherit; }
+  .supports-3d .s3-tests button:hover { border-color: #ced4da; }
+  .supports-3d .s3-tests button.on { border-color: #1f5fbf; }
+  .supports-3d .s3-tests button > b { display: block; font-size: 1rem; }
+  .supports-3d .s3-controls { display: flex; align-items: center; gap: 0.75rem; margin-top: 0.6rem; font-size: 0.9rem; }
+  .supports-3d .s3-reset { margin-left: auto; }
+  .supports-3d .s3-rule { margin-top: 0.4rem; }
+  @media (max-width: 600px) { .supports-3d .s3-tests { grid-template-columns: 1fr 1fr; } }
+</style>
+<script src="../animations/supports_3d.js" defer></script>
+<p>When a body is held by two or more aligned bearings or hinges, their forces alone usually prevent the rotations. In that case, the moments are left out of the free body diagram.</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Think!">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
