@@ -789,7 +789,10 @@ window.Quarto = {
     const gap = k === "fcollar" ? 16 : 3;
     // v in [-1, 1]: the reaction now; 0 shows a faint arrow for the reaction the support can give
     const style = v => Math.abs(v) > 0.08 ? ["#c0392b", "ss-red", 4] : ["#d5b1ac", "ss-ghost", 3];
-    if (s.push || s.pull) {
+    // no arrow at all once a cable is slack or a bar has lifted off its support
+    const active = st.drag ? st.drag.t : st.test;
+    const lost = Math.abs(r.y) > 1 || ((active === "push" || active === "pull") && !blocked(s, active));
+    if ((s.push || s.pull) && !lost) {
       const [c, m, w] = style(r.Rn), L = 42 + 30 * Math.abs(r.Rn);
       const toward = Math.abs(r.Rn) > 0.08 ? r.Rn < 0 : !s.push;       // tension pulls the bar toward the support
       el("line", toward ? { x1: 0, y1: gap, x2: 0, y2: gap + L, stroke: c, "stroke-width": w, "marker-end": `url(#${m})` }
