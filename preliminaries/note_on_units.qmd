@@ -2,7 +2,7 @@
 title: "A Note on Units"
 ---
 
-![SI and U.S. customary units. Source: MKB, Section 1.4.](../figures/units/units_table.png){width=50%}
+![SI and U.S. customary units. Source: MKB, Section 1.4.](../figures/units/units_table.png){width=100%}
 
 In this class, we will use both SI and US customary units.
 
