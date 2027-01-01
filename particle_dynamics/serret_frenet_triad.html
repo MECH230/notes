@@ -570,7 +570,8 @@ window.Quarto = {
   <li><a href="#the-curvature-formula-for-a-plane-curve" id="toc-the-curvature-formula-for-a-plane-curve" class="nav-link" data-scroll-target="#the-curvature-formula-for-a-plane-curve"><span class="header-section-number">9.5</span> The Curvature Formula for a Plane Curve</a></li>
   <li><a href="#alternative-notation-for-plane-curves" id="toc-alternative-notation-for-plane-curves" class="nav-link" data-scroll-target="#alternative-notation-for-plane-curves"><span class="header-section-number">9.6</span> Alternative Notation for Plane Curves</a></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">9.7</span> Summary</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">9.8</span> Exercises</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">9.8</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">9.9</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -950,14 +951,165 @@ window.Quarto = {
 </section>
 <section id="summary" class="level2" data-number="9.7">
 <h2 data-number="9.7" class="anchored" data-anchor-id="summary"><span class="header-section-number">9.7</span> Summary</h2>
-<p><strong>Serret–Frenet basis</strong> <span class="math inline">\(\{\mathbf{e}_t,\mathbf{e}_n,\mathbf{e}_b\}\)</span>: <span class="math display">\[\begin{align}
-    \mathbf{v} &amp;= v\,\mathbf{e}_t, \qquad
-    \mathbf{a} = \dot v\,\mathbf{e}_t + \kappa v^2\,\mathbf{e}_n, \qquad
-    \mathbf{e}_b = \mathbf{e}_t\times\mathbf{e}_n.
-\end{align}\]</span> The curvature is <span class="math inline">\(\kappa=1/\rho\)</span> (radius of curvature <span class="math inline">\(\rho\)</span>). The BoLM gives <span class="math inline">\(F_t = m\dot v\)</span> and <span class="math inline">\(F_n = m\kappa v^2\)</span>.</p>
+<p><strong>Kinematics in the Serret-Frenet basis.</strong> Define the Serret-Frenet basis <span class="math inline">\(\{{\bf e}_t,{\bf e}_n,{\bf e}_b\}\)</span> as <span class="math display">\[\begin{align}
+    v = \lnorm{\bf v}\rnorm = \frac{ds}{dt},\quad {\bf e}_t = \frac{{\bf v}}{v},\quad \frac{d{\bf e}_t}{ds} = \kappa{\bf e}_n,\quad{\bf e}_b={\bf e}_t\times{\bf e}_n,\quad\frac{d{\bf e}_b}{ds} = -\tau{\bf e}_n,
+\end{align}\]</span> where <span class="math inline">\(\kappa\)</span> is the path’s curvature, <span class="math inline">\(\rho = \frac{1}{\kappa}\)</span> is the path’s radius of curvature, and <span class="math inline">\(\tau\)</span> is the path’s torsion.</p>
+<p>The velocity and acceleration vectors in this basis are expressed as <span class="math display">\[\begin{align}
+    \begin{split}
+        &amp; {\bf v} = v{\bf e}_t,\\
+        &amp; {\bf a} = \dot{v}{\bf e}_t+\kappa v^2{\bf e}_n.
+    \end{split}
+\end{align}\]</span></p>
+<p><strong>Kinetics in the Serret-Frenet basis.</strong> The balance of linear momentum in the Serret-Frenet basis becomes <span class="math display">\[\begin{align}
+    \begin{split}
+        {\bf F} &amp;= m{\bf a}\\
+        F_t{\bf e}_t+F_n{\bf e}_n+F_b{\bf e}_b &amp;= m\lp\dot{v}{\bf e}_t+\kappa v^2{\bf e}_n\rp.
+    \end{split}
+\end{align}\]</span> Note that the forces in the binormal direction should always balance out.</p>
 </section>
-<section id="exercises" class="level2" data-number="9.8">
-<h2 data-number="9.8" class="anchored" data-anchor-id="exercises"><span class="header-section-number">9.8</span> Exercises</h2>
+<section id="quiz-check-your-understanding" class="level2" data-number="9.8">
+<h2 data-number="9.8" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">9.8</span> Quiz: Check Your Understanding</h2>
+<p>Questions 1 to 5 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
+<div class="quiz-question" data-qid="serret-q1" data-answer="b">
+<p><strong>1.</strong> At a point where the curvature is not zero, the vector <span class="math inline">\({\bf e}_n\)</span> points</p>
+<ol type="a">
+<li>along the velocity.</li>
+<li>towards the center of curvature of the path.</li>
+<li>away from the center of curvature of the path.</li>
+<li>along the acceleration.</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(d{\bf e}_t/ds = \kappa{\bf e}_n\)</span> with <span class="math inline">\(\kappa &gt; 0\)</span>, so <span class="math inline">\({\bf e}_n\)</span> points to the side towards which the path bends.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="serret-q2" data-answer="a">
+<p><strong>2.</strong> A car speeds up along a straight road. Its acceleration vector is</p>
+<ol type="a">
+<li><span class="math inline">\(\dot{v}{\bf e}_t\)</span></li>
+<li><span class="math inline">\(\kappa v^2{\bf e}_n\)</span></li>
+<li><span class="math inline">\(\dot{v}{\bf e}_t+\kappa v^2{\bf e}_n\)</span> with both components nonzero</li>
+<li><span class="math inline">\({\bf 0}\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>A straight line has <span class="math inline">\(\kappa = 0\)</span>, so there is no normal component.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="serret-q3" data-answer="c">
+<p><strong>3.</strong> A particle moves at a constant speed of <span class="math inline">\(10\)</span> m/s around a circle of radius <span class="math inline">\(20\)</span> m. What is the magnitude of its acceleration vector?</p>
+<ol type="a">
+<li><span class="math inline">\(0\)</span></li>
+<li><span class="math inline">\(0.5\)</span> m/s<span class="math inline">\(^2\)</span></li>
+<li><span class="math inline">\(5\)</span> m/s<span class="math inline">\(^2\)</span></li>
+<li><span class="math inline">\(200\)</span> m/s<span class="math inline">\(^2\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(\dot{v} = 0\)</span>, but the normal component is <span class="math inline">\(v^2/\rho = 100/20 = 5\)</span> m/s<span class="math inline">\(^2\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="serret-q4" data-answer="d">
+<p><strong>4.</strong> A car of mass <span class="math inline">\(m\)</span> passes the top of a hill with speed <span class="math inline">\(v\)</span>. The radius of curvature of the road there is <span class="math inline">\(\rho\)</span>. What is the magnitude of the normal force acting on the car?</p>
+<ol type="a">
+<li><span class="math inline">\(mg\)</span></li>
+<li><span class="math inline">\(mg+m\dfrac{v^2}{\rho}\)</span></li>
+<li><span class="math inline">\(m\dfrac{v^2}{\rho}\)</span></li>
+<li><span class="math inline">\(mg-m\dfrac{v^2}{\rho}\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>At the top, <span class="math inline">\({\bf e}_n\)</span> points downwards, so <span class="math inline">\(mg-N = mv^2/\rho\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="serret-q5" data-answer="b">
+<p><strong>5.</strong> What is the component <span class="math inline">\(F_b\)</span> of the resultant force along <span class="math inline">\({\bf e}_b\)</span>?</p>
+<ol type="a">
+<li><span class="math inline">\(m\dot{v}\)</span></li>
+<li><span class="math inline">\(0\)</span></li>
+<li><span class="math inline">\(m\kappa v^2\)</span></li>
+<li><span class="math inline">\(m\tau v^2\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\({\bf a}\)</span> has components only along <span class="math inline">\({\bf e}_t\)</span> and <span class="math inline">\({\bf e}_n\)</span>, so the forces along <span class="math inline">\({\bf e}_b\)</span> balance.</p>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>6.</strong> Sketch an ellipse in the plane of the page, and a particle moving along it counterclockwise. At three points of your choice, draw <span class="math inline">\({\bf e}_t\)</span> and <span class="math inline">\({\bf e}_n\)</span>. In what direction does <span class="math inline">\({\bf e}_b\)</span> point?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\({\bf e}_t\)</span> is tangent to the ellipse in the direction of motion. <span class="math inline">\({\bf e}_n\)</span> is perpendicular to <span class="math inline">\({\bf e}_t\)</span> and points to the inside of the ellipse (not towards its center in general). <span class="math inline">\({\bf e}_b = {\bf e}_t\times{\bf e}_n\)</span> points out of the page at every point.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>7.</strong> At some instant, a particle has <span class="math inline">\({\bf v} = 4{\bf E}_x\)</span> m/s and <span class="math inline">\({\bf a} = 3{\bf E}_x+2{\bf E}_y\)</span> m/s<span class="math inline">\(^2\)</span>. Find <span class="math inline">\({\bf e}_t\)</span>, <span class="math inline">\({\bf e}_n\)</span>, <span class="math inline">\(\dot{v}\)</span>, and the radius of curvature <span class="math inline">\(\rho\)</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\({\bf e}_t = {\bf E}_x\)</span>, so <span class="math inline">\(\dot{v} = {\bf a}\cdot{\bf e}_t = 3\)</span> m/s<span class="math inline">\(^2\)</span>. The rest of the acceleration is normal: <span class="math inline">\(\kappa v^2{\bf e}_n = 2{\bf E}_y\)</span>, so <span class="math inline">\({\bf e}_n = {\bf E}_y\)</span> and <span class="math inline">\(\rho = v^2/2 = 8\)</span> m.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>8.</strong> The top of a hill has a radius of curvature of <span class="math inline">\(40\)</span> m. At what speed does a car passing over the top lose contact with the road?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Contact is lost when <span class="math inline">\(N = mg-mv^2/\rho = 0\)</span>, so <span class="math inline">\(v = \sqrt{g\rho} = \sqrt{(9.81)(40)} = 19.8\)</span> m/s. The answer does not depend on the mass.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>9.</strong> At which point of the parabola <span class="math inline">\(y = x^2\)</span> (<span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> in meters) is the curvature the largest? Calculate the radius of curvature at this point.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\kappa = \dfrac{|y''|}{(1+y'^2)^{3/2}} = \dfrac{2}{(1+4x^2)^{3/2}}\)</span> is the largest at <span class="math inline">\(x = 0\)</span>, where <span class="math inline">\(\kappa = 2\)</span> m<span class="math inline">\(^{-1}\)</span> and <span class="math inline">\(\rho = 0.5\)</span> m.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="9.9">
+<h2 data-number="9.9" class="anchored" data-anchor-id="exercises"><span class="header-section-number">9.9</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set07_serret_frenet.pdf" class="btn btn-primary btn-sm" role="button" download="set07_serret_frenet.pdf">Download the exercises (PDF, Set 07)</a></p>
 <p><em>The following problems are from Set 07 – The Serret–Frenet Basis.</em></p>
 <p><strong>1.</strong> [MKB 2/79] Analyse the acceleration vector in the Serret–Frenet basis.</p>
 <div class="quarto-figure quarto-figure-center">

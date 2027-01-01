@@ -568,7 +568,8 @@ window.Quarto = {
   <li><a href="#relative-velocity" id="toc-relative-velocity" class="nav-link" data-scroll-target="#relative-velocity"><span class="header-section-number">11.3</span> Relative Velocity</a></li>
   <li><a href="#normal-and-friction-force-prescription" id="toc-normal-and-friction-force-prescription" class="nav-link" data-scroll-target="#normal-and-friction-force-prescription"><span class="header-section-number">11.4</span> Normal and Friction Force Prescription</a></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">11.5</span> Summary</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">11.6</span> Exercises</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">11.6</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">11.7</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -797,14 +798,137 @@ P{\bf E}_x-mg{\bf E}_y+N{\bf E}_y-F_f{\bf E}_x = m\ddot{x}{\bf E}_x.
 </section>
 <section id="summary" class="level2" data-number="11.5">
 <h2 data-number="11.5" class="anchored" data-anchor-id="summary"><span class="header-section-number">11.5</span> Summary</h2>
+<p><strong>Friction forces.</strong></p>
 <ul>
-<li><strong>Static friction</strong>: <span class="math inline">\(\|\mathbf{F}_f\|\le\mu_s\|\mathbf{N}\|\)</span>.</li>
-<li><strong>Kinetic (Coulomb) friction</strong>: <span class="math inline">\(\mathbf{F}_f = -\mu_k\|\mathbf{N}\|\dfrac{\mathbf{v}_{\mathrm{rel}}}{\|\mathbf{v}_{\mathrm{rel}}\|}\)</span>.</li>
+<li>Static friction is unknown but satisfies the static friction criterion <span class="math inline">\(\lnorm{\bf F}_f\rnorm \leq \mu_s\lnorm{\bf N}\rnorm\)</span>.</li>
+<li>Kinetic friction is prescribed according to Coulomb’s friction model to be <span class="math inline">\({\bf F}_f = -\mu_k\lnorm{\bf N}\rnorm\dfrac{{\bf v}_{rel}}{\lnorm{\bf v}_{rel}\rnorm}\)</span>.</li>
 </ul>
-<p>Strategy: assume sticking; check the static criterion. If violated, resolve with kinetic friction.</p>
+<p>Here, <span class="math inline">\(\mu_s\)</span> and <span class="math inline">\(\mu_k\)</span> are the static and kinetic friction coefficients respectively, and <span class="math inline">\({\bf v}_{rel}\)</span> is the relative velocity between the two contacting surfaces. When friction is static, <span class="math inline">\({\bf v}_{rel}={\bf 0}\)</span>.</p>
 </section>
-<section id="exercises" class="level2" data-number="11.6">
-<h2 data-number="11.6" class="anchored" data-anchor-id="exercises"><span class="header-section-number">11.6</span> Exercises</h2>
+<section id="quiz-check-your-understanding" class="level2" data-number="11.6">
+<h2 data-number="11.6" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">11.6</span> Quiz: Check Your Understanding</h2>
+<p>Questions 1 to 5 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
+<div class="quiz-question" data-qid="friction-q1" data-answer="b">
+<p><strong>1.</strong> A <span class="math inline">\(10\)</span> kg block rests on a horizontal surface with <span class="math inline">\(\mu_s = 0.5\)</span>. A horizontal force of magnitude <span class="math inline">\(20\)</span> N is applied, and the block does not move. What is the magnitude of the friction force?</p>
+<ol type="a">
+<li><span class="math inline">\(49.1\)</span> N</li>
+<li><span class="math inline">\(20\)</span> N</li>
+<li><span class="math inline">\(0\)</span></li>
+<li><span class="math inline">\(98.1\)</span> N</li>
+</ol>
+<div class="quiz-explanation">
+<p>Static friction is found from the BoLM: it balances the applied force, so its magnitude is <span class="math inline">\(20\)</span> N. The value <span class="math inline">\(\mu_s\lnorm{\bf N}\rnorm = 49.1\)</span> N is only the maximum that static friction can reach.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="friction-q2" data-answer="c">
+<p><strong>2.</strong> The kinetic friction force acting on a body points</p>
+<ol type="a">
+<li>opposite to its acceleration.</li>
+<li>opposite to its weight.</li>
+<li>opposite to its velocity relative to the surface which it is in contact with.</li>
+<li>opposite to the applied force.</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\({\bf F}_f = -\mu_k\lnorm{\bf N}\rnorm\dfrac{{\bf v}_{rel}}{\lnorm{\bf v}_{rel}\rnorm}\)</span>, where <span class="math inline">\({\bf v}_{rel}\)</span> is the velocity of the body minus the velocity of the surface.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="friction-q3" data-answer="a">
+<p><strong>3.</strong> A block slides on a horizontal surface. If its speed is doubled, the magnitude of the kinetic friction force (Coulomb’s model)</p>
+<ol type="a">
+<li>does not change.</li>
+<li>doubles.</li>
+<li>becomes four times larger.</li>
+<li>is halved.</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(\mu_k\lnorm{\bf N}\rnorm\)</span> does not depend on the speed.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="friction-q4" data-answer="d">
+<p><strong>4.</strong> A block rests on an incline whose angle <span class="math inline">\(\beta\)</span> is increased slowly. The block starts to slide when</p>
+<ol type="a">
+<li><span class="math inline">\(\sin(\beta) = \mu_s\)</span></li>
+<li><span class="math inline">\(\cos(\beta) = \mu_s\)</span></li>
+<li><span class="math inline">\(\tan(\beta) = \mu_k\)</span></li>
+<li><span class="math inline">\(\tan(\beta) = \mu_s\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>At rest, <span class="math inline">\(F_f = mg\sin(\beta)\)</span> and <span class="math inline">\(N = mg\cos(\beta)\)</span>. The criterion <span class="math inline">\(F_f \leq \mu_sN\)</span> is first violated past <span class="math inline">\(\tan(\beta) = \mu_s\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="friction-q5" data-answer="b">
+<p><strong>5.</strong> A box rests on the bed of a truck and does not slip while the truck speeds up to the right. The friction force acting on the box points</p>
+<ol type="a">
+<li>to the left.</li>
+<li>to the right.</li>
+<li>upwards.</li>
+<li>There is no friction force.</li>
+</ol>
+<div class="quiz-explanation">
+<p>The box accelerates to the right with the truck, and friction is the only horizontal force acting on it. Static friction opposes the relative slipping, not the motion itself.</p>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>6.</strong> A block of mass <span class="math inline">\(m\)</span> is at rest on a rough incline which makes an angle <span class="math inline">\(\beta\)</span> with the horizontal. Draw its FBD and find the magnitude of each force.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The weight <span class="math inline">\(mg\)</span> points vertically downwards. The normal force is perpendicular to the incline, with magnitude <span class="math inline">\(mg\cos(\beta)\)</span>. The friction force points up the incline, with magnitude <span class="math inline">\(mg\sin(\beta)\)</span>. The block stays at rest only if <span class="math inline">\(\tan(\beta) \leq \mu_s\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>7.</strong> A <span class="math inline">\(10\)</span> kg block is at rest on a horizontal surface with <span class="math inline">\(\mu_s = 0.4\)</span> and <span class="math inline">\(\mu_k = 0.3\)</span>. A horizontal force of magnitude <span class="math inline">\(50\)</span> N is applied. Does the block move? If so, calculate its acceleration.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Assume that it sticks: the friction needed is <span class="math inline">\(50\)</span> N, which is larger than <span class="math inline">\(\mu_smg = 39.2\)</span> N, so the criterion is violated and the block slides. With kinetic friction, <span class="math inline">\(a = \dfrac{50-(0.3)(10)(9.81)}{10} = 2.06\)</span> m/s<span class="math inline">\(^2\)</span> in the direction of the applied force.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>8.</strong> A conveyor belt moves to the right at <span class="math inline">\(2\)</span> m/s. A block on the belt moves to the right at <span class="math inline">\(1\)</span> m/s, both measured with respect to the ground. In what direction does the friction force on the block point?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>With <span class="math inline">\({\bf E}_x\)</span> to the right, <span class="math inline">\({\bf v}_{rel} = 1{\bf E}_x-2{\bf E}_x = -{\bf E}_x\)</span> m/s. Kinetic friction is opposite to <span class="math inline">\({\bf v}_{rel}\)</span>, so it points to the right and speeds up the block.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="11.7">
+<h2 data-number="11.7" class="anchored" data-anchor-id="exercises"><span class="header-section-number">11.7</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set10_friction_force.pdf" class="btn btn-primary btn-sm" role="button" download="set10_friction_force.pdf">Download the exercises (PDF, Set 10)</a></p>
 <p><em>The following problems are from Set 10 – Friction.</em></p>
 <p><strong>1.</strong> [MKB 3/2] Consider taking <span class="math inline">\(\mathbf{E}_x\)</span> along and <span class="math inline">\(\mathbf{E}_y\)</span> perpendicular to the incline. Assume sticking first; check the static criterion. <em>(ans. (a) <span class="math inline">\(a=1.118\)</span> m/s<span class="math inline">\(^2\)</span> down incline; (b) <span class="math inline">\(a=0\)</span>; (c) <span class="math inline">\(a=2.04\)</span> m/s<span class="math inline">\(^2\)</span> up incline)</em></p>
 <div class="quarto-figure quarto-figure-center">

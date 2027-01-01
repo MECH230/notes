@@ -573,7 +573,8 @@ window.Quarto = {
   <li><a href="#particle-on-a-smooth-cone" id="toc-particle-on-a-smooth-cone" class="nav-link" data-scroll-target="#particle-on-a-smooth-cone"><span class="header-section-number">14.3.5</span> Particle on a Smooth Cone</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">14.4</span> Summary</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">14.5</span> Exercises</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">14.5</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">14.6</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -939,18 +940,169 @@ window.Quarto = {
 <section id="particle-on-a-smooth-cone" class="level3" data-number="14.3.5">
 <h3 data-number="14.3.5" class="anchored" data-anchor-id="particle-on-a-smooth-cone"><span class="header-section-number">14.3.5</span> Particle on a Smooth Cone</h3>
 <p>Show that <span class="math inline">\({\bf H}^O\cdot{\bf E}_z\)</span> is conserved.</p>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/MEwpRoLB7KM" title="Conservations – linear vs. angular momentum vs. energy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 </section>
 </section>
 <section id="summary" class="level2" data-number="14.4">
 <h2 data-number="14.4" class="anchored" data-anchor-id="summary"><span class="header-section-number">14.4</span> Summary</h2>
-<p><strong>Linear impulse–momentum</strong>: <span class="math inline">\(\int_{t_A}^{t_B}\mathbf{F}\,dt = \mathbf{G}_B - \mathbf{G}_A\)</span>.</p>
-<p><strong>Angular momentum</strong> about fixed <span class="math inline">\(O\)</span>: <span class="math inline">\(\mathbf{H}^O = \mathbf{r}\times m\mathbf{v}\)</span>.</p>
-<p><strong>BoAM</strong>: <span class="math inline">\(\mathbf{M}^O = \dot{\mathbf{H}}^O\)</span>.</p>
-<p><strong>Conservation</strong> of <span class="math inline">\(\mathbf{G}\)</span> if <span class="math inline">\(\mathbf{F}=\mathbf{0}\)</span>; conservation of <span class="math inline">\(\mathbf{H}^O\)</span> if <span class="math inline">\(\mathbf{M}^O=\mathbf{0}\)</span>.</p>
-<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/MEwpRoLB7KM" title="Conservations – linear vs. angular momentum vs. energy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<p><strong>Linear impulse - linear momentum equation.</strong> Integrating the balance of linear momentum with respect to time yields the linear impulse - linear momentum equation <span class="math display">\[\begin{align}
+    \int_{t_A}^{t_B} {\bf F}\, dt = {\bf G}_{B}-{\bf G}_A,
+\end{align}\]</span> where <span class="math inline">\(\int_{t_A}^{t_B} {\bf F}\, dt\)</span> is termed the linear impulse of the force <span class="math inline">\({\bf F}\)</span>. Here, <span class="math inline">\({\bf G}_A = {\bf G}(t_A)\)</span> and <span class="math inline">\({\bf G}_B = {\bf G}(t_B)\)</span>.</p>
+<p><strong>Conservation of linear momentum.</strong> If <span class="math inline">\({\bf F}={\bf 0}\)</span>, then the linear momentum of the system is conserved, <span class="math inline">\({\bf G}_A = {\bf G}_B\)</span>. The linear momentum is conserved in a certain unit direction <span class="math inline">\({\bf c}\)</span> only if <span class="math inline">\({\bf F}\cdot{\bf c}+{\bf G}\cdot\dot{\bf c}=0\)</span>. If <span class="math inline">\({\bf c}\)</span> is a constant, this expression simplifies to <span class="math inline">\({\bf F}\cdot{\bf c}=0\)</span>.</p>
+<p><strong>Angular momentum of a particle.</strong> The angular momentum of a particle about the fixed origin <span class="math inline">\(O\)</span> is defined to be <span class="math display">\[\begin{align}
+    {\bf H}^O = {\bf r}\times m{\bf v}.
+\end{align}\]</span></p>
+<p><strong>Moment.</strong> The moment of a force <span class="math inline">\({\bf F}\)</span> applied at point <span class="math inline">\(A\)</span> about point <span class="math inline">\(P\)</span> is the position vector from <span class="math inline">\(P\)</span> to a point on the line of action of <span class="math inline">\({\bf F}\)</span> crossed with <span class="math inline">\({\bf F}\)</span>, <span class="math display">\[\begin{align}
+    {\bf M}^P = \lp{\bf r}_A-{\bf r}_P\rp\times {\bf F}.
+\end{align}\]</span></p>
+<p><strong>Balance of angular momentum of a particle.</strong> Crossing <span class="math inline">\({\bf r}\)</span> with the balance of linear momentum equation, we obtain the balance of angular momentum equation for a particle <span class="math display">\[\begin{align}
+    {\bf M}^O = \dot{\bf H}^O.
+\end{align}\]</span></p>
+<p><strong>Conservation of angular momentum.</strong> If <span class="math inline">\({\bf M}^O = {\bf 0}\)</span>, then the angular momentum of the system about point <span class="math inline">\(O\)</span>, <span class="math inline">\({\bf H}^O\)</span>, is conserved. The angular momentum is conserved in a certain unit direction <span class="math inline">\({\bf c}\)</span> only if <span class="math inline">\({\bf M}^O\cdot{\bf c}+{\bf H}^O\cdot\dot{\bf c}=0\)</span>. If <span class="math inline">\({\bf c}\)</span> is a constant, this expression simplifies to <span class="math inline">\({\bf M}^O\cdot{\bf c}=0\)</span>.</p>
 </section>
-<section id="exercises" class="level2" data-number="14.5">
-<h2 data-number="14.5" class="anchored" data-anchor-id="exercises"><span class="header-section-number">14.5</span> Exercises</h2>
+<section id="quiz-check-your-understanding" class="level2" data-number="14.5">
+<h2 data-number="14.5" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">14.5</span> Quiz: Check Your Understanding</h2>
+<p>Questions 1 to 5 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
+<div class="quiz-question" data-qid="momenta-q1" data-answer="b">
+<p><strong>1.</strong> A constant resultant force of magnitude <span class="math inline">\(10\)</span> N acts for <span class="math inline">\(3\)</span> s on a <span class="math inline">\(2\)</span> kg particle which is initially at rest. What is its final speed?</p>
+<ol type="a">
+<li><span class="math inline">\(5\)</span> m/s</li>
+<li><span class="math inline">\(15\)</span> m/s</li>
+<li><span class="math inline">\(30\)</span> m/s</li>
+<li><span class="math inline">\(60\)</span> m/s</li>
+</ol>
+<div class="quiz-explanation">
+<p>The linear impulse is <span class="math inline">\(30\)</span> N<span class="math inline">\(\cdot\)</span>s <span class="math inline">\(= mv-0\)</span>, so <span class="math inline">\(v = 15\)</span> m/s.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="momenta-q2" data-answer="a">
+<p><strong>2.</strong> A projectile moves without drag. Its linear momentum is conserved</p>
+<ol type="a">
+<li>in the horizontal direction only.</li>
+<li>in the vertical direction only.</li>
+<li>in all directions.</li>
+<li>in no direction.</li>
+</ol>
+<div class="quiz-explanation">
+<p>The weight is the only force, and <span class="math inline">\({\bf F}\cdot{\bf E}_x = 0\)</span> for the constant horizontal direction <span class="math inline">\({\bf E}_x\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="momenta-q3" data-answer="c">
+<p><strong>3.</strong> The only force acting on a particle always points towards the fixed point <span class="math inline">\(O\)</span>. Which quantity is always conserved?</p>
+<ol type="a">
+<li><span class="math inline">\({\bf G}\)</span></li>
+<li>The speed</li>
+<li><span class="math inline">\({\bf H}^O\)</span></li>
+<li><span class="math inline">\({\bf F}\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>The force is parallel to <span class="math inline">\({\bf r}\)</span>, so <span class="math inline">\({\bf M}^O = {\bf r}\times{\bf F} = {\bf 0}\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="momenta-q4" data-answer="d">
+<p><strong>4.</strong> A particle moves with constant velocity along a straight line which does <em>not</em> pass through the fixed point <span class="math inline">\(O\)</span>. Its angular momentum <span class="math inline">\({\bf H}^O\)</span> is</p>
+<ol type="a">
+<li>zero, because the path is straight.</li>
+<li>increasing as the particle moves away.</li>
+<li>changing direction.</li>
+<li>constant and not zero.</li>
+</ol>
+<div class="quiz-explanation">
+<p>No resultant force acts, so <span class="math inline">\({\bf M}^O = {\bf 0}\)</span> and <span class="math inline">\({\bf H}^O\)</span> is constant. Its magnitude is <span class="math inline">\(mv\)</span> times the perpendicular distance from <span class="math inline">\(O\)</span> to the line.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="momenta-q5" data-answer="b">
+<p><strong>5.</strong> A <span class="math inline">\(0.2\)</span> kg ball hits a wall perpendicularly at <span class="math inline">\(10\)</span> m/s and rebounds at <span class="math inline">\(8\)</span> m/s. What is the magnitude of the impulse of the wall on the ball?</p>
+<ol type="a">
+<li><span class="math inline">\(0.4\)</span> N<span class="math inline">\(\cdot\)</span>s</li>
+<li><span class="math inline">\(3.6\)</span> N<span class="math inline">\(\cdot\)</span>s</li>
+<li><span class="math inline">\(1.6\)</span> N<span class="math inline">\(\cdot\)</span>s</li>
+<li><span class="math inline">\(18\)</span> N<span class="math inline">\(\cdot\)</span>s</li>
+</ol>
+<div class="quiz-explanation">
+<p>The velocity reverses direction, so its change has magnitude <span class="math inline">\(10+8 = 18\)</span> m/s, and the impulse is <span class="math inline">\((0.2)(18) = 3.6\)</span> N<span class="math inline">\(\cdot\)</span>s.</p>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>6.</strong> The force <span class="math inline">\({\bf F} = 4{\bf E}_x-{\bf E}_y\)</span> N is applied at <span class="math inline">\({\bf r} = 2{\bf E}_x+3{\bf E}_y\)</span> m. Calculate its moment about the origin <span class="math inline">\(O\)</span>. Seen with <span class="math inline">\({\bf E}_z\)</span> pointing at you, is it clockwise or counterclockwise?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\({\bf M}^O = {\bf r}\times{\bf F} = [(2)(-1)-(3)(4)]{\bf E}_z = -14{\bf E}_z\)</span> N<span class="math inline">\(\cdot\)</span>m. It is clockwise.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>7.</strong> A <span class="math inline">\(2\)</span> kg particle at <span class="math inline">\({\bf r} = 3{\bf E}_x\)</span> m has velocity <span class="math inline">\({\bf v} = 4{\bf E}_x+5{\bf E}_y\)</span> m/s. Calculate its angular momentum about the origin. Which component of the velocity contributes?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\({\bf H}^O = {\bf r}\times m{\bf v} = (3)(2)(5){\bf E}_z = 30{\bf E}_z\)</span> kg<span class="math inline">\(\cdot\)</span>m<span class="math inline">\(^2\)</span>/s. Only the component perpendicular to <span class="math inline">\({\bf r}\)</span> contributes.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>8.</strong> A puck slides on a smooth horizontal table. It is attached to a string which passes through a small hole <span class="math inline">\(O\)</span> in the table and is pulled slowly from below, so that the radius of the path decreases from <span class="math inline">\(r_0\)</span> to <span class="math inline">\(r_0/2\)</span>. Which of these are conserved: <span class="math inline">\({\bf G}\)</span>, <span class="math inline">\({\bf H}^O\cdot{\bf E}_z\)</span>, the energy? What happens to the speed component <span class="math inline">\(r\dot{\theta}\)</span>?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Only <span class="math inline">\({\bf H}^O\cdot{\bf E}_z = mr^2\dot{\theta}\)</span> is conserved, because the tension passes through <span class="math inline">\(O\)</span> and the normal force balances the weight. <span class="math inline">\({\bf G}\)</span> changes because of the tension. The energy changes because the tension does work as the radius changes. Since <span class="math inline">\(r(r\dot{\theta})\)</span> is constant, <span class="math inline">\(r\dot{\theta}\)</span> doubles.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>9.</strong> Is the angular momentum of a simple pendulum about its fixed support <span class="math inline">\(O\)</span> conserved? Explain using the moment of each force.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>No.&nbsp;The tension passes through <span class="math inline">\(O\)</span> and has no moment, but the weight has a moment about <span class="math inline">\(O\)</span> with magnitude <span class="math inline">\(mg\ell\left|\sin(\theta)\right|\)</span>, where <span class="math inline">\(\theta\)</span> is measured from the vertical. This moment is zero only at the instants when the string is vertical.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="14.6">
+<h2 data-number="14.6" class="anchored" data-anchor-id="exercises"><span class="header-section-number">14.6</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set12_impulse_and_momentum.pdf" class="btn btn-primary btn-sm" role="button" download="set12_impulse_and_momentum.pdf">Download the exercises (PDF, Set 12)</a></p>
 <p><em>The following problems are from Set 12 – Impulse and Momentum.</em></p>
 <p><strong>1.</strong> [MKB 3/149] Straightforward application of the linear impulse–momentum equation. <em>(ans. <span class="math inline">\(v=1.218\)</span> m/s down)</em></p>
 <div class="quarto-figure quarto-figure-center">

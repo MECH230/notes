@@ -575,7 +575,9 @@ window.Quarto = {
   <li><a href="#gauss-principle-of-least-action" id="toc-gauss-principle-of-least-action" class="nav-link" data-scroll-target="#gauss-principle-of-least-action"><span class="header-section-number">21.10.2</span> Gauss’ Principle of Least Action</a></li>
   <li><a href="#hamiltons-principle" id="toc-hamiltons-principle" class="nav-link" data-scroll-target="#hamiltons-principle"><span class="header-section-number">21.10.3</span> Hamilton’s Principle</a></li>
   </ul></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">21.11</span> Exercises</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">21.11</span> Summary</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">21.12</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">21.13</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -1137,8 +1139,178 @@ window.Quarto = {
 </div>
 </section>
 </section>
-<section id="exercises" class="level2" data-number="21.11">
-<h2 data-number="21.11" class="anchored" data-anchor-id="exercises"><span class="header-section-number">21.11</span> Exercises</h2>
+<section id="summary" class="level2" data-number="21.11">
+<h2 data-number="21.11" class="anchored" data-anchor-id="summary"><span class="header-section-number">21.11</span> Summary</h2>
+<p><strong>Lagrange’s equations.</strong> Consider a system of <span class="math inline">\(n\)</span> particles subject to <span class="math inline">\(m\)</span> holonomic constraints. Arrange the generalized coordinates <span class="math inline">\(q\)</span> so that the first <span class="math inline">\(3n-m\)</span> are the free coordinates and the last <span class="math inline">\(m\)</span> are the constraints, which vanish, and set the generalized velocities <span class="math inline">\(u = \dot{q}\)</span>. With the Lagrangian <span class="math inline">\(L = T-U\)</span>, Lagrange’s equations of motion are <span class="math display">\[\begin{align}
+    \frac{d}{dt}\lp\frac{\partial L}{\partial u^i}\rp-\frac{\partial L}{\partial q^i} = \sum_{K=1}^n{\bf F}_{nonc}^K\cdot \frac{\partial {\bf r}^K}{\partial q^i},
+\end{align}\]</span> where <span class="math inline">\({\bf F}_{nonc}^K\)</span> is the sum of the nonconservative forces acting on particle <span class="math inline">\(K\)</span>.</p>
+<p><strong>Lagrange’s prescription.</strong> Differentiating a constraint in time puts it in the form <span class="math inline">\({\bf f}_1\cdot{\bf v}_1+\hdots+{\bf f}_n\cdot{\bf v}_n+e=0\)</span>. The constraint force on particle <span class="math inline">\(K\)</span> is then prescribed to be <span class="math inline">\(\mu\,{\bf f}_K\)</span>, where <span class="math inline">\(\mu\)</span> is unknown.</p>
+<p><strong>How to solve a problem with Lagrange’s equations.</strong></p>
+<ol type="1">
+<li><strong>Constraints and coordinates.</strong> Write each constraint as a function that must vanish. Choose <span class="math inline">\(q\)</span> with the free coordinates first and the constraints last, and set <span class="math inline">\(u = \dot{q}\)</span>.</li>
+<li><strong>Constraint forces.</strong> Differentiate each constraint and use Lagrange’s prescription.</li>
+<li><strong>Constrained energies.</strong> Set the constrained coordinates to zero to get <span class="math inline">\(\tilde{T}(q,u)\)</span>, <span class="math inline">\(\tilde{U}(q)\)</span> and <span class="math inline">\(\tilde{L}=\tilde{T}-\tilde{U}\)</span>.</li>
+<li><strong>Equations of motion.</strong> For each free coordinate, <span class="math inline">\(\frac{d}{dt}\lp\frac{\partial \tilde{L}}{\partial u^i}\rp-\frac{\partial \tilde{L}}{\partial q^i} = 0\)</span> when the applied nonconservative forces vanish. The constraint forces do not appear.</li>
+<li><strong>Constraint forces (tensions, normal forces).</strong> For a constrained coordinate, use the <em>unconstrained</em> Lagrangian <span class="math inline">\(L\)</span>, <span class="math display">\[\begin{align*}
+\frac{d}{dt}\lp\frac{\partial L}{\partial u^i}\rp-\frac{\partial L}{\partial q^i} = \sum_{K=1}^n{\bf F}_c^K\cdot \frac{\partial {\bf r}^K}{\partial q^i},
+\end{align*}\]</span> and evaluate it with the constraints satisfied.</li>
+</ol>
+</section>
+<section id="quiz-check-your-understanding" class="level2" data-number="21.12">
+<h2 data-number="21.12" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">21.12</span> Quiz: Check Your Understanding</h2>
+<p>Questions 1 to 6 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
+<div class="quiz-question" data-qid="lagrange-q1" data-answer="a">
+<p><strong>1.</strong> The Lagrangian is defined as</p>
+<ol type="a">
+<li><span class="math inline">\(L = T-U\)</span></li>
+<li><span class="math inline">\(L = T+U\)</span></li>
+<li><span class="math inline">\(L = U-T\)</span></li>
+<li><span class="math inline">\(L = T\,U\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(T+U\)</span> is the total energy.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="lagrange-q2" data-answer="b">
+<p><strong>2.</strong> A simple pendulum moves in a vertical plane. With <span class="math inline">\(n = 1\)</span> particle in space and the constraints of constant length and planar motion, how many free generalized coordinates are there?</p>
+<ol type="a">
+<li>0</li>
+<li>1</li>
+<li>2</li>
+<li>3</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(3n-m = 3-2 = 1\)</span>, for example the angle <span class="math inline">\(\theta\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="lagrange-q3" data-answer="c">
+<p><strong>3.</strong> The Lagrangian of a system with one generalized coordinate is <span class="math inline">\(L = \frac{1}{2}m\dot{x}^2-\frac{1}{2}Kx^2\)</span>, and there are no nonconservative forces. What is the equation of motion?</p>
+<ol type="a">
+<li><span class="math inline">\(m\ddot{x}-Kx = 0\)</span></li>
+<li><span class="math inline">\(m\dot{x}+Kx = 0\)</span></li>
+<li><span class="math inline">\(m\ddot{x}+Kx = 0\)</span></li>
+<li><span class="math inline">\(m\ddot{x}+\frac{1}{2}Kx^2 = 0\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(\dfrac{d}{dt}\lp\dfrac{\partial L}{\partial\dot{x}}\rp = m\ddot{x}\)</span> and <span class="math inline">\(\dfrac{\partial L}{\partial x} = -Kx\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="lagrange-q4" data-answer="d">
+<p><strong>4.</strong> A particle is constrained to move on the plane <span class="math inline">\(z = 0\)</span>. By Lagrange’s prescription, the constraint force is</p>
+<ol type="a">
+<li><span class="math inline">\(\mu{\bf E}_x\)</span></li>
+<li><span class="math inline">\(\mu{\bf v}\)</span></li>
+<li><span class="math inline">\(mg{\bf E}_z\)</span></li>
+<li><span class="math inline">\(\mu{\bf E}_z\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>Differentiating the constraint gives <span class="math inline">\({\bf E}_z\cdot{\bf v} = 0\)</span>, so the constraint force is <span class="math inline">\(\mu{\bf E}_z\)</span>. The value of <span class="math inline">\(\mu\)</span> is unknown; it is found from the equations of motion.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="lagrange-q5" data-answer="b">
+<p><strong>5.</strong> With Lagrange’s prescription, why do the constraint forces not appear in the equations of motion of the <em>free</em> coordinates?</p>
+<ol type="a">
+<li>They are zero.</li>
+<li>The sum of <span class="math inline">\({\bf F}_c^K\cdot\partial{\bf r}^K/\partial q^i\)</span> over the particles vanishes for each free coordinate <span class="math inline">\(q^i\)</span>.</li>
+<li>They are conservative, so they are included in <span class="math inline">\(U\)</span>.</li>
+<li>They are internal forces.</li>
+</ol>
+<div class="quiz-explanation">
+<p>Changing a free coordinate does not violate the constraints, and the constraint forces do not act along such changes.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="lagrange-q6" data-answer="c">
+<p><strong>6.</strong> You want to find the tension in the string of a pendulum using Lagrange’s equations. You should use</p>
+<ol type="a">
+<li>the constrained Lagrangian with the free coordinate.</li>
+<li>the constrained Lagrangian with the constrained coordinate.</li>
+<li>the unconstrained Lagrangian with the constrained coordinate.</li>
+<li>the kinetic energy only.</li>
+</ol>
+<div class="quiz-explanation">
+<p>The constrained Lagrangian <span class="math inline">\(\tilde{L}\)</span> no longer contains the constrained coordinate, so it cannot be differentiated with respect to it. Impose the constraints after differentiating.</p>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>7.</strong> A double pendulum has two particles moving in a vertical plane. Count the constraints and the free coordinates, and suggest a choice of free coordinates.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>With <span class="math inline">\(n = 2\)</span> particles, there are <span class="math inline">\(3n = 6\)</span> coordinates. The <span class="math inline">\(m = 4\)</span> constraints are the two string lengths and the two conditions of planar motion. This leaves <span class="math inline">\(6-4 = 2\)</span> free coordinates, for example the angles <span class="math inline">\(\theta_1\)</span> and <span class="math inline">\(\theta_2\)</span> of the strings.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>8.</strong> A particle of mass <span class="math inline">\(m\)</span> falls along the vertical direction <span class="math inline">\({\bf E}_y\)</span> (upwards) without drag. Write <span class="math inline">\(T\)</span>, <span class="math inline">\(U\)</span>, and <span class="math inline">\(L\)</span> in terms of <span class="math inline">\(y\)</span> and <span class="math inline">\(\dot{y}\)</span>, and derive the equation of motion.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(T = \frac{1}{2}m\dot{y}^2\)</span> and <span class="math inline">\(U = mgy\)</span>, so <span class="math inline">\(L = \frac{1}{2}m\dot{y}^2-mgy\)</span>. Then <span class="math inline">\(\dfrac{d}{dt}(m\dot{y})+mg = 0\)</span>, or <span class="math inline">\(\ddot{y} = -g\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>9.</strong> For a simple pendulum with <span class="math inline">\(\theta\)</span> measured from the downward vertical, write <span class="math inline">\(\tilde{T}\)</span> and <span class="math inline">\(\tilde{U}\)</span> (zero at the height of the support <span class="math inline">\(O\)</span>), and derive the equation of motion.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\tilde{T} = \frac{1}{2}m\ell^2\dot{\theta}^2\)</span> and <span class="math inline">\(\tilde{U} = -mg\ell\cos(\theta)\)</span>. Then <span class="math inline">\(\dfrac{d}{dt}\lp m\ell^2\dot{\theta}\rp+mg\ell\sin(\theta) = 0\)</span>, or <span class="math inline">\(\ddot{\theta}+\dfrac{g}{\ell}\sin(\theta) = 0\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>10.</strong> A drag force <span class="math inline">\({\bf F} = -c\dot{x}{\bf E}_x\)</span> also acts on the oscillator of question 3, where <span class="math inline">\({\bf r} = x{\bf E}_x\)</span>. What changes in the equation of motion?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The force is nonconservative, so it appears on the right-hand side as <span class="math inline">\({\bf F}\cdot\dfrac{\partial{\bf r}}{\partial x} = -c\dot{x}\)</span>. The equation of motion becomes <span class="math inline">\(m\ddot{x}+c\dot{x}+Kx = 0\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="21.13">
+<h2 data-number="21.13" class="anchored" data-anchor-id="exercises"><span class="header-section-number">21.13</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set24_lagrangian_mechanics.pdf" class="btn btn-primary btn-sm" role="button" download="set24_lagrangian_mechanics.pdf">Download the exercises (PDF, Set 24)</a></p>
 <p><em>The following problems are from Set 24 – Lagrangian Mechanics.</em></p>
 <p><strong>1.</strong> [<a href="#example-simple-harmonic-oscillator">Notes: Simple Harmonic Oscillator</a>] A mass <span class="math inline">\(m\)</span> on a smooth horizontal table is connected to a linear spring of stiffness <span class="math inline">\(k\)</span> and unstretched length <span class="math inline">\(\ell_0\)</span> lying along <span class="math inline">\({\bf E}_x\)</span>. Gravity acts in the <span class="math inline">\(-{\bf E}_z\)</span> direction. Take the origin at the location of <span class="math inline">\(m\)</span> when the spring is unstretched, so that <span class="math inline">\(x\)</span> is the stretch of the spring.</p>
 <ol type="a">

@@ -576,7 +576,8 @@ window.Quarto = {
   </ul></li>
   <li><a href="#energy-conservation" id="toc-energy-conservation" class="nav-link" data-scroll-target="#energy-conservation"><span class="header-section-number">19.6</span> Energy Conservation</a></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">19.7</span> Summary</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">19.8</span> Exercises</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">19.8</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">19.9</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -806,15 +807,148 @@ window.Quarto = {
 </section>
 <section id="summary" class="level2" data-number="19.7">
 <h2 data-number="19.7" class="anchored" data-anchor-id="summary"><span class="header-section-number">19.7</span> Summary</h2>
-<p><strong>Koenig decomposition</strong> of kinetic energy: <span class="math display">\[\begin{align}
-    T = \tfrac{1}{2}m\mathbf{v}_C\cdot\mathbf{v}_C + \tfrac{1}{2}\mathbf{H}^C\cdot\boldsymbol{\omega}.
-\end{align}\]</span> If a point <span class="math inline">\(O\)</span> has zero velocity: <span class="math inline">\(T = \tfrac{1}{2}\mathbf{H}^O\cdot\boldsymbol{\omega}\)</span>.</p>
-<p><strong>Work–energy theorem for a rigid body</strong>: <span class="math display">\[\begin{align}
-    \frac{dT}{dt} = \mathbf{F}\cdot\mathbf{v}_C + \mathbf{M}\cdot\boldsymbol{\omega} = \sum_i \mathbf{F}_i\cdot\mathbf{v}_i + M_e\omega.
+<p><strong>Kinetic energy of a rigid body.</strong> The Koenig decomposition for the kinetic energy of a rigid body is <span class="math display">\[\begin{align}
+    T = \frac{1}{2}m{\bf v}_C\cdot{\bf v}_C+\frac{1}{2}{\bf H}^C\cdot\bomega.
+\end{align}\]</span> If the body has a point <span class="math inline">\(O\)</span> with zero velocity, <span class="math inline">\({\bf v}_O = {\bf 0}\)</span>, then <span class="math display">\[\begin{align}
+    T = \frac{1}{2}{\bf H}^O\cdot\bomega.
 \end{align}\]</span></p>
+<p><strong>The work-energy theorem for a rigid body</strong> is <span class="math display">\[\begin{align}
+    \frac{dT}{dt} = {\bf F}\cdot{\bf v}_C+{\bf M}^C\cdot\bomega = \sum_{i=1}^K{\bf F}_i\cdot{\bf v}_i+{\bf M}_e\cdot\bomega.
+\end{align}\]</span> When integrated over <span class="math inline">\([t_A,t_B]\)</span>, the above expression becomes <span class="math display">\[\begin{align}
+    T_B-T_A = \sum_{i=1}^K W_{{\bf F}_i,AB}+W_{{\bf M}_e,AB}.
+\end{align}\]</span> To establish energy conservation results, this theorem is used in a similar manner to the one employed with particles and systems of particles.</p>
 </section>
-<section id="exercises" class="level2" data-number="19.8">
-<h2 data-number="19.8" class="anchored" data-anchor-id="exercises"><span class="header-section-number">19.8</span> Exercises</h2>
+<section id="quiz-check-your-understanding" class="level2" data-number="19.8">
+<h2 data-number="19.8" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">19.8</span> Quiz: Check Your Understanding</h2>
+<p>Questions 1 to 4 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
+<div class="quiz-question" data-qid="rbenergy-q1" data-answer="c">
+<p><strong>1.</strong> A uniform disk of mass <span class="math inline">\(m\)</span> rolls without slipping, and its center has speed <span class="math inline">\(v\)</span>. What is its kinetic energy? (<span class="math inline">\(I^C = \frac{1}{2}mR^2\)</span>)</p>
+<ol type="a">
+<li><span class="math inline">\(\frac{1}{2}mv^2\)</span></li>
+<li><span class="math inline">\(\frac{1}{4}mv^2\)</span></li>
+<li><span class="math inline">\(\frac{3}{4}mv^2\)</span></li>
+<li><span class="math inline">\(mv^2\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(\frac{1}{2}mv^2+\frac{1}{2}\left(\frac{1}{2}mR^2\right)\left(\frac{v}{R}\right)^2 = \frac{3}{4}mv^2\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="rbenergy-q2" data-answer="b">
+<p><strong>2.</strong> A wheel rolls without slipping on fixed ground. The static friction force acting on it does no work because</p>
+<ol type="a">
+<li>it is always zero.</li>
+<li>the material point where it acts has zero velocity.</li>
+<li>it is perpendicular to the velocity of the center.</li>
+<li>it is an internal force.</li>
+</ol>
+<div class="quiz-explanation">
+<p>The power of a force acting on a rigid body is <span class="math inline">\({\bf F}_i\cdot{\bf v}_i\)</span>, where <span class="math inline">\({\bf v}_i\)</span> is the velocity of its point of application. Here <span class="math inline">\({\bf v}_P = {\bf 0}\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="rbenergy-q3" data-answer="a">
+<p><strong>3.</strong> A constant couple <span class="math inline">\(M{\bf E}_z\)</span> acts on a rigid body while it rotates by an angle <span class="math inline">\(\Delta\theta\)</span> about <span class="math inline">\({\bf E}_z\)</span>. The work of the couple is</p>
+<ol type="a">
+<li><span class="math inline">\(M\Delta\theta\)</span></li>
+<li><span class="math inline">\(M\omega\)</span></li>
+<li><span class="math inline">\(\frac{1}{2}M\Delta\theta^2\)</span></li>
+<li>zero, unless the body rotates about a fixed point</li>
+</ol>
+<div class="quiz-explanation">
+<p>Its power is <span class="math inline">\({\bf M}_e\cdot\bomega = M\dot{\theta}\)</span>, and integrating over time gives <span class="math inline">\(M\Delta\theta\)</span>. <span class="math inline">\(M\omega\)</span> is the power, not the work.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="rbenergy-q4" data-answer="d">
+<p><strong>4.</strong> A rigid body rotates about an axis through the fixed point <span class="math inline">\(O\)</span> with <span class="math inline">\(\bomega = \omega{\bf E}_z\)</span>. Which expression gives its <em>total</em> kinetic energy?</p>
+<ol type="a">
+<li><span class="math inline">\(\frac{1}{2}I^C_{zz}\omega^2\)</span></li>
+<li><span class="math inline">\(\frac{1}{2}mv_C^2\)</span></li>
+<li><span class="math inline">\(\frac{1}{2}mv_C^2+\frac{1}{2}I^O_{zz}\omega^2\)</span></li>
+<li><span class="math inline">\(\frac{1}{2}I^O_{zz}\omega^2\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>This is the same as <span class="math inline">\(\frac{1}{2}mv_C^2+\frac{1}{2}I^C_{zz}\omega^2\)</span>. Option (c) counts the translational part twice.</p>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>5.</strong> A uniform bar of mass <span class="math inline">\(m\)</span> and length <span class="math inline">\(L\)</span> is pinned at its end to a fixed point and released from rest in the horizontal position. Calculate its angular speed when it is vertical.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The pin does no work. The center of mass drops by <span class="math inline">\(L/2\)</span>, so <span class="math inline">\(mg\frac{L}{2} = \frac{1}{2}\left(\frac{1}{3}mL^2\right)\omega^2\)</span> and <span class="math inline">\(\omega = \sqrt{\dfrac{3g}{L}}\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>6.</strong> A uniform disk rolls without slipping from rest down an incline, and its center descends by <span class="math inline">\(h\)</span>. Calculate the speed of its center. Compare it with the speed of a block which slides down a smooth incline by the same height.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(mgh = \frac{3}{4}mv^2\)</span>, so <span class="math inline">\(v = \sqrt{\frac{4}{3}gh}\)</span>. The block reaches <span class="math inline">\(\sqrt{2gh}\)</span>, which is larger, because part of the energy of the disk goes into rotation.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>7.</strong> A torsional spring of stiffness <span class="math inline">\(K_t = 10\)</span> N<span class="math inline">\(\cdot\)</span>m/rad is twisted by <span class="math inline">\(0.5\)</span> rad from its relaxed position. Calculate the magnitude of its moment and its potential energy. In what direction does the moment act on the body?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The magnitude is <span class="math inline">\(K_t\theta = 5\)</span> N<span class="math inline">\(\cdot\)</span>m, and <span class="math inline">\(U = \frac{1}{2}K_t\theta^2 = 1.25\)</span> J. The moment acts opposite to the twist, towards the relaxed position.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>8.</strong> List the forces acting on a uniform disk which <em>slides and rotates</em> down a rough, fixed incline. Which ones do work?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The weight does work <span class="math inline">\(mgh\)</span>. The normal force does no work, because it is perpendicular to the velocity of the contact point. Kinetic friction does negative work, because it is opposite to the slip velocity of the contact point, so the energy is not conserved.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="19.9">
+<h2 data-number="19.9" class="anchored" data-anchor-id="exercises"><span class="header-section-number">19.9</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set23_RB_work_energy_theorem.pdf" class="btn btn-primary btn-sm" role="button" download="set23_RB_work_energy_theorem.pdf">Download the exercises (PDF, Set 23)</a></p>
 <p><em>The following problems are from Set 23 – Work–Energy Theorem for Rigid Bodies.</em></p>
 <p><strong>1.</strong> [MKB 6/96] <em>(ans. <span class="math inline">\(v_A=\sqrt{2gx\sin\theta}\)</span>, <span class="math inline">\(v_B=\sqrt{gx\sin\theta}\)</span>)</em></p>
 <div class="quarto-figure quarto-figure-center">

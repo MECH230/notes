@@ -566,7 +566,8 @@ window.Quarto = {
   <li><a href="#vertical-simple-harmonic-oscillator" id="toc-vertical-simple-harmonic-oscillator" class="nav-link" data-scroll-target="#vertical-simple-harmonic-oscillator"><span class="header-section-number">10.4.2</span> Vertical Simple Harmonic Oscillator</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">10.5</span> Summary</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">10.6</span> Exercises</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">10.6</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">10.7</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -807,12 +808,153 @@ window.Quarto = {
 </section>
 <section id="summary" class="level2" data-number="10.5">
 <h2 data-number="10.5" class="anchored" data-anchor-id="summary"><span class="header-section-number">10.5</span> Summary</h2>
-<p>The spring force on a mass <span class="math inline">\(m\)</span> at position <span class="math inline">\(\mathbf{r}\)</span>, attached to a spring (stiffness <span class="math inline">\(K\)</span>, unstretched length <span class="math inline">\(\ell_0\)</span>) with base at <span class="math inline">\(\mathbf{r}_A\)</span>: <span class="math display">\[\begin{align}
-    \mathbf{F}_s = -K(\|\mathbf{r}-\mathbf{r}_A\|-\ell_0)\,\frac{\mathbf{r}-\mathbf{r}_A}{\|\mathbf{r}-\mathbf{r}_A\|}.
+<p><strong>The spring force.</strong> A spring of stiffness <span class="math inline">\(K\)</span> with unstretched length <span class="math inline">\(\ell_0\)</span> whose base is at point <span class="math inline">\(A\)</span> and whose free end is attached to a mass <span class="math inline">\(m\)</span> with position vector <span class="math inline">\({\bf r}\)</span> applies a force on <span class="math inline">\(m\)</span> that is <span class="math display">\[\begin{align}
+    {\bf F}_s = -K\lp\lnorm{\bf r}-{\bf r}_A\rnorm-\ell_0\rp\frac{{\bf r}-{\bf r}_A}{\lnorm{\bf r}-{\bf r}_A\rnorm}.
 \end{align}\]</span></p>
 </section>
-<section id="exercises" class="level2" data-number="10.6">
-<h2 data-number="10.6" class="anchored" data-anchor-id="exercises"><span class="header-section-number">10.6</span> Exercises</h2>
+<section id="quiz-check-your-understanding" class="level2" data-number="10.6">
+<h2 data-number="10.6" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">10.6</span> Quiz: Check Your Understanding</h2>
+<p>Questions 1 to 5 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
+<div class="quiz-question" data-qid="spring-q1" data-answer="b">
+<p><strong>1.</strong> A linear spring connects a fixed point <span class="math inline">\(A\)</span> to a particle. When the spring is <em>stretched</em>, the spring force acting on the particle points</p>
+<ol type="a">
+<li>from <span class="math inline">\(A\)</span> towards the particle.</li>
+<li>from the particle towards <span class="math inline">\(A\)</span>.</li>
+<li>along the velocity of the particle.</li>
+<li>opposite to the velocity of the particle.</li>
+</ol>
+<div class="quiz-explanation">
+<p>The spring pulls the particle back towards <span class="math inline">\(A\)</span>. The direction depends on the stretch, not on the velocity.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="spring-q2" data-answer="c">
+<p><strong>2.</strong> A spring has stiffness <span class="math inline">\(K = 200\)</span> N/m and unstretched length <span class="math inline">\(\ell_0 = 0.5\)</span> m. Its current length is <span class="math inline">\(0.4\)</span> m. The force that it exerts on the particle at its end</p>
+<ol type="a">
+<li>has magnitude <span class="math inline">\(20\)</span> N and points towards the base.</li>
+<li>has magnitude <span class="math inline">\(80\)</span> N and points towards the base.</li>
+<li>has magnitude <span class="math inline">\(20\)</span> N and points away from the base.</li>
+<li>has magnitude <span class="math inline">\(80\)</span> N and points away from the base.</li>
+</ol>
+<div class="quiz-explanation">
+<p>The stretch is <span class="math inline">\(0.4-0.5 = -0.1\)</span> m. The spring is compressed, so it pushes the particle away with a force of magnitude <span class="math inline">\((200)(0.1) = 20\)</span> N. The force is proportional to the stretch, not to the length.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="spring-q3" data-answer="a">
+<p><strong>3.</strong> The equation of motion of an oscillator is <span class="math inline">\(m\ddot{x}+Kx = 0\)</span>. What is its natural (angular) frequency?</p>
+<ol type="a">
+<li><span class="math inline">\(\sqrt{K/m}\)</span></li>
+<li><span class="math inline">\(\sqrt{m/K}\)</span></li>
+<li><span class="math inline">\(K/m\)</span></li>
+<li><span class="math inline">\(2\pi\sqrt{m/K}\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>The solutions are <span class="math inline">\(x = A\cos(\omega t)+B\sin(\omega t)\)</span> with <span class="math inline">\(\omega^2 = K/m\)</span>. The last option is the period.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="spring-q4" data-answer="d">
+<p><strong>4.</strong> Compare a mass on a horizontal spring (smooth surface) with the same mass hanging vertically from the same spring. Gravity changes</p>
+<ol type="a">
+<li>the natural frequency only.</li>
+<li>both the natural frequency and the equilibrium position.</li>
+<li>neither.</li>
+<li>the equilibrium position only.</li>
+</ol>
+<div class="quiz-explanation">
+<p>Measured from the static equilibrium position, the vertical oscillator also satisfies <span class="math inline">\(m\ddot{x}+Kx = 0\)</span>. The equilibrium position is shifted by <span class="math inline">\(mg/K\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="spring-q5" data-answer="b">
+<p><strong>5.</strong> The mass of a simple harmonic oscillator is doubled. Its period is multiplied by</p>
+<ol type="a">
+<li><span class="math inline">\(1/\sqrt{2}\)</span></li>
+<li><span class="math inline">\(\sqrt{2}\)</span></li>
+<li><span class="math inline">\(2\)</span></li>
+<li><span class="math inline">\(4\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>The period is <span class="math inline">\(2\pi\sqrt{m/K}\)</span>, which is proportional to <span class="math inline">\(\sqrt{m}\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>6.</strong> A block on a smooth horizontal surface is attached to a wall on its left by a spring. Sketch the spring force acting on the block when the spring is <strong>(i)</strong> stretched, <strong>(ii)</strong> unstretched, <strong>(iii)</strong> compressed.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(i)</strong> The force points to the left, towards the wall. <strong>(ii)</strong> There is no spring force. <strong>(iii)</strong> The force points to the right, away from the wall. In all cases the force acts along the spring.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>7.</strong> A spring with <span class="math inline">\(K = 10\)</span> N/m and <span class="math inline">\(\ell_0 = 2\)</span> m has its base at the origin. Calculate the spring force acting on a particle at <span class="math inline">\({\bf r} = 3{\bf E}_x+4{\bf E}_y\)</span> m.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The length of the spring is <span class="math inline">\(\lnorm{\bf r}\rnorm = 5\)</span> m and its stretch is <span class="math inline">\(5-2 = 3\)</span> m. Then <span class="math inline">\({\bf F}_s = -(10)(3)\dfrac{3{\bf E}_x+4{\bf E}_y}{5} = -18{\bf E}_x-24{\bf E}_y\)</span> N, with magnitude <span class="math inline">\(30\)</span> N.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>8.</strong> A block of mass <span class="math inline">\(m\)</span> moves along <span class="math inline">\({\bf E}_x\)</span> on a smooth surface. It is attached to a wall by a spring of stiffness <span class="math inline">\(K\)</span> and unstretched length <span class="math inline">\(\ell_0\)</span>. Write its equation of motion if the origin is taken <strong>(i)</strong> at the wall, and <strong>(ii)</strong> at the position of the block when the spring is unstretched.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><strong>(i)</strong> The stretch is <span class="math inline">\(x-\ell_0\)</span>, so <span class="math inline">\(m\ddot{x}+K(x-\ell_0) = 0\)</span>. <strong>(ii)</strong> The stretch is <span class="math inline">\(x\)</span>, so <span class="math inline">\(m\ddot{x}+Kx = 0\)</span>. Both describe the same motion; the second is simpler.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>9.</strong> A <span class="math inline">\(2\)</span> kg mass hangs at rest from a vertical spring with <span class="math inline">\(K = 100\)</span> N/m. Calculate the stretch of the spring and the natural frequency of small vertical oscillations.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>At rest, <span class="math inline">\(K\varepsilon = mg\)</span>, so <span class="math inline">\(\varepsilon = (2)(9.81)/100 = 0.196\)</span> m. The natural frequency is <span class="math inline">\(\sqrt{K/m} = \sqrt{50} = 7.07\)</span> rad/s.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="10.7">
+<h2 data-number="10.7" class="anchored" data-anchor-id="exercises"><span class="header-section-number">10.7</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set09_spring_force.pdf" class="btn btn-primary btn-sm" role="button" download="set09_spring_force.pdf">Download the exercises (PDF, Set 09)</a></p>
 <p>Complete <a href="https://colab.research.google.com/drive/1zIuB6Ovq1QWNSRoEht7LhWr2APq-lmqb?usp=sharing">this</a> introduction to vibrations.</p>
 <p><em>The following problems are from Set 09 – Spring Force (Chapter 8 of MKB). In each problem, find the equation of motion of the block.</em></p>
 <p><strong>1.</strong> [MKB 8/2] <em>(ans. <span class="math inline">\(\omega_n = 12\)</span> rad/s, <span class="math inline">\(f_n = 1.910\)</span> Hz)</em></p>

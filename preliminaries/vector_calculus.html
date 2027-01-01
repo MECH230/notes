@@ -565,8 +565,9 @@ window.Quarto = {
   <li><a href="#vector-representation-using-bases" id="toc-vector-representation-using-bases" class="nav-link" data-scroll-target="#vector-representation-using-bases"><span class="header-section-number">3.6</span> Vector Representation Using Bases</a></li>
   <li><a href="#differentiation-of-vectors" id="toc-differentiation-of-vectors" class="nav-link" data-scroll-target="#differentiation-of-vectors"><span class="header-section-number">3.7</span> Differentiation of Vectors</a></li>
   <li><a href="#sine-law-and-cosine-law" id="toc-sine-law-and-cosine-law" class="nav-link" data-scroll-target="#sine-law-and-cosine-law"><span class="header-section-number">3.8</span> Sine Law and Cosine Law</a></li>
-  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">3.9</span> Quiz: Check Your Understanding</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">3.10</span> Exercises</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">3.9</span> Summary</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">3.10</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">3.11</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -619,14 +620,10 @@ window.Quarto = {
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Scaling by a positive number changes only the length of the vector. Scaling by a negative number also reverses its direction.</p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/scaling.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:55.0%"></p>
 </figure>
-</div>
-</div>
 </div>
 </div>
 </div>
@@ -660,14 +657,10 @@ window.Quarto = {
 <li><span class="math inline">\(\frac{\bf a}{\lnorm{\bf a}\rnorm}\)</span> is a unit vector in the direction of <span class="math inline">\({\bf a}\)</span>.</li>
 <li><span class="math inline">\(-\frac{\bf a}{\lnorm{\bf a}\rnorm}\)</span> is a unit vector in the direction opposite to that of <span class="math inline">\({\bf a}\)</span>.</li>
 </ul>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/unit_vectors.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:51.0%"></p>
 </figure>
-</div>
-</div>
 </div>
 </div>
 </div>
@@ -683,8 +676,7 @@ window.Quarto = {
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-vec-add-sub-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="quarto-layout-row">
-<div class="cell quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<div class="cell-output-display">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/addition.svg" class="img-fluid figure-img" style="width:85.0%"></p>
@@ -692,15 +684,12 @@ window.Quarto = {
 </figure>
 </div>
 </div>
-</div>
-<div class="cell quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
-<div class="cell-output-display">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/subtraction.svg" class="img-fluid figure-img" style="width:85.0%"></p>
 <figcaption>The vector difference <span class="math inline">\({\bf a}-{\bf b}\)</span>, drawn from the tip of <span class="math inline">\({\bf b}\)</span> to the tip of <span class="math inline">\({\bf a}\)</span>.</figcaption>
 </figure>
-</div>
 </div>
 </div>
 </div>
@@ -714,14 +703,10 @@ Figure&nbsp;3.1
 <section id="the-dot-scalar-product" class="level2" data-number="3.3">
 <h2 data-number="3.3" class="anchored" data-anchor-id="the-dot-scalar-product"><span class="header-section-number">3.3</span> The Dot (Scalar) Product</h2>
 <p>Consider the three-dimensional Euclidean space <span class="math inline">\(\mathbb{E}^3 = (\mathbb{R}^3,\cdot)\)</span>, which is the space <span class="math inline">\(\mathbb{R}^3\)</span> equipped with the dot product defined below.</p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/angle.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:30.0%"></p>
 </figure>
-</div>
-</div>
 </div>
 <p>Let <span class="math inline">\({\bf a}, {\bf b} \in \mathbb{E}^3\)</span>, and let <span class="math inline">\(\theta\)</span> be the angle between them, with <span class="math inline">\(0\le\theta\le\pi\)</span>. Their dot product is</p>
 <p><span class="math display">\[\begin{align}
@@ -791,14 +776,10 @@ Figure&nbsp;3.1
 <section id="vector-projections" class="level2" data-number="3.4">
 <h2 data-number="3.4" class="anchored" data-anchor-id="vector-projections"><span class="header-section-number">3.4</span> Vector Projections</h2>
 <p>Suppose <span class="math inline">\({\bf u}\)</span> is a unit vector, so <span class="math inline">\({\bf u}\cdot{\bf u}=1\)</span>.</p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/projection.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:40.0%"></p>
 </figure>
-</div>
-</div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled" title="Think!">
 <div class="callout-header d-flex align-content-center">
@@ -984,14 +965,10 @@ Figure&nbsp;3.1
 </section>
 <section id="sine-law-and-cosine-law" class="level2" data-number="3.8">
 <h2 data-number="3.8" class="anchored" data-anchor-id="sine-law-and-cosine-law"><span class="header-section-number">3.8</span> Sine Law and Cosine Law</h2>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/triangle.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:40.0%"></p>
 </figure>
-</div>
-</div>
 </div>
 <p>For the triangle above, with interior angles <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, and <span class="math inline">\(C\)</span> and with side lengths <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, and <span class="math inline">\(c\)</span>, the sine law and cosine law are respectively</p>
 <p><span class="math display">\[\begin{align}
@@ -999,8 +976,49 @@ Figure&nbsp;3.1
     c^2 &amp;= a^2 + b^2 - 2ab\cos(C).
 \end{align}\]</span></p>
 </section>
-<section id="quiz-check-your-understanding" class="level2" data-number="3.9">
-<h2 data-number="3.9" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">3.9</span> Quiz: Check Your Understanding</h2>
+<section id="summary" class="level2" data-number="3.9">
+<h2 data-number="3.9" class="anchored" data-anchor-id="summary"><span class="header-section-number">3.9</span> Summary</h2>
+<p>Consider the three-dimensional Euclidean space <span class="math inline">\(\mathbb{E}^3 = (\mathbb{R}^3,\cdot)\)</span>, which is the three-dimensional space <span class="math inline">\(\mathbb{R}^3\)</span> together with the dot product defined below. Let <span class="math inline">\({\bf a}, {\bf b} \in \mathbb{E}^3\)</span> and let <span class="math inline">\(\theta\)</span> be the angle between them.</p>
+<p><strong>Dot (scalar) product.</strong> <span class="math display">\[\begin{align*}
+    {\bf a}\cdot{\bf b} = \lnorm{\bf a}\rnorm \lnorm{\bf b}\rnorm \cos(\theta).
+\end{align*}\]</span></p>
+<p><strong>Cross product.</strong> <span class="math display">\[\begin{align*}
+    {\bf a}\times{\bf b} = \lnorm{\bf a}\rnorm \lnorm{\bf b}\rnorm\sin(\theta){\bf n},
+\end{align*}\]</span> where <span class="math inline">\({\bf n}\)</span> is a unit vector normal to the plane formed by <span class="math inline">\({\bf a}\)</span> and <span class="math inline">\({\bf b}\)</span>. The direction of <span class="math inline">\({\bf n}\)</span> is given by the right-hand rule.</p>
+<p><strong>Magnitude.</strong> <span class="math display">\[\begin{align*}
+    {\bf a}\cdot{\bf a} = \lnorm{\bf a}\rnorm^2 \implies \lnorm{\bf a}\rnorm = \sqrt{{\bf a}\cdot{\bf a}}.
+\end{align*}\]</span></p>
+<p><strong>Scaling.</strong> <span class="math inline">\(\frac{\bf a}{\lnorm{\bf a}\rnorm}\)</span> is a unit vector in the direction of <span class="math inline">\({\bf a}\)</span>, and <span class="math inline">\(-\frac{\bf a}{\lnorm{\bf a}\rnorm}\)</span> is a unit vector in the direction opposite to that of <span class="math inline">\({\bf a}\)</span>.</p>
+<p><strong>Orthogonal projection.</strong> Suppose <span class="math inline">\({\bf u}\)</span> is a unit vector, <span class="math inline">\({\bf u}\cdot{\bf u}=1\)</span>. The orthogonal projection of a vector <span class="math inline">\({\bf b}\)</span> in the direction of <span class="math inline">\({\bf u}\)</span> is <span class="math display">\[\begin{align*}
+    {\bf b}\cdot{\bf u} = \lnorm{\bf b}\rnorm \underbrace{\lnorm{\bf u}\rnorm}_{1}\cos(\theta) = \lnorm{\bf b}\rnorm\cos(\theta).
+\end{align*}\]</span></p>
+<p><strong>Vector addition</strong> is completed using the parallelogram rule or by placing vectors in a head-to-tail sequence. Subtracting a vector is adding its opposite. The vector difference <span class="math inline">\({\bf a}-{\bf b}\)</span> points from the tip of <span class="math inline">\({\bf b}\)</span> to the tip of <span class="math inline">\({\bf a}\)</span>.</p>
+<p><strong>Fixed (right-handed) Cartesian basis.</strong> We can assign to <span class="math inline">\(\mathbb{E}^3\)</span> a basis denoted by <span class="math inline">\(\{{\bf E}_x,{\bf E}_y,{\bf E}_z\}\)</span>. These three vectors are orthonormal (i.e.&nbsp;they each have a unit magnitude and are mutually perpendicular). We can represent any vector <span class="math inline">\({\bf b}\)</span> as <span class="math display">\[\begin{align*}
+    {\bf b} = b_x{\bf E}_x+b_y{\bf E}_y+b_z{\bf E}_z,
+\end{align*}\]</span> and write the scalar product and cross product of vectors in terms of their Cartesian components.</p>
+<p><strong>Differentiation of vectors.</strong> Because <span class="math inline">\({\bf E}_x\)</span>, <span class="math inline">\({\bf E}_y\)</span>, and <span class="math inline">\({\bf E}_z\)</span> are fixed, <span class="math display">\[\begin{align*}
+    \frac{d{\bf u}}{dt} &amp;= \frac{du_x}{dt}{\bf E}_x+\frac{du_y}{dt}{\bf E}_y+\frac{du_z}{dt}{\bf E}_z+u_x\frac{d{\bf E}_x}{dt}+u_y\frac{d{\bf E}_y}{dt}+u_z\frac{d{\bf E}_z}{dt}\\
+    &amp;= \frac{du_x}{dt}{\bf E}_x+\frac{du_y}{dt}{\bf E}_y+\frac{du_z}{dt}{\bf E}_z,\\
+    \frac{d}{dt}({\bf u}\cdot{\bf v}) &amp;= \frac{d{\bf u}}{dt}\cdot{\bf v}+{\bf u}\cdot\frac{d{\bf v}}{dt},\\
+    \frac{d}{dt}({\bf u}\times{\bf v}) &amp;= \frac{d{\bf u}}{dt}\times{\bf v}+{\bf u}\times\frac{d{\bf v}}{dt}.
+\end{align*}\]</span></p>
+<p><strong>Sine law and cosine law.</strong></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="vector_calculus_files/figure-html/unnamed-chunk-1-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="384"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>For a triangle with interior angles <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, and <span class="math inline">\(C\)</span> and opposite side lengths <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, and <span class="math inline">\(c\)</span>, the sine law and the cosine law are respectively <span class="math display">\[\begin{align}
+    &amp; \frac{\sin(A)}{a} = \frac{\sin(B)}{b} = \frac{\sin(C)}{c},\\
+    &amp; c^2 = a^2+b^2-2ab\cos(C).
+\end{align}\]</span></p>
+</section>
+<section id="quiz-check-your-understanding" class="level2" data-number="3.10">
+<h2 data-number="3.10" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">3.10</span> Quiz: Check Your Understanding</h2>
 <p>Questions 1 to 22 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
 <div class="quiz-question" data-qid="vectors-q1" data-answer="b">
 <p><strong>1.</strong> What is <span class="math inline">\(\|3{\bf E}_x + 4{\bf E}_y\|\)</span>?</p>
@@ -1279,7 +1297,7 @@ Figure&nbsp;3.1
 <p><strong>23.</strong> Copy the vectors <span class="math inline">\({\bf a}\)</span> and <span class="math inline">\({\bf b}\)</span>. Sketch <span class="math inline">\(2{\bf a}\)</span>, <span class="math inline">\(-\frac{1}{2}{\bf b}\)</span>, <span class="math inline">\({\bf a}+{\bf b}\)</span>, and <span class="math inline">\({\bf a}-{\bf b}\)</span>.</p>
 <p><img src="../figures/vector_calculus/quiz_sum_setup.svg" class="img-fluid" style="width:30.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk23-contents" aria-controls="callout-sk23" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1288,7 +1306,7 @@ Figure&nbsp;3.1
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-sk23" class="callout-sk23-contents callout-collapse collapse">
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><img src="../figures/vector_calculus/quiz_sum_answer.svg" class="img-fluid" style="width:75.0%"></p>
 <p>The vector <span class="math inline">\({\bf a}+{\bf b}\)</span> is the diagonal of the parallelogram. The vector <span class="math inline">\({\bf a}-{\bf b}\)</span> goes from the tip of <span class="math inline">\({\bf b}\)</span> to the tip of <span class="math inline">\({\bf a}\)</span>.</p>
@@ -1300,7 +1318,7 @@ Figure&nbsp;3.1
 <p><strong>24.</strong> For each pair, is <span class="math inline">\({\bf a}\cdot{\bf b}\)</span> positive, negative, or zero? Does <span class="math inline">\({\bf a}\times{\bf b}\)</span> point into or out of the page?</p>
 <p><img src="../figures/vector_calculus/quiz_pairs.svg" class="img-fluid" style="width:95.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk24-contents" aria-controls="callout-sk24" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1309,11 +1327,13 @@ Figure&nbsp;3.1
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-sk24" class="callout-sk24-contents callout-collapse collapse">
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>(i) The angle is less than <span class="math inline">\(90^\circ\)</span>, so the dot product is positive. Turning from <span class="math inline">\({\bf a}\)</span> to <span class="math inline">\({\bf b}\)</span> is counterclockwise, so the cross product points out of the page.</p>
-<p>(ii) The vectors are perpendicular, so the dot product is zero. Turning from <span class="math inline">\({\bf a}\)</span> to <span class="math inline">\({\bf b}\)</span> is clockwise, so the cross product points into the page.</p>
-<p>(iii) The angle is greater than <span class="math inline">\(90^\circ\)</span>, so the dot product is negative. The shorter turn from <span class="math inline">\({\bf a}\)</span> to <span class="math inline">\({\bf b}\)</span> is clockwise, so the cross product points into the page.</p>
+<ol type="i">
+<li><p>The angle is less than <span class="math inline">\(90^\circ\)</span>, so the dot product is positive. Turning from <span class="math inline">\({\bf a}\)</span> to <span class="math inline">\({\bf b}\)</span> is counterclockwise, so the cross product points out of the page.</p></li>
+<li><p>The vectors are perpendicular, so the dot product is zero. Turning from <span class="math inline">\({\bf a}\)</span> to <span class="math inline">\({\bf b}\)</span> is clockwise, so the cross product points into the page.</p></li>
+<li><p>The angle is greater than <span class="math inline">\(90^\circ\)</span>, so the dot product is negative. The shorter turn from <span class="math inline">\({\bf a}\)</span> to <span class="math inline">\({\bf b}\)</span> is clockwise, so the cross product points into the page.</p></li>
+</ol>
 </div>
 </div>
 </div>
@@ -1322,7 +1342,7 @@ Figure&nbsp;3.1
 <p><strong>25.</strong> The vector <span class="math inline">\({\bf u}\)</span> is a unit vector. Sketch the vector <span class="math inline">\(({\bf b}\cdot{\bf u}){\bf u}\)</span>. Does it point along <span class="math inline">\({\bf u}\)</span> or opposite to <span class="math inline">\({\bf u}\)</span>?</p>
 <p><img src="../figures/vector_calculus/quiz_projection_setup.svg" class="img-fluid" style="width:50.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk25-contents" aria-controls="callout-sk25" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1331,7 +1351,7 @@ Figure&nbsp;3.1
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-sk25" class="callout-sk25-contents callout-collapse collapse">
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><img src="../figures/vector_calculus/quiz_projection_answer.svg" class="img-fluid" style="width:50.0%"></p>
 <p>It points opposite to <span class="math inline">\({\bf u}\)</span>. The angle between <span class="math inline">\({\bf b}\)</span> and <span class="math inline">\({\bf u}\)</span> is greater than <span class="math inline">\(90^\circ\)</span>, so <span class="math inline">\({\bf b}\cdot{\bf u}\)</span> is negative.</p>
@@ -1343,7 +1363,7 @@ Figure&nbsp;3.1
 <p><strong>26.</strong> A particle moves counterclockwise on a circle with center <span class="math inline">\(O\)</span>, so <span class="math inline">\(\dot\theta&gt;0\)</span>. Sketch <span class="math inline">\({\bf e}_r\)</span> and <span class="math inline">\({\bf e}_\theta\)</span> at <span class="math inline">\(P\)</span> and at <span class="math inline">\(Q\)</span>. Then sketch the directions of <span class="math inline">\(\dot{\bf e}_r\)</span> and <span class="math inline">\(\dot{\bf e}_\theta\)</span> at <span class="math inline">\(P\)</span>.</p>
 <p><img src="../figures/vector_calculus/quiz_polar_setup.svg" class="img-fluid" style="width:32.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk26-contents" aria-controls="callout-sk26" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1352,7 +1372,7 @@ Figure&nbsp;3.1
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-sk26" class="callout-sk26-contents callout-collapse collapse">
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><img src="../figures/vector_calculus/quiz_polar_answer.svg" class="img-fluid" style="width:46.0%"></p>
 <p>At each point, <span class="math inline">\({\bf e}_r\)</span> points away from <span class="math inline">\(O\)</span>, and <span class="math inline">\({\bf e}_\theta\)</span> is <span class="math inline">\(90^\circ\)</span> counterclockwise from <span class="math inline">\({\bf e}_r\)</span>.</p>
@@ -1364,7 +1384,7 @@ Figure&nbsp;3.1
 <div class="quiz-question">
 <p><strong>27.</strong> Let <span class="math inline">\({\bf a} = {\bf E}_x+2{\bf E}_y+2{\bf E}_z\)</span> and <span class="math inline">\({\bf b} = 2{\bf E}_x-{\bf E}_y+2{\bf E}_z\)</span>. Calculate <span class="math inline">\({\bf a}\cdot{\bf b}\)</span>, the angle between <span class="math inline">\({\bf a}\)</span> and <span class="math inline">\({\bf b}\)</span>, and <span class="math inline">\({\bf a}\times{\bf b}\)</span>.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk27-contents" aria-controls="callout-sk27" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1373,7 +1393,7 @@ Figure&nbsp;3.1
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-sk27" class="callout-sk27-contents callout-collapse collapse">
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math inline">\({\bf a}\cdot{\bf b} = 2-2+4 = 4\)</span>.</p>
 <p>Each vector has magnitude <span class="math inline">\(3\)</span>, so <span class="math inline">\(\cos(\theta) = \frac{4}{9}\)</span> and <span class="math inline">\(\theta = 63.6^\circ\)</span>.</p>
@@ -1385,7 +1405,7 @@ Figure&nbsp;3.1
 <div class="quiz-question">
 <p><strong>28.</strong> Calculate <span class="math inline">\(\|{-3}{\bf E}_x\|\)</span>, <span class="math inline">\({\bf E}_x\cdot({\bf E}_y\times{\bf E}_z)\)</span>, and <span class="math inline">\({\bf E}_y\times({\bf E}_x\times{\bf E}_y)\)</span>.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk28-contents" aria-controls="callout-sk28" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1394,7 +1414,7 @@ Figure&nbsp;3.1
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-sk28" class="callout-sk28-contents callout-collapse collapse">
+<div id="callout-22" class="callout-22-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math inline">\(\|{-3}{\bf E}_x\| = 3\)</span>.</p>
 <p><span class="math inline">\({\bf E}_x\cdot({\bf E}_y\times{\bf E}_z) = {\bf E}_x\cdot{\bf E}_x = 1\)</span>.</p>
@@ -1406,7 +1426,7 @@ Figure&nbsp;3.1
 <div class="quiz-question">
 <p><strong>29.</strong> A particle moves with velocity <span class="math inline">\({\bf v}(t) = 2t^2{\bf E}_x-{\bf E}_y+(-5t+3){\bf E}_z\)</span> m/s, with <span class="math inline">\(t\)</span> in seconds. Calculate the acceleration <span class="math inline">\({\bf a} = \dot{\bf v}\)</span>, then use the product rule to calculate <span class="math inline">\(\frac{d}{dt}({\bf v}\cdot{\bf v})\)</span> at <span class="math inline">\(t=1\)</span> s.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk29-contents" aria-controls="callout-sk29" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1415,7 +1435,7 @@ Figure&nbsp;3.1
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-sk29" class="callout-sk29-contents callout-collapse collapse">
+<div id="callout-23" class="callout-23-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span class="math inline">\({\bf a} = 4t{\bf E}_x-5{\bf E}_z\)</span> m/s<span class="math inline">\(^2\)</span>. The Cartesian basis vectors are fixed, so their derivatives are zero.</p>
 <p><span class="math inline">\(\frac{d}{dt}({\bf v}\cdot{\bf v}) = 2{\bf v}\cdot{\bf a}\)</span>. At <span class="math inline">\(t=1\)</span> s, <span class="math inline">\({\bf v} = 2{\bf E}_x-{\bf E}_y-2{\bf E}_z\)</span> m/s and <span class="math inline">\({\bf a} = 4{\bf E}_x-5{\bf E}_z\)</span> m/s<span class="math inline">\(^2\)</span>, so the result is <span class="math inline">\(2(8+10) = 36\)</span> m<span class="math inline">\(^2\)</span>/s<span class="math inline">\(^3\)</span>.</p>
@@ -1424,42 +1444,31 @@ Figure&nbsp;3.1
 </div>
 </div>
 </section>
-<section id="exercises" class="level2" data-number="3.10">
-<h2 data-number="3.10" class="anchored" data-anchor-id="exercises"><span class="header-section-number">3.10</span> Exercises</h2>
+<section id="exercises" class="level2" data-number="3.11">
+<h2 data-number="3.11" class="anchored" data-anchor-id="exercises"><span class="header-section-number">3.11</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set01_vectors.pdf" class="btn btn-primary btn-sm" role="button" download="set01_vectors.pdf">Download the exercises (PDF, Set 01)</a> Exercise 7 is only on this page.</p>
 <p><em>Problems 1 to 6 are from Set 01 – Vector Calculus.</em></p>
 <p><strong>1.</strong> Two cords are pulling on a hook with tensions <span class="math inline">\(T_1 = 100\)</span> N and <span class="math inline">\(T_2 = 50\)</span> N as shown. Using the parallelogram law, determine the magnitude of the resultant force and the angle it makes with the horizontal, measured counterclockwise. Do not introduce a Cartesian basis.</p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/ex1_hook.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:44.0%"></p>
 </figure>
 </div>
-</div>
-</div>
 <p><strong>2.</strong> Resolve the horizontal force <span class="math inline">\({\bf F}\)</span> into components along the unit vectors <span class="math inline">\({\bf u}\)</span> and <span class="math inline">\({\bf v}\)</span>, and determine the magnitudes of the components, noting that <span class="math inline">\({\bf u}\cdot{\bf u}=1\)</span> and <span class="math inline">\({\bf v}\cdot{\bf v}=1\)</span>.</p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/ex2_components.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:37.0%"></p>
 </figure>
-</div>
-</div>
 </div>
 <p><strong>3.</strong> In Exercise 1, take unit vectors <span class="math inline">\(\mathbf{I}\)</span> and <span class="math inline">\(\mathbf{J}\)</span> to point horizontally to the left and vertically upward, respectively. The unit vector <span class="math inline">\(\mathbf{K}\)</span> completes the right-handed triad. Repeat Exercise 1 by resolving all forces in the Cartesian <span class="math inline">\(\{\mathbf{I},\mathbf{J},\mathbf{K}\}\)</span> basis.</p>
 <p><strong>4.</strong> A particle moves in space with velocity <span class="math display">\[\begin{align}
     \mathbf{v}(t) = 2t^2\mathbf{E}_1 - \mathbf{E}_2 + (-5t+3)\mathbf{E}_3 \quad \text{m/s}.
 \end{align}\]</span> (a) Calculate <span class="math inline">\(\mathbf{v}\)</span> at <span class="math inline">\(t=1\)</span> s. (b) Calculate <span class="math inline">\(\mathbf{a}(t)\equiv\dot{\mathbf{v}}(t)\)</span>. (c) Given <span class="math inline">\(\mathbf{r}(0)=2\mathbf{E}_3\)</span> m, find <span class="math inline">\(\mathbf{r}(t)\)</span>.</p>
 <p><strong>5.</strong> A child at <span class="math inline">\(B\)</span> pulls a cord attached to the wall at <span class="math inline">\(A\)</span> with a force of <span class="math inline">\(70\)</span> lb.</p>
-<div class="cell" data-layout-align="center">
-<div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/ex5_cord.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:71.0%"></p>
 </figure>
-</div>
-</div>
 </div>
 <ol type="a">
 <li>Express the position vector <span class="math inline">\(\mathbf{r}_A\)</span> in Cartesian coordinates.</li>
@@ -1492,7 +1501,7 @@ Figure&nbsp;3.1
 <li>Calculate the magnitudes of <span class="math inline">\({\bf e}_r+{\bf E}_x\)</span>, <span class="math inline">\({\bf e}_r+{\bf E}_y\)</span>, <span class="math inline">\({\bf e}_\theta+{\bf E}_x\)</span>, and <span class="math inline">\({\bf e}_\theta+{\bf E}_y\)</span>. For which value of <span class="math inline">\(\theta\)</span> is each one zero?</li>
 </ol>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-ex7-contents" aria-controls="callout-ex7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1501,31 +1510,32 @@ Figure&nbsp;3.1
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-ex7" class="callout-ex7-contents callout-collapse collapse">
+<div id="callout-24" class="callout-24-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>(a) <span class="math display">\[\begin{align}
-    {\bf e}_r\cdot{\bf e}_r &amp;= \cos^2(\theta)+\sin^2(\theta) = 1, &amp; {\bf e}_\theta\cdot{\bf e}_\theta &amp;= \sin^2(\theta)+\cos^2(\theta) = 1, &amp; {\bf e}_r\cdot{\bf e}_\theta &amp;= 0.
-\end{align}\]</span></p>
-<p>(b) <span class="math display">\[\begin{align}
-    \dot{\bf e}_r &amp;= \dot\theta\,{\bf e}_\theta, &amp; \dot{\bf e}_\theta &amp;= -\dot\theta\,{\bf e}_r.
-\end{align}\]</span></p>
-<p>(c) <span class="math display">\[\begin{align}
-    {\bf e}_r\cdot{\bf E}_x &amp;= \cos(\theta), &amp; {\bf e}_r\cdot{\bf E}_y &amp;= \sin(\theta),\\
-    {\bf e}_\theta\cdot{\bf E}_x &amp;= -\sin(\theta), &amp; {\bf e}_\theta\cdot{\bf E}_y &amp;= \cos(\theta).
-\end{align}\]</span></p>
-<p>(d) <span class="math display">\[\begin{align}
-    {\bf e}_r\times{\bf E}_x &amp;= -\sin(\theta){\bf E}_z, &amp; {\bf e}_r\times{\bf E}_y &amp;= \cos(\theta){\bf E}_z,\\
-    {\bf e}_\theta\times{\bf E}_x &amp;= -\cos(\theta){\bf E}_z, &amp; {\bf e}_\theta\times{\bf E}_y &amp;= -\sin(\theta){\bf E}_z.
-\end{align}\]</span></p>
-<p>(e) <span class="math display">\[\begin{align}
-    \|{\bf e}_r+{\bf E}_x\| &amp;= \sqrt{2+2\cos(\theta)}, &amp; \|{\bf e}_r+{\bf E}_y\| &amp;= \sqrt{2+2\sin(\theta)},\\
-    \|{\bf e}_\theta+{\bf E}_x\| &amp;= \sqrt{2-2\sin(\theta)}, &amp; \|{\bf e}_\theta+{\bf E}_y\| &amp;= \sqrt{2+2\cos(\theta)}.
-\end{align}\]</span></p>
+<ol type="a">
+<li><p><span class="math display">\[\begin{align}
+{\bf e}_r\cdot{\bf e}_r &amp;= \cos^2(\theta)+\sin^2(\theta) = 1, &amp; {\bf e}_\theta\cdot{\bf e}_\theta &amp;= \sin^2(\theta)+\cos^2(\theta) = 1, &amp; {\bf e}_r\cdot{\bf e}_\theta &amp;= 0.
+\end{align}\]</span></p></li>
+<li><p><span class="math display">\[\begin{align}
+\dot{\bf e}_r &amp;= \dot\theta\,{\bf e}_\theta, &amp; \dot{\bf e}_\theta &amp;= -\dot\theta\,{\bf e}_r.
+\end{align}\]</span></p></li>
+<li><p><span class="math display">\[\begin{align}
+{\bf e}_r\cdot{\bf E}_x &amp;= \cos(\theta), &amp; {\bf e}_r\cdot{\bf E}_y &amp;= \sin(\theta),\\
+{\bf e}_\theta\cdot{\bf E}_x &amp;= -\sin(\theta), &amp; {\bf e}_\theta\cdot{\bf E}_y &amp;= \cos(\theta).
+\end{align}\]</span></p></li>
+<li><p><span class="math display">\[\begin{align}
+{\bf e}_r\times{\bf E}_x &amp;= -\sin(\theta){\bf E}_z, &amp; {\bf e}_r\times{\bf E}_y &amp;= \cos(\theta){\bf E}_z,\\
+{\bf e}_\theta\times{\bf E}_x &amp;= -\cos(\theta){\bf E}_z, &amp; {\bf e}_\theta\times{\bf E}_y &amp;= -\sin(\theta){\bf E}_z.
+\end{align}\]</span></p></li>
+<li><p><span class="math display">\[\begin{align}
+\|{\bf e}_r+{\bf E}_x\| &amp;= \sqrt{2+2\cos(\theta)}, &amp; \|{\bf e}_r+{\bf E}_y\| &amp;= \sqrt{2+2\sin(\theta)},\\
+\|{\bf e}_\theta+{\bf E}_x\| &amp;= \sqrt{2-2\sin(\theta)}, &amp; \|{\bf e}_\theta+{\bf E}_y\| &amp;= \sqrt{2+2\cos(\theta)}.
+\end{align}\]</span></p></li>
+</ol>
 <p>Each sum is zero when the two unit vectors are opposite. For <span class="math inline">\(0\le\theta&lt;2\pi\)</span>, this happens at <span class="math inline">\(\theta=\pi\)</span>, <span class="math inline">\(\frac{3\pi}{2}\)</span>, <span class="math inline">\(\frac{\pi}{2}\)</span>, and <span class="math inline">\(\pi\)</span>, respectively.</p>
 </div>
 </div>
 </div>
-
 
 
 <script type="ojs-module-contents">
