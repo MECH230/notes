@@ -452,12 +452,12 @@
 
 %% pq14_block_setup
 \begin{tikzpicture}
-  \fill[hatch] (-1,-.17) rectangle (1,0); \draw[thick] (-1,0)--(1,0); \path[body] (-.6,0) rectangle (.6,.8); \draw[cord] (0,.8)--(0,2); \node[right] at (0,1.5) {$10$ N}; \node at (0,.4) {$30$ N};
+  \fill[hatch] (-1.3,-.17) rectangle (1.3,0); \draw[thick] (-1.3,0)--(1.3,0); \path[body] (-.95,0) rectangle (.95,.8); \draw[cord] (0,.8)--(0,2); \node[right] at (0,1.5) {$T=10$ N}; \node[font=\small] at (0,.4) {$W=30$ N};
 \end{tikzpicture}
 
 %% pq14_block_fbd
 \begin{tikzpicture}
-  \path[body] (-.6,0) rectangle (.6,.8); \draw[frc] (0,.8)--(0,1.5) node[above,black]{$10$ N}; \draw[frc] (0,.4)--(0,-1.7) node[below,black]{$30$ N}; \draw[frc] (.35,-1.4)--(.35,0) node[pos=0,below right,inner sep=1pt,black]{$\bv N$};
+  \path[body] (-.6,0) rectangle (.6,.8); \draw[frc] (0,.8)--(0,1.5) node[above,black]{$\bv T$}; \draw[frc] (0,.4)--(0,-1.7) node[below,black]{$\bv W$}; \draw[frc] (.35,-1.4)--(.35,0) node[pos=0,below right,inner sep=1pt,black]{$\bv N$};
 \end{tikzpicture}
 
 \end{document}

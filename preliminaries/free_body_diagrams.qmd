@@ -2,6 +2,8 @@
 title: "Free Body Diagrams"
 ---
 
+## Supports and Reactions
+
 ::: {.callout-tip title="Think!"}
 **Question:** What supports do you remember from statics? What are the resultant support forces?
 :::
@@ -510,6 +512,8 @@ This is the general rule: a constrained translation gives a constraint force, an
 
 **Sketches and calculations.** Work out questions 8 to 18 on paper before you open the answers. These answers are not saved.
 
+In questions 14 to 16, a bold symbol is a vector, with a magnitude and a direction: $\mathbf{N}$. The same symbol in italics is its magnitude, a nonnegative scalar: $N = \|\mathbf{N}\|$. Write the force vectors with the unit vectors $\mathbf{E}_x$ (to the right) and $\mathbf{E}_y$ (up).
+
 :::: {.quiz-question}
 **8.** A sphere hangs from a cable and rests against a smooth wall. Sketch the directions of the forces that the cable and the wall exert on the sphere.
 
@@ -583,30 +587,30 @@ The force on the right bar is $-\mathbf{R}$. It has the same magnitude as $\math
 ::::
 
 :::: {.quiz-question}
-**14.** A block that weighs $30$ N rests on a smooth floor. A vertical cable pulls it up with a tension of $10$ N, and the block does not move. Sketch the FBD of the block and calculate the normal force.
+**14.** A block rests on a smooth floor. Its weight $\mathbf{W}$ has magnitude $W = 30$ N. A vertical cable pulls it up with a tension $\mathbf{T}$ of magnitude $T = 10$ N, and the block does not move. Sketch the FBD of the block. Calculate the magnitude $N$ of the normal force, then write the vectors $\mathbf{W}$, $\mathbf{T}$, and $\mathbf{N}$.
 
-![](../figures/free_body_diagrams/problems/pq14_block_setup){width=22%}
+![](../figures/free_body_diagrams/problems/pq14_block_setup){width=27%}
 
 ::: {.callout-note title="Answer" collapse="true"}
 ![](../figures/free_body_diagrams/problems/pq14_block_fbd){width=16%}
 
-The block is in equilibrium, so $N + 10 - 30 = 0$ and $N = 20$ N. The normal force is not equal to the weight here.
+The block is in equilibrium, so $\mathbf{N} + \mathbf{T} + \mathbf{W} = \mathbf{0}$. This gives $N + T - W = 0$, so $N = 30 - 10 = 20$ N. The vectors are $\mathbf{W} = -30\,\mathbf{E}_y$ N, $\mathbf{T} = 10\,\mathbf{E}_y$ N, and $\mathbf{N} = 20\,\mathbf{E}_y$ N. The magnitudes of the normal force and the weight are not equal here.
 :::
 ::::
 
 :::: {.quiz-question}
-**15.** A massless rope passes over a massless, frictionless pulley, and both sides of the rope hang vertically. The tension on one side is $40$ N. Calculate the tension on the other side and the total force that the rope exerts on the pulley.
+**15.** A massless rope passes over a massless, frictionless pulley, and both sides of the rope hang vertically. The tension on one side has magnitude $40$ N. What is the magnitude of the tension on the other side? Calculate the total force $\mathbf{F}$ that the rope exerts on the pulley, and its magnitude $F$.
 
 ::: {.callout-note title="Answer" collapse="true"}
-The tension on the other side is also $40$ N. Both sides pull the pulley down, so the total force is $80$ N, downward.
+The tension on the other side also has magnitude $40$ N. Each side pulls the pulley down with the force $-40\,\mathbf{E}_y$ N, so $\mathbf{F} = -80\,\mathbf{E}_y$ N and $F = 80$ N.
 :::
 ::::
 
 :::: {.quiz-question}
-**16.** A block on a smooth surface is attached to a wall by a spring with $k = 200$ N/m and $\ell_0 = 0.5$ m. The length of the spring is now $0.4$ m. Calculate the magnitude of the spring force on the block. Does the spring push or pull?
+**16.** A block on a smooth surface is attached by a spring to a wall on its left. The spring has $k = 200$ N/m and $\ell_0 = 0.5$ m, and its length is now $x = 0.4$ m. Calculate the spring force $\mathbf{F}_s$ on the block and its magnitude $F_s$. Does the spring push or pull?
 
 ::: {.callout-note title="Answer" collapse="true"}
-The magnitude is $k|x-\ell_0| = 200(0.1) = 20$ N. The spring is shorter than $\ell_0$, so it pushes the block.
+$\mathbf{F}_s = -k(x-\ell_0)\,\mathbf{E}_x = -200(0.4-0.5)\,\mathbf{E}_x = 20\,\mathbf{E}_x$ N, so $F_s = \|\mathbf{F}_s\| = k|x-\ell_0| = 20$ N. The force points to the right, away from the wall, so the spring pushes the block.
 :::
 ::::
 
