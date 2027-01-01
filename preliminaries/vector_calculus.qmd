@@ -229,7 +229,7 @@ For the triangle above, with interior angles $A$, $B$, and $C$ and with side len
 ## Quiz: Check Your Understanding
 
 ::: {.content-visible when-format="html"}
-Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers are saved.
+Questions 1 to 22 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
 :::
 
 ::::: {.quiz-question qid="vectors-q1" answer="b"}
@@ -568,6 +568,94 @@ $({\bf e}_r+{\bf E}_x)\cdot({\bf e}_r+{\bf E}_x) = 1+2\,{\bf e}_r\cdot{\bf E}_x+
 :::
 ::::
 :::::
+
+**Sketches and calculations.** Work out questions 23 to 29 on paper before you open the answers. These answers are not saved.
+
+:::: {.quiz-question}
+**23.** Copy the vectors ${\bf a}$ and ${\bf b}$. Sketch $2{\bf a}$, $-\frac{1}{2}{\bf b}$, ${\bf a}+{\bf b}$, and ${\bf a}-{\bf b}$.
+
+![](../figures/vector_calculus/quiz_sum_setup){width=30%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/vector_calculus/quiz_sum_answer){width=75%}
+
+The vector ${\bf a}+{\bf b}$ is the diagonal of the parallelogram. The vector ${\bf a}-{\bf b}$ goes from the tip of ${\bf b}$ to the tip of ${\bf a}$.
+:::
+::::
+
+:::: {.quiz-question}
+**24.** For each pair, is ${\bf a}\cdot{\bf b}$ positive, negative, or zero? Does ${\bf a}\times{\bf b}$ point into or out of the page?
+
+![](../figures/vector_calculus/quiz_pairs){width=95%}
+
+::: {.callout-note title="Answer" collapse="true"}
+(i) The angle is less than $90^\circ$, so the dot product is positive. Turning from ${\bf a}$ to ${\bf b}$ is counterclockwise, so the cross product points out of the page.
+
+(ii) The vectors are perpendicular, so the dot product is zero. Turning from ${\bf a}$ to ${\bf b}$ is clockwise, so the cross product points into the page.
+
+(iii) The angle is greater than $90^\circ$, so the dot product is negative. The shorter turn from ${\bf a}$ to ${\bf b}$ is clockwise, so the cross product points into the page.
+:::
+::::
+
+:::: {.quiz-question}
+**25.** The vector ${\bf u}$ is a unit vector. Sketch the vector $({\bf b}\cdot{\bf u}){\bf u}$. Does it point along ${\bf u}$ or opposite to ${\bf u}$?
+
+![](../figures/vector_calculus/quiz_projection_setup){width=50%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/vector_calculus/quiz_projection_answer){width=50%}
+
+It points opposite to ${\bf u}$. The angle between ${\bf b}$ and ${\bf u}$ is greater than $90^\circ$, so ${\bf b}\cdot{\bf u}$ is negative.
+:::
+::::
+
+:::: {.quiz-question}
+**26.** A particle moves counterclockwise on a circle with center $O$, so $\dot\theta>0$. Sketch ${\bf e}_r$ and ${\bf e}_\theta$ at $P$ and at $Q$. Then sketch the directions of $\dot{\bf e}_r$ and $\dot{\bf e}_\theta$ at $P$.
+
+![](../figures/vector_calculus/quiz_polar_setup){width=32%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/vector_calculus/quiz_polar_answer){width=46%}
+
+At each point, ${\bf e}_r$ points away from $O$, and ${\bf e}_\theta$ is $90^\circ$ counterclockwise from ${\bf e}_r$.
+
+$\dot{\bf e}_r = \dot\theta\,{\bf e}_\theta$ points along ${\bf e}_\theta$. $\dot{\bf e}_\theta = -\dot\theta\,{\bf e}_r$ points opposite to ${\bf e}_r$, toward $O$.
+:::
+::::
+
+:::: {.quiz-question}
+**27.** Let ${\bf a} = {\bf E}_x+2{\bf E}_y+2{\bf E}_z$ and ${\bf b} = 2{\bf E}_x-{\bf E}_y+2{\bf E}_z$. Calculate ${\bf a}\cdot{\bf b}$, the angle between ${\bf a}$ and ${\bf b}$, and ${\bf a}\times{\bf b}$.
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf a}\cdot{\bf b} = 2-2+4 = 4$.
+
+Each vector has magnitude $3$, so $\cos(\theta) = \frac{4}{9}$ and $\theta = 63.6^\circ$.
+
+${\bf a}\times{\bf b} = (4+2){\bf E}_x+(4-2){\bf E}_y+(-1-4){\bf E}_z = 6{\bf E}_x+2{\bf E}_y-5{\bf E}_z$. To check, ${\bf a}\cdot({\bf a}\times{\bf b}) = 6+4-10 = 0$.
+:::
+::::
+
+:::: {.quiz-question}
+**28.** Calculate $\|{-3}{\bf E}_x\|$, ${\bf E}_x\cdot({\bf E}_y\times{\bf E}_z)$, and ${\bf E}_y\times({\bf E}_x\times{\bf E}_y)$.
+
+::: {.callout-note title="Answer" collapse="true"}
+$\|{-3}{\bf E}_x\| = 3$.
+
+${\bf E}_x\cdot({\bf E}_y\times{\bf E}_z) = {\bf E}_x\cdot{\bf E}_x = 1$.
+
+${\bf E}_y\times({\bf E}_x\times{\bf E}_y) = {\bf E}_y\times{\bf E}_z = {\bf E}_x$.
+:::
+::::
+
+:::: {.quiz-question}
+**29.** A particle moves with velocity ${\bf v}(t) = 2t^2{\bf E}_x-{\bf E}_y+(-5t+3){\bf E}_z$ m/s, with $t$ in seconds. Calculate the acceleration ${\bf a} = \dot{\bf v}$, then use the product rule to calculate $\frac{d}{dt}({\bf v}\cdot{\bf v})$ at $t=1$ s.
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf a} = 4t{\bf E}_x-5{\bf E}_z$ m/s$^2$. The Cartesian basis vectors are fixed, so their derivatives are zero.
+
+$\frac{d}{dt}({\bf v}\cdot{\bf v}) = 2{\bf v}\cdot{\bf a}$. At $t=1$ s, ${\bf v} = 2{\bf E}_x-{\bf E}_y-2{\bf E}_z$ m/s and ${\bf a} = 4{\bf E}_x-5{\bf E}_z$ m/s$^2$, so the result is $2(8+10) = 36$ m$^2$/s$^3$.
+:::
+::::
 
 ## Exercises
 

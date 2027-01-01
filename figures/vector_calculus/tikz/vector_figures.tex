@@ -136,4 +136,58 @@
   \pt{(0,0)}
 \end{tikzpicture}
 
+%% quiz_sum_setup
+\begin{tikzpicture}
+  \draw[vec=veca] (0,0)--(1.2,1.6) node[above]{$\bv a$}; \draw[vec=vecb] (0,0)--(2.4,.5) node[right]{$\bv b$}; \pt{(0,0)}
+\end{tikzpicture}
+
+%% quiz_sum_answer
+\begin{tikzpicture}
+  \draw[vec=veca] (0,0)--(1.2,1.6) node[left]{$\bv a$}; \draw[vec=resv] (.5,0)--(2.9,3.2) node[right]{$2\bv a$};
+  \begin{scope}[shift={(5.6,1)}] \draw[vec=vecb] (0,0)--(2.4,.5) node[right]{$\bv b$}; \draw[vec=resv] (0,0)--(-1.2,-.25) node[left]{$-\frac12\bv b$}; \end{scope}
+  \begin{scope}[shift={(0,-3.4)}] \coordinate (A) at (1.2,1.6); \coordinate (B) at (2.4,.5); \coordinate (S) at (3.6,2.1);
+    \draw[dashed,vecb] (A)--(S); \draw[dashed,veca] (B)--(S);
+    \draw[vec=veca] (0,0)--(A) node[midway,left]{$\bv a$}; \draw[vec=vecb] (0,0)--(B) node[midway,below]{$\bv b$}; \draw[vec=resv] (0,0)--(S) node[right]{$\bv a+\bv b$}; \end{scope}
+  \begin{scope}[shift={(5.6,-3.4)}] \coordinate (A) at (1.2,1.6); \coordinate (B) at (2.4,.5);
+    \draw[vec=veca] (0,0)--(A) node[midway,left]{$\bv a$}; \draw[vec=vecb] (0,0)--(B) node[midway,below]{$\bv b$}; \draw[vec=resv] (B)--(A) node[midway,above right,inner sep=1pt]{$\bv a-\bv b$}; \end{scope}
+\end{tikzpicture}
+
+%% quiz_pairs
+\begin{tikzpicture}
+    \draw[vec=veca] (0,0)--(1.7,0) node[right]{$\bv a$}; \draw[vec=vecb] (0,0)--(50:1.7) node[above]{$\bv b$}; \pt{(0,0)} \node at (.8,-1.5) {(i)};
+    \begin{scope}[shift={(5.4,0)}] \draw[vec=veca] (0,0)--(0,1.5) node[above]{$\bv a$}; \draw[vec=vecb] (0,0)--(1.7,0) node[right]{$\bv b$}; \pt{(0,0)} \node at (.8,-1.5) {(ii)}; \end{scope}
+    \begin{scope}[shift={(11.2,0)}] \draw[vec=veca] (0,0)--(1.7,0) node[right]{$\bv a$}; \draw[vec=vecb] (0,0)--(215:1.7) node[left]{$\bv b$}; \pt{(0,0)} \node at (.3,-1.5) {(iii)}; \end{scope}
+  \end{tikzpicture}
+
+%% quiz_projection_setup
+\begin{tikzpicture}
+    \draw[help] (-2.6,0)--(2.6,0); \draw[vec=unitv] (0,0)--(1.1,0) node[below]{$\bv u$}; \draw[vec=vecb] (0,0)--(130:2.4) node[left]{$\bv b$};
+     \pt{(0,0)}
+  \end{tikzpicture}
+
+%% quiz_projection_answer
+\begin{tikzpicture}
+    \draw[help] (-2.6,0)--(2.6,0); \draw[vec=unitv] (0,0)--(1.1,0) node[below]{$\bv u$}; \draw[vec=vecb] (0,0)--(130:2.4) node[left]{$\bv b$};
+     \draw[help] (130:2.4)--(-1.543,0); \draw[vec=resv] (0,0)--(-1.543,0) node[midway,below]{$(\bv b\cdot\bv u)\bv u$};  \pt{(0,0)}
+  \end{tikzpicture}
+
+%% quiz_polar_setup
+\begin{tikzpicture}
+    \draw[help] (0,0) circle (1.5); \draw[vec=unitv] (0,0)--(.8,0) node[below]{${\bf E}_x$}; \draw[vec=unitv] (0,0)--(0,.8) node[left]{${\bf E}_y$}; \pt{(0,0)} \node[below left] at (0,0) {$O$};
+    \draw[thin] (0,0)--(50:1.5) (0,0)--(200:1.5); \fill (50:1.5) circle (2pt) (200:1.5) circle (2pt);
+    
+    \node[right=3pt] at (45:1.5) {$P$}; \node[above left] at (200:1.5) {$Q$};
+  \end{tikzpicture}
+
+%% quiz_polar_answer
+\begin{tikzpicture}
+    \draw[help] (0,0) circle (1.5); \draw[vec=unitv] (0,0)--(.8,0) node[below]{${\bf E}_x$}; \draw[vec=unitv] (0,0)--(0,.8) node[left]{${\bf E}_y$}; \pt{(0,0)} \node[below left] at (0,0) {$O$};
+    \draw[thin] (0,0)--(50:1.5) (0,0)--(200:1.5); \fill (50:1.5) circle (2pt) (200:1.5) circle (2pt);
+    
+      \draw[vec=resv] (50:1.5)--++(50:1) node[right]{${\bf e}_r$}; \draw[vec=resv] (50:1.5)--++(140:1) node[above]{${\bf e}_\theta$};
+      \draw[vec=resv] (200:1.5)--++(200:1) node[left]{${\bf e}_r$}; \draw[vec=resv] (200:1.5)--++(290:1) node[below]{${\bf e}_\theta$};
+    
+    \node[right=3pt] at (45:1.5) {$P$}; \node[above left] at (200:1.5) {$Q$};
+  \end{tikzpicture}
+
 \end{document}

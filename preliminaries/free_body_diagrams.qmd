@@ -2,6 +2,10 @@
 title: "Free Body Diagrams"
 ---
 
+::: {.callout-tip title="Think!"}
+**Question:** What supports do you remember from statics? What are the resultant support forces?
+:::
+
 A support restricts the motion of a body, and it does so by exerting forces and moments on it.
 
 ::: {.content-visible when-format="html"}
@@ -386,7 +390,7 @@ For a frictionless massless pulley, the tension in the string on either side of 
 *Gravity acts vertically down; all problems are set up in the vertical plane.*
 
 ::: {.content-visible when-format="html"}
-Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers are saved.
+Questions 1 to 7 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
 :::
 
 ::::: {.quiz-question qid="fbd-q1" answer="b"}
@@ -503,6 +507,124 @@ This is the general rule: a constrained translation gives a constraint force, an
 :::
 ::::
 :::::
+
+**Sketches and calculations.** Work out questions 8 to 18 on paper before you open the answers. These answers are not saved.
+
+:::: {.quiz-question}
+**8.** A sphere hangs from a cable and rests against a smooth wall. Sketch the directions of the forces that the cable and the wall exert on the sphere.
+
+![](../figures/free_body_diagrams/problems/pq8_sphere_setup){width=16%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/pq8_sphere_fbd){width=28%}
+
+The cable pulls the sphere along the cable, toward the anchor. The smooth wall pushes the sphere away from the wall, along the normal to the wall.
+:::
+::::
+
+:::: {.quiz-question}
+**9.** A ladder leans against a smooth wall and stands on a smooth floor. Sketch the directions of the forces that the floor and the wall exert on the ladder.
+
+![](../figures/free_body_diagrams/problems/pq9_ladder_setup){width=28%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/pq9_ladder_fbd){width=31%}
+
+Each smooth contact exerts a force normal to the surface. The floor pushes the ladder up, and the wall pushes it to the left.
+:::
+::::
+
+:::: {.quiz-question}
+**10.** A bar stands on a smooth floor and leans on the smooth corner of a step. Sketch the directions of the forces that the floor and the corner exert on the bar.
+
+![](../figures/free_body_diagrams/problems/pq10_step_setup){width=40%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/pq10_step_fbd){width=40%}
+
+The force of the floor is normal to the floor. The step touches the bar at a corner, so the force of the corner is normal to the bar.
+:::
+::::
+
+:::: {.quiz-question}
+**11.** The pin at the end of the bar slides in a smooth slot. Sketch the direction of the force that the slot exerts on the pin. Can you tell its sense?
+
+![](../figures/free_body_diagrams/problems/pq11_slot_setup){width=28%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/pq11_slot_fbd){width=28%}
+
+The force is normal to the slot, because the pin is free to slide along the slot. The slot can push the pin from either side, so the sense is known only after solving.
+:::
+::::
+
+:::: {.quiz-question}
+**12.** The spring is compressed. Sketch the direction of the force that the spring exerts on the block.
+
+![](../figures/free_body_diagrams/problems/pq12_spring_setup){width=38%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/pq12_spring_fbd){width=41%}
+
+A compressed spring pushes the block away from the wall.
+:::
+::::
+
+:::: {.quiz-question}
+**13.** Two bars are pinned together at $B$. The force $\mathbf{R}$ that the pin exerts on the left bar is shown. No external force acts on the pin. Sketch the force on the right bar at $B$.
+
+![](../figures/free_body_diagrams/problems/pq13_pinned_setup){width=42%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/pq13_pinned_fbd){width=46%}
+
+The force on the right bar is $-\mathbf{R}$. It has the same magnitude as $\mathbf{R}$ and the opposite direction.
+:::
+::::
+
+:::: {.quiz-question}
+**14.** A block that weighs $30$ N rests on a smooth floor. A vertical cable pulls it up with a tension of $10$ N, and the block does not move. Sketch the FBD of the block and calculate the normal force.
+
+![](../figures/free_body_diagrams/problems/pq14_block_setup){width=22%}
+
+::: {.callout-note title="Answer" collapse="true"}
+![](../figures/free_body_diagrams/problems/pq14_block_fbd){width=16%}
+
+The block is in equilibrium, so $N + 10 - 30 = 0$ and $N = 20$ N. The normal force is not equal to the weight here.
+:::
+::::
+
+:::: {.quiz-question}
+**15.** A massless rope passes over a massless, frictionless pulley, and both sides of the rope hang vertically. The tension on one side is $40$ N. Calculate the tension on the other side and the total force that the rope exerts on the pulley.
+
+::: {.callout-note title="Answer" collapse="true"}
+The tension on the other side is also $40$ N. Both sides pull the pulley down, so the total force is $80$ N, downward.
+:::
+::::
+
+:::: {.quiz-question}
+**16.** A block on a smooth surface is attached to a wall by a spring with $k = 200$ N/m and $\ell_0 = 0.5$ m. The length of the spring is now $0.4$ m. Calculate the magnitude of the spring force on the block. Does the spring push or pull?
+
+::: {.callout-note title="Answer" collapse="true"}
+The magnitude is $k|x-\ell_0| = 200(0.1) = 20$ N. The spring is shorter than $\ell_0$, so it pushes the block.
+:::
+::::
+
+:::: {.quiz-question}
+**17.** Why does a smooth pin exert no moment on a bar that moves in the plane?
+
+::: {.callout-note title="Answer" collapse="true"}
+The bar is free to rotate about the pin. Nothing resists the rotation, so there is no reaction moment.
+:::
+::::
+
+:::: {.quiz-question}
+**18.** A student draws the vector $m\mathbf{a}$ on the FBD of a block. What is wrong?
+
+::: {.callout-note title="Answer" collapse="true"}
+An FBD shows only the forces and moments exerted on the body. The term $m\mathbf{a}$ is not a force. It belongs on the other side of $\mathbf{F} = m\mathbf{a}$.
+:::
+::::
 
 ## Exercises
 
