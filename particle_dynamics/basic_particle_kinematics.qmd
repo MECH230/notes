@@ -510,19 +510,146 @@ or, in increment notation,
 
 This equation is commonly used to determine braking distance when the deceleration is approximately constant.
 
-
 ## Summary
 
-**Kinematics in Cartesian coordinates:**
+**Kinematics in Cartesian coordinates.** The position, velocity, and acceleration vectors of a particle expressed in Cartesian coordinates are respectively
 \begin{align}
-    \mathbf{r} &= x\mathbf{E}_x + y\mathbf{E}_y + z\mathbf{E}_z, \\
-    \mathbf{v} &= \dot{x}\mathbf{E}_x + \dot{y}\mathbf{E}_y + \dot{z}\mathbf{E}_z, \\
-    \mathbf{a} &= \ddot{x}\mathbf{E}_x + \ddot{y}\mathbf{E}_y + \ddot{z}\mathbf{E}_z.
+    \begin{split}
+        & {\bf r} = x{\bf E}_x+y{\bf E}_y+z{\bf E}_z,\\
+        & {\bf v} = v_x{\bf E}_x+v_y{\bf E}_y+v_z{\bf E}_z = \dot{x}{\bf E}_x+\dot{y}{\bf E}_y+\dot{z}{\bf E}_z,\\
+        & {\bf a} = a_x{\bf E}_x+a_y{\bf E}_y+a_z{\bf E}_z = \ddot{x}{\bf E}_x+\ddot{y}{\bf E}_y+\ddot{z}{\bf E}_z.
+    \end{split}
 \end{align}
 
-**Rectilinear motion** (along $\mathbf{E}_x$): $\mathbf{r}=x\mathbf{E}_x$, $\mathbf{v}=\dot{x}\mathbf{E}_x$, $\mathbf{a}=\ddot{x}\mathbf{E}_x$, and $a = v\,dv/dx$.
+**Rectilinear motion.** Consider the rectilinear motion of a particle in the direction of ${\bf E}_x$:
+\begin{align}
+    \begin{split}
+        & {\bf r} = x{\bf E}_x,\\
+        & {\bf v} = v{\bf E}_x = \dot{x}{\bf E}_x,\\
+        & {\bf a} = a{\bf E}_x = \ddot{x}{\bf E}_x.
+    \end{split}
+\end{align}
+We can then relate the position, velocity, and acceleration of the particle through an expression without explicit dependence on time,
+\begin{align}
+    a = \frac{dv}{dt} = \frac{dv}{dx}\frac{dx}{dt} = v\frac{dv}{dx}.
+\end{align}
+
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 5 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="kinematics-q1" answer="a"}
+**1.** At any instant when a particle is moving, its velocity vector is
+
+a. tangent to its path.
+b. normal to its path.
+c. along its position vector.
+d. along its acceleration vector.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf v} = \dfrac{ds}{dt}{\bf e}_t$, where ${\bf e}_t$ is the unit tangent vector to the path.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="kinematics-q2" answer="b"}
+**2.** A particle moves along ${\bf E}_x$ with $x(t) = t^3-6t^2$ m, where $t$ is in seconds. At what time $t>0$ is it instantaneously at rest?
+
+a. $2$ s
+b. $4$ s
+c. $6$ s
+d. $12$ s
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$\dot{x} = 3t^2-12t = 3t(t-4)$ vanishes at $t = 4$ s. At $t=2$ s the acceleration vanishes, and at $t = 6$ s the particle is back at $x=0$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="kinematics-q3" answer="c"}
+**3.** In rectilinear motion, the acceleration is given as a function of the speed, $a = -kv$. Which equation should you integrate to find the speed $v$ as a function of the displacement $x$?
+
+a. $\dfrac{dv}{dx} = -kv$
+b. $\dfrac{dx}{dt} = -kv$
+c. $v\dfrac{dv}{dx} = -kv$
+d. $\dfrac{dv}{dt} = -kx$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Use the identity $a = v\,dv/dx$, which does not involve time. Here it gives $dv/dx = -k$, so the speed decreases linearly with the displacement.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="kinematics-q4" answer="d"}
+**4.** A ball is thrown straight up. Ignore drag. At the highest point of its path,
+
+a. ${\bf v} = {\bf 0}$ and ${\bf a} = {\bf 0}$.
+b. ${\bf v} \neq {\bf 0}$ and ${\bf a} = {\bf 0}$.
+c. ${\bf v} \neq {\bf 0}$ and ${\bf a}$ points downwards.
+d. ${\bf v} = {\bf 0}$ and ${\bf a}$ points downwards.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The velocity is zero for an instant, but it is changing: the acceleration is $-g{\bf E}_y$ during the whole flight.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="kinematics-q5" answer="c"}
+**5.** The position vector of a particle is ${\bf r} = 3t{\bf E}_x+4t{\bf E}_y$ m, where $t$ is in seconds. What is its speed?
+
+a. $7$ m/s
+b. $5t$ m/s
+c. $5$ m/s
+d. $25$ m/s
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf v} = 3{\bf E}_x+4{\bf E}_y$ m/s, and the speed is its magnitude, $\sqrt{3^2+4^2} = 5$ m/s.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**6.** The position vector of a particle is ${\bf r} = 2t{\bf E}_x+t^2{\bf E}_y$ m, where $t$ is in seconds. Calculate ${\bf v}$, ${\bf a}$, the speed, and the unit tangent vector ${\bf e}_t$ at $t = 1$ s.
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf v} = 2{\bf E}_x+2t{\bf E}_y$ and ${\bf a} = 2{\bf E}_y$. At $t = 1$ s, ${\bf v} = 2{\bf E}_x+2{\bf E}_y$ m/s, ${\bf a} = 2{\bf E}_y$ m/s$^2$, the speed is $2\sqrt{2} \approx 2.83$ m/s, and ${\bf e}_t = \dfrac{1}{\sqrt{2}}({\bf E}_x+{\bf E}_y)$.
+:::
+:::::
+
+::::: {.quiz-question}
+**7.** Sketch the path of the particle in the previous question for $t \geq 0$. At $t = 1$ s, draw ${\bf r}$, ${\bf v}$, and ${\bf a}$.
+
+::: {.callout-note title="Answer" collapse="true"}
+With $x = 2t$ and $y = t^2$, the path is the parabola $y = x^2/4$, starting at the origin. At $t=1$ s the particle is at $(2,1)$: ${\bf r}$ goes from the origin to this point, ${\bf v}$ is tangent to the parabola at $45^\circ$ above ${\bf E}_x$, and ${\bf a}$ points vertically upwards. Notice that ${\bf a}$ is not tangent to the path.
+:::
+:::::
+
+::::: {.quiz-question}
+**8.** A car moving at $20$ m/s brakes with a constant deceleration of $5$ m/s$^2$. What distance does it travel before it stops?
+
+::: {.callout-note title="Answer" collapse="true"}
+Integrate $v\,dv = a\,dx$: $\;0-\frac{1}{2}(20)^2 = -5\,\Delta x$, so $\Delta x = 40$ m.
+:::
+:::::
+
+::::: {.quiz-question}
+**9.** For the motion $x(t) = t^3-6t^2$ m, calculate the displacement and the distance traveled between $t=0$ and $t = 6$ s.
+
+::: {.callout-note title="Answer" collapse="true"}
+$x(0) = 0$ and $x(6) = 0$, so the displacement is ${\bf 0}$. The particle turns around at $t = 4$ s, where $x(4) = -32$ m, so the distance traveled is $32+32 = 64$ m.
+:::
+:::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 03)](https://mech230.github.io/S27/assets/problem_sets/set03_rectilinear_motion.pdf){.btn .btn-primary .btn-sm role="button" download="set03_rectilinear_motion.pdf"}
 
 *The following problems are from Set 03 – Rectilinear Motion.*
 

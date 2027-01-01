@@ -226,6 +226,73 @@ For the triangle above, with interior angles $A$, $B$, and $C$ and with side len
     c^2 &= a^2 + b^2 - 2ab\cos(C).
 \end{align}
 
+## Summary
+
+Consider the three-dimensional Euclidean space $\mathbb{E}^3 = (\mathbb{R}^3,\cdot)$, which is the three-dimensional space $\mathbb{R}^3$ together with the dot product defined below. Let ${\bf a}, {\bf b} \in \mathbb{E}^3$ and let $\theta$ be the angle between them.
+
+**Dot (scalar) product.**
+\begin{align*}
+    {\bf a}\cdot{\bf b} = \lnorm{\bf a}\rnorm \lnorm{\bf b}\rnorm \cos(\theta).
+\end{align*}
+
+**Cross product.**
+\begin{align*}
+    {\bf a}\times{\bf b} = \lnorm{\bf a}\rnorm \lnorm{\bf b}\rnorm\sin(\theta){\bf n},
+\end{align*}
+where ${\bf n}$ is a unit vector normal to the plane formed by ${\bf a}$ and ${\bf b}$. The direction of ${\bf n}$ is given by the right-hand rule.
+
+**Magnitude.**
+\begin{align*}
+    {\bf a}\cdot{\bf a} = \lnorm{\bf a}\rnorm^2 \implies \lnorm{\bf a}\rnorm = \sqrt{{\bf a}\cdot{\bf a}}.
+\end{align*}
+
+**Scaling.** $\frac{\bf a}{\lnorm{\bf a}\rnorm}$ is a unit vector in the direction of ${\bf a}$, and $-\frac{\bf a}{\lnorm{\bf a}\rnorm}$ is a unit vector in the direction opposite to that of ${\bf a}$.
+
+**Orthogonal projection.** Suppose ${\bf u}$ is a unit vector, ${\bf u}\cdot{\bf u}=1$. The orthogonal projection of a vector ${\bf b}$ in the direction of ${\bf u}$ is
+\begin{align*}
+    {\bf b}\cdot{\bf u} = \lnorm{\bf b}\rnorm \underbrace{\lnorm{\bf u}\rnorm}_{1}\cos(\theta) = \lnorm{\bf b}\rnorm\cos(\theta).
+\end{align*}
+
+**Vector addition** is completed using the parallelogram rule or by placing vectors in a head-to-tail sequence. Subtracting a vector is adding its opposite. The vector difference ${\bf a}-{\bf b}$ points from the tip of ${\bf b}$ to the tip of ${\bf a}$.
+
+**Fixed (right-handed) Cartesian basis.** We can assign to $\mathbb{E}^3$ a basis denoted by $\{{\bf E}_x,{\bf E}_y,{\bf E}_z\}$. These three vectors are orthonormal (i.e. they each have a unit magnitude and are mutually perpendicular). We can represent any vector ${\bf b}$ as
+\begin{align*}
+    {\bf b} = b_x{\bf E}_x+b_y{\bf E}_y+b_z{\bf E}_z,
+\end{align*}
+and write the scalar product and cross product of vectors in terms of their Cartesian components.
+
+**Differentiation of vectors.** Because ${\bf E}_x$, ${\bf E}_y$, and ${\bf E}_z$ are fixed,
+\begin{align*}
+    \frac{d{\bf u}}{dt} &= \frac{du_x}{dt}{\bf E}_x+\frac{du_y}{dt}{\bf E}_y+\frac{du_z}{dt}{\bf E}_z+u_x\frac{d{\bf E}_x}{dt}+u_y\frac{d{\bf E}_y}{dt}+u_z\frac{d{\bf E}_z}{dt}\\
+    &= \frac{du_x}{dt}{\bf E}_x+\frac{du_y}{dt}{\bf E}_y+\frac{du_z}{dt}{\bf E}_z,\\
+    \frac{d}{dt}({\bf u}\cdot{\bf v}) &= \frac{d{\bf u}}{dt}\cdot{\bf v}+{\bf u}\cdot\frac{d{\bf v}}{dt},\\
+    \frac{d}{dt}({\bf u}\times{\bf v}) &= \frac{d{\bf u}}{dt}\times{\bf v}+{\bf u}\times\frac{d{\bf v}}{dt}.
+\end{align*}
+
+**Sine law and cosine law.**
+
+```{r}
+#| engine: tikz
+#| echo: false
+#| fig-align: center
+#| fig-width: 4
+\begin{tikzpicture}
+    \draw[thick] (0,0) -- (5,-1) -- (4,1) -- (0,0);
+    \node at (1,0) {$A$};
+    \node at (4.4,-0.6) {$B$};
+    \node at (3.8,0.6) {$C$};
+    \node at (2.5,-0.8) {$c$};
+    \node at (4.8,0) {$a$};
+    \node at (2.2,0.8) {$b$};
+\end{tikzpicture}
+```
+
+For a triangle with interior angles $A$, $B$, and $C$ and opposite side lengths $a$, $b$, and $c$, the sine law and the cosine law are respectively
+\begin{align}
+    & \frac{\sin(A)}{a} = \frac{\sin(B)}{b} = \frac{\sin(C)}{c},\\
+    & c^2 = a^2+b^2-2ab\cos(C).
+\end{align}
+
 ## Quiz: Check Your Understanding
 
 ::: {.content-visible when-format="html"}
@@ -658,6 +725,8 @@ $\frac{d}{dt}({\bf v}\cdot{\bf v}) = 2{\bf v}\cdot{\bf a}$. At $t=1$ s, ${\bf v}
 ::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 01)](https://mech230.github.io/S27/assets/problem_sets/set01_vectors.pdf){.btn .btn-primary .btn-sm role="button" download="set01_vectors.pdf"} Exercise 7 is only on this page.
 
 *Problems 1 to 6 are from Set 01 – Vector Calculus.*
 

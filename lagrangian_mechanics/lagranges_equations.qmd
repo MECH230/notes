@@ -638,7 +638,159 @@ In the context of extremizing $I$ (calculus of variations), these are known as t
 \end{tikzpicture}
 ```
 
+## Summary
+
+**Lagrange's equations.** Consider a system of $n$ particles subject to $m$ holonomic constraints. Arrange the generalized coordinates $q$ so that the first $3n-m$ are the free coordinates and the last $m$ are the constraints, which vanish, and set the generalized velocities $u = \dot{q}$. With the Lagrangian $L = T-U$, Lagrange's equations of motion are
+\begin{align}
+    \frac{d}{dt}\lp\frac{\partial L}{\partial u^i}\rp-\frac{\partial L}{\partial q^i} = \sum_{K=1}^n{\bf F}_{nonc}^K\cdot \frac{\partial {\bf r}^K}{\partial q^i},
+\end{align}
+where ${\bf F}_{nonc}^K$ is the sum of the nonconservative forces acting on particle $K$.
+
+**Lagrange's prescription.** Differentiating a constraint in time puts it in the form ${\bf f}_1\cdot{\bf v}_1+\hdots+{\bf f}_n\cdot{\bf v}_n+e=0$. The constraint force on particle $K$ is then prescribed to be $\mu\,{\bf f}_K$, where $\mu$ is unknown.
+
+**How to solve a problem with Lagrange's equations.**
+
+1. **Constraints and coordinates.** Write each constraint as a function that must vanish. Choose $q$ with the free coordinates first and the constraints last, and set $u = \dot{q}$.
+2. **Constraint forces.** Differentiate each constraint and use Lagrange's prescription.
+3. **Constrained energies.** Set the constrained coordinates to zero to get $\tilde{T}(q,u)$, $\tilde{U}(q)$ and $\tilde{L}=\tilde{T}-\tilde{U}$.
+4. **Equations of motion.** For each free coordinate, $\frac{d}{dt}\lp\frac{\partial \tilde{L}}{\partial u^i}\rp-\frac{\partial \tilde{L}}{\partial q^i} = 0$ when the applied nonconservative forces vanish. The constraint forces do not appear.
+5. **Constraint forces (tensions, normal forces).** For a constrained coordinate, use the *unconstrained* Lagrangian $L$,
+\begin{align*}
+    \frac{d}{dt}\lp\frac{\partial L}{\partial u^i}\rp-\frac{\partial L}{\partial q^i} = \sum_{K=1}^n{\bf F}_c^K\cdot \frac{\partial {\bf r}^K}{\partial q^i},
+\end{align*}
+and evaluate it with the constraints satisfied.
+
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 6 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="lagrange-q1" answer="a"}
+**1.** The Lagrangian is defined as
+
+a. $L = T-U$
+b. $L = T+U$
+c. $L = U-T$
+d. $L = T\,U$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$T+U$ is the total energy.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="lagrange-q2" answer="b"}
+**2.** A simple pendulum moves in a vertical plane. With $n = 1$ particle in space and the constraints of constant length and planar motion, how many free generalized coordinates are there?
+
+a. 0
+b. 1
+c. 2
+d. 3
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$3n-m = 3-2 = 1$, for example the angle $\theta$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="lagrange-q3" answer="c"}
+**3.** The Lagrangian of a system with one generalized coordinate is $L = \frac{1}{2}m\dot{x}^2-\frac{1}{2}Kx^2$, and there are no nonconservative forces. What is the equation of motion?
+
+a. $m\ddot{x}-Kx = 0$
+b. $m\dot{x}+Kx = 0$
+c. $m\ddot{x}+Kx = 0$
+d. $m\ddot{x}+\frac{1}{2}Kx^2 = 0$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$\dfrac{d}{dt}\lp\dfrac{\partial L}{\partial\dot{x}}\rp = m\ddot{x}$ and $\dfrac{\partial L}{\partial x} = -Kx$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="lagrange-q4" answer="d"}
+**4.** A particle is constrained to move on the plane $z = 0$. By Lagrange's prescription, the constraint force is
+
+a. $\mu{\bf E}_x$
+b. $\mu{\bf v}$
+c. $mg{\bf E}_z$
+d. $\mu{\bf E}_z$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Differentiating the constraint gives ${\bf E}_z\cdot{\bf v} = 0$, so the constraint force is $\mu{\bf E}_z$. The value of $\mu$ is unknown; it is found from the equations of motion.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="lagrange-q5" answer="b"}
+**5.** With Lagrange's prescription, why do the constraint forces not appear in the equations of motion of the *free* coordinates?
+
+a. They are zero.
+b. The sum of ${\bf F}_c^K\cdot\partial{\bf r}^K/\partial q^i$ over the particles vanishes for each free coordinate $q^i$.
+c. They are conservative, so they are included in $U$.
+d. They are internal forces.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Changing a free coordinate does not violate the constraints, and the constraint forces do not act along such changes.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="lagrange-q6" answer="c"}
+**6.** You want to find the tension in the string of a pendulum using Lagrange's equations. You should use
+
+a. the constrained Lagrangian with the free coordinate.
+b. the constrained Lagrangian with the constrained coordinate.
+c. the unconstrained Lagrangian with the constrained coordinate.
+d. the kinetic energy only.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The constrained Lagrangian $\tilde{L}$ no longer contains the constrained coordinate, so it cannot be differentiated with respect to it. Impose the constraints after differentiating.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**7.** A double pendulum has two particles moving in a vertical plane. Count the constraints and the free coordinates, and suggest a choice of free coordinates.
+
+::: {.callout-note title="Answer" collapse="true"}
+With $n = 2$ particles, there are $3n = 6$ coordinates. The $m = 4$ constraints are the two string lengths and the two conditions of planar motion. This leaves $6-4 = 2$ free coordinates, for example the angles $\theta_1$ and $\theta_2$ of the strings.
+:::
+:::::
+
+::::: {.quiz-question}
+**8.** A particle of mass $m$ falls along the vertical direction ${\bf E}_y$ (upwards) without drag. Write $T$, $U$, and $L$ in terms of $y$ and $\dot{y}$, and derive the equation of motion.
+
+::: {.callout-note title="Answer" collapse="true"}
+$T = \frac{1}{2}m\dot{y}^2$ and $U = mgy$, so $L = \frac{1}{2}m\dot{y}^2-mgy$. Then $\dfrac{d}{dt}(m\dot{y})+mg = 0$, or $\ddot{y} = -g$.
+:::
+:::::
+
+::::: {.quiz-question}
+**9.** For a simple pendulum with $\theta$ measured from the downward vertical, write $\tilde{T}$ and $\tilde{U}$ (zero at the height of the support $O$), and derive the equation of motion.
+
+::: {.callout-note title="Answer" collapse="true"}
+$\tilde{T} = \frac{1}{2}m\ell^2\dot{\theta}^2$ and $\tilde{U} = -mg\ell\cos(\theta)$. Then $\dfrac{d}{dt}\lp m\ell^2\dot{\theta}\rp+mg\ell\sin(\theta) = 0$, or $\ddot{\theta}+\dfrac{g}{\ell}\sin(\theta) = 0$.
+:::
+:::::
+
+::::: {.quiz-question}
+**10.** A drag force ${\bf F} = -c\dot{x}{\bf E}_x$ also acts on the oscillator of question 3, where ${\bf r} = x{\bf E}_x$. What changes in the equation of motion?
+
+::: {.callout-note title="Answer" collapse="true"}
+The force is nonconservative, so it appears on the right-hand side as ${\bf F}\cdot\dfrac{\partial{\bf r}}{\partial x} = -c\dot{x}$. The equation of motion becomes $m\ddot{x}+c\dot{x}+Kx = 0$.
+:::
+:::::
+
 ## Exercises
+
+[Download the exercises (PDF, Set 24)](https://mech230.github.io/S27/assets/problem_sets/set24_lagrangian_mechanics.pdf){.btn .btn-primary .btn-sm role="button" download="set24_lagrangian_mechanics.pdf"}
 
 *The following problems are from Set 24 – Lagrangian Mechanics.*
 

@@ -218,62 +218,168 @@ Drawing the FBDs of both masses: ...
 :::
 :::
 
-
 ## Summary
 
-**Kinematics of a system of particles**
+**Kinematics of a system of particles.** Consider a system of $n$ particles, each with mass $m_i$ and with position vector ${\bf r}_i$ from the origin. The total mass of the system of particles is $m = \sum_{i=1}^n m_i$.
 
-Consider a system of $n$ particles each with mass $m_i$ and with position vector ${\bf r}_i$ from the origin.
-The total mass of the system of particles is $m = \sum_{i=1}^n m_i$.
-The center of mass of the system of particles $C$ is defined to be located at
+The center of mass $C$ of the system of particles is defined to be located at
 \begin{align}
     {\bf r}_C = \frac{\sum_{i=1}^n m_i{\bf r}_i}{m}.
 \end{align}
-The velocity and acceleration of the center of mass are then obtained by differentiation ${\bf r}_C$.
+The velocity and acceleration of the center of mass are then obtained by differentiating ${\bf r}_C$,
 \begin{align}
     {\bf v}_C = \frac{\sum_{i=1}^n m_i{\bf v}_i}{m},\quad\text{and}\quad{\bf a}_C = \frac{\sum_{i=1}^n m_i{\bf a}_i}{m}.
 \end{align}
-The linear momentum of a system of particles is the sum of the linear momenta of its constituents which is also the linear momentum of the center of mass
+
+The linear momentum of a system of particles is the sum of the linear momenta of its constituents, which is also the linear momentum of the center of mass,
 \begin{align}
     {\bf G} = \sum_{i=1}^n{\bf G}_i = m{\bf v}_C.
 \end{align}
-The angular momentum of a system of particles about point $P$ is the sum of the angular momenta of its constituents about $P$
+
+The angular momentum of a system of particles about point $P$ is the sum of the angular momenta of its constituents about $P$,
 \begin{align}
     {\bf H}^P = \sum_{i=1}^n\lp{\bf r}_i-{\bf r}_P\rp\times m_i{\bf v}_i.
 \end{align}
 This expression can be rewritten as
 \begin{align}
-    {\bf H}^P = {\bf H} + ({\bf r}-{\bf r}_P)\times {\bf G}.
+    {\bf H}^P = {\bf H}^C + ({\bf r}_C-{\bf r}_P)\times {\bf G},
 \end{align}
 where the angular momentum ${\bf H}^C$ of the system about the center of mass can be written equivalently as
 \begin{align}
-    {\bf H} =  \sum_{i=1}^n({\bf r}_i-{\bf r}_C)\times m_k{\bf v}_i= \sum_{i=1}^n({\bf r}_i-{\bf r}_C)\times m_i({\bf v}_i-{\bf v}_C).
-\end{align}
-The kinetic energy of the system of particles is the sum of the kinetic energies of its constituents. This is not equal to the $\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C$.
-\begin{align}
-    T = \sum_{i=1}^nT_i = \sum_{i=1}^n\frac{1}{2}m_i{\bf v}_i\cdot{\bf v}_i = \frac{1}{2}m{\bf v}_C\cdot{\bf v}_C + \frac{1}{2}\sum_{i=1}^nm_k({\bf v}_i-{\bf v}_C)\cdot({\bf v}_i-{\bf v}_C).
+    {\bf H}^C = \sum_{i=1}^n({\bf r}_i-{\bf r}_C)\times m_i{\bf v}_i= \sum_{i=1}^n({\bf r}_i-{\bf r}_C)\times m_i({\bf v}_i-{\bf v}_C).
 \end{align}
 
-**Kinetics of a system of particles**
-
-The balance of linear momentum for a system of particles is obtained by adding the balance of linear momenta of the individual particles ${\bf F}_i = m_i{\bf a}_i$
+The kinetic energy of the system of particles is the sum of the kinetic energies of its constituents. In general, this is not equal to $\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C$:
 \begin{align}
-    {\bf F} = \sum{\bf F}_i = \sum m_i{\bf a}_i = m{\bf a}_c.
+    T = \sum_{i=1}^nT_i = \sum_{i=1}^n\frac{1}{2}m_i{\bf v}_i\cdot{\bf v}_i = \frac{1}{2}m{\bf v}_C\cdot{\bf v}_C + \frac{1}{2}\sum_{i=1}^nm_i({\bf v}_i-{\bf v}_C)\cdot({\bf v}_i-{\bf v}_C).
+\end{align}
+
+**Kinetics of a system of particles.** The balance of linear momentum for a system of particles is obtained by adding the balances of linear momentum of the individual particles, ${\bf F}_i = m_i{\bf a}_i$,
+\begin{align}
+    {\bf F} = \sum_{i=1}^n{\bf F}_i = \sum_{i=1}^n m_i{\bf a}_i = m{\bf a}_C.
 \end{align}
 Here, ${\bf F}$ is the net external force acting on the system.
+
 The balance of angular momentum of a system of particles about any point $P$ is
 \begin{align}
-    \dot{\bf H}^P = {\bf M}^P-{\bf v}^P\times{\bf G}.
+    \dot{\bf H}^P = {\bf M}^P-{\bf v}_P\times{\bf G}.
 \end{align}
-If $P$ is a fixed point $O$, then this equation simplifies to ${\bf M}^O=\dot{\bf H}^O$.
-If $P$ is the center of mass $C$, then this equation simplifies to ${\bf M}^C = \dot{\bf H}^C$.
-The work-energy theorem for a system of particles is the sum of the work-energy theorems of the individual particles
+If $P$ is a fixed point $O$, then this equation simplifies to ${\bf M}^O=\dot{\bf H}^O$. If $P$ is the center of mass $C$, then this equation simplifies to ${\bf M}^C = \dot{\bf H}^C$.
+
+The work-energy theorem for a system of particles is the sum of the work-energy theorems of the individual particles,
 \begin{align}
-    \sum \dot{T}_i = \sum {\bf F}_i\cdot{\bf v}_i.
+    \sum_{i=1}^n \dot{T}_i = \sum_{i=1}^n {\bf F}_i\cdot{\bf v}_i.
 \end{align}
-Now that different points in the system have different displacements/velocities, it is important to note that the work of a force $i$ is obtained by dotting ${\bf F}_i$ with the velocity/displacement of its point of application.
+Now that different points in the system have different displacements/velocities, it is important to note that the work of a force ${\bf F}_i$ is obtained by dotting ${\bf F}_i$ with the velocity/displacement of its point of application.
+
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 5 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="system-q1" answer="b"}
+**1.** The internal forces of a system of particles are equal and opposite in pairs. They cannot change
+
+a. the kinetic energy of the system.
+b. the linear momentum of the system.
+c. the velocity of each particle.
+d. the distance between the particles.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The internal forces cancel in the sum, so ${\bf F} = m{\bf a}_C$ involves only the external forces. Internal forces can do work, for example the force of a spring connecting two particles.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="system-q2" answer="c"}
+**2.** A $1$ kg particle is at the origin and a $3$ kg particle is at $4{\bf E}_x$ m. Where is the center of mass?
+
+a. $1{\bf E}_x$ m
+b. $2{\bf E}_x$ m
+c. $3{\bf E}_x$ m
+d. $4{\bf E}_x$ m
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf r}_C = \dfrac{(1){\bf 0}+(3)(4{\bf E}_x)}{4} = 3{\bf E}_x$ m, closer to the heavier particle.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="system-q3" answer="d"}
+**3.** The kinetic energy of a system of particles of total mass $m$ is
+
+a. always equal to $\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C$.
+b. always smaller than $\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C$.
+c. zero if ${\bf v}_C = {\bf 0}$.
+d. at least $\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C$.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$T$ is $\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C$ plus the kinetic energy of the motion relative to $C$, which is never negative.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="system-q4" answer="a"}
+**4.** For which choices of the point $P$ does $\dot{\bf H}^P = {\bf M}^P$ always hold?
+
+a. A fixed point or the center of mass.
+b. Any point.
+c. Only the center of mass.
+d. Any point which moves with one of the particles.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+In general, $\dot{\bf H}^P = {\bf M}^P-{\bf v}_P\times{\bf G}$. The last term vanishes if ${\bf v}_P = {\bf 0}$, or if $P = C$ because ${\bf G} = m{\bf v}_C$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="system-q5" answer="c"}
+**5.** Two skaters are at rest on smooth ice. They push each other and move apart. Their center of mass
+
+a. moves with the heavier skater.
+b. moves with the lighter skater.
+c. stays at rest.
+d. moves with constant, nonzero velocity.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+There is no horizontal external force, so ${\bf v}_C$ keeps its initial value, ${\bf 0}$.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**6.** A $1$ kg particle has velocity $4{\bf E}_x$ m/s and a $3$ kg particle is at rest. Calculate ${\bf v}_C$, ${\bf G}$, $T$, and the part of $T$ due to the motion relative to $C$.
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf v}_C = {\bf E}_x$ m/s, ${\bf G} = 4{\bf E}_x$ kg$\cdot$m/s, and $T = \frac{1}{2}(1)(4)^2 = 8$ J. Since $\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C = \frac{1}{2}(4)(1)^2 = 2$ J, the relative part is $6$ J. Check: $\frac{1}{2}(1)(3)^2+\frac{1}{2}(3)(1)^2 = 6$ J.
+:::
+:::::
+
+::::: {.quiz-question}
+**7.** A shell explodes in midair. Ignore drag. Sketch the path of its center of mass before and after the explosion, until the first fragment hits the ground.
+
+::: {.callout-note title="Answer" collapse="true"}
+The path is one parabola, as if the explosion never happened. The forces of the explosion are internal, and the only external force is the weight, so ${\bf a}_C = -g{\bf E}_y$ throughout.
+:::
+:::::
+
+::::: {.quiz-question}
+**8.** A pendulum swings from a cart which is free to roll on smooth horizontal rails. Draw the FBD of the system (cart and pendulum together). Which quantities are conserved?
+
+::: {.callout-note title="Answer" collapse="true"}
+The external forces are the two weights and the vertical normal forces of the rails. The tension is internal and is not drawn. There is no horizontal external force, so ${\bf G}\cdot{\bf E}_x$ is conserved. The energy of the system is also conserved: the normal forces do no work, the weights are conservative, and the total work of the tension on the two bodies is zero because the string is inextensible. The linear momentum and energy of the pendulum alone are not conserved.
+:::
+:::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 14)](https://mech230.github.io/S27/assets/problem_sets/set14_systems_of_particles.pdf){.btn .btn-primary .btn-sm role="button" download="set14_systems_of_particles.pdf"}
 
 *The following problems are from Set 14 – System of Particles.*
 

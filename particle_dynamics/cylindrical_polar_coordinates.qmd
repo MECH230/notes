@@ -429,27 +429,37 @@ The position, velocity, acceleration of the particle are
 {{< video https://youtu.be/FMEV8mmVqEE title="Cylindrical basis for particle moving on a cone" >}}
 
 
-## Summary
-
-**Cylindrical polar basis** $\{\mathbf{e}_r,\mathbf{e}_\theta,\mathbf{E}_z\}$:
-\begin{align}
-    \mathbf{e}_r &= \cos\theta\,\mathbf{E}_x+\sin\theta\,\mathbf{E}_y, &
-    \mathbf{e}_\theta &= -\sin\theta\,\mathbf{E}_x+\cos\theta\,\mathbf{E}_y, \\
-    \dot{\mathbf{e}}_r &= \dot\theta\,\mathbf{e}_\theta, &
-    \dot{\mathbf{e}}_\theta &= -\dot\theta\,\mathbf{e}_r.
-\end{align}
-
-**Position, velocity, acceleration:**
-\begin{align}
-    \mathbf{r} &= r\mathbf{e}_r+z\mathbf{E}_z,\\
-    \mathbf{v} &= \dot r\,\mathbf{e}_r + r\dot\theta\,\mathbf{e}_\theta + \dot z\,\mathbf{E}_z,\\
-    \mathbf{a} &= (\ddot r-r\dot\theta^2)\mathbf{e}_r + (r\ddot\theta+2\dot r\dot\theta)\mathbf{e}_\theta + \ddot z\,\mathbf{E}_z.
-\end{align}
-
 ## Lecture Videos
 
 {{< video https://youtu.be/pj7kitk0VcI title="Animating the motion of a pendulum in Python" >}}
 
+## Summary
+
+**Kinematics in cylindrical polar coordinates.** Define the polar basis $\{{\bf e}_r,{\bf e}_\theta,{\bf E}_z\}$ where
+\begin{align}
+    {\bf e}_r = \cos(\theta){\bf E}_x+\sin(\theta){\bf E}_y,\quad \text{and}\quad{\bf e}_\theta = -\sin(\theta){\bf E}_x+\cos(\theta){\bf E}_y.
+\end{align}
+Notice that
+\begin{align}
+    \dot{\bf e}_r = \dot{\theta}{\bf e}_\theta,\quad \text{and}\quad \dot{\bf e}_\theta = -\dot{\theta}{\bf e}_r.
+\end{align}
+The position, velocity, and acceleration vectors are expressed in this basis as
+\begin{align}
+    \begin{split}
+        & {\bf r} = r{\bf e}_r+z{\bf E}_z,\\
+        & {\bf v} = \dot{r}{\bf e}_r+r\dot{\theta}{\bf e}_\theta+\dot{z}{\bf E}_z,\\
+        & {\bf a} = \lp\ddot{r}-r\dot{\theta}^2\rp{\bf e}_r+\lp r\ddot{\theta}+2\dot{r}\dot{\theta}\rp{\bf e}_\theta+\ddot{z}{\bf E}_z.
+    \end{split}
+\end{align}
+
+**Kinetics in polar coordinates.** Projecting the balance of linear momentum, ${\bf F}=m{\bf a}$, on the basis vectors ${\bf e}_r$, ${\bf e}_\theta$, and ${\bf E}_z$ yields respectively
+\begin{align}
+    \begin{split}
+        & {\bf F}\cdot{\bf e}_r = m\lp\ddot{r}-r\dot{\theta}^2\rp,\\
+        & {\bf F}\cdot{\bf e}_\theta = m\lp r\ddot{\theta}+2\dot{r}\dot{\theta}\rp,\\
+        & {\bf F}\cdot{\bf E}_z = m\ddot{z}.
+    \end{split}
+\end{align}
 
 ## Quiz: Check Your Understanding
 
@@ -565,6 +575,8 @@ By the product rule, $\dot r\,{\bf e}_r + r\,\dfrac{d{\bf e}_r}{dt}$, and $\dfra
 :::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 05)](https://mech230.github.io/S27/assets/problem_sets/set05_cylinderical_polar_coordinates.pdf){.btn .btn-primary .btn-sm role="button" download="set05_cylinderical_polar_coordinates.pdf"}
 
 In both the following problems, set up a cylindrical polar coordinate system whose origin is taken to be at the vertex of the cone.
 

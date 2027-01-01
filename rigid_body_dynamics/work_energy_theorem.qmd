@@ -301,21 +301,128 @@ If instead a follower force ${\bf P}$ is applied perpendicular to the bar at its
 
 As with particles and systems of particles, this theorem can be used to establish conservation of the total mechanical energy of a rigid body, $E = T + U$, when all work-doing forces and moments are conservative.
 
-
 ## Summary
 
-**Koenig decomposition** of kinetic energy:
+**Kinetic energy of a rigid body.** The Koenig decomposition for the kinetic energy of a rigid body is
 \begin{align}
-    T = \tfrac{1}{2}m\mathbf{v}_C\cdot\mathbf{v}_C + \tfrac{1}{2}\mathbf{H}^C\cdot\boldsymbol{\omega}.
+    T = \frac{1}{2}m{\bf v}_C\cdot{\bf v}_C+\frac{1}{2}{\bf H}^C\cdot\bomega.
 \end{align}
-If a point $O$ has zero velocity: $T = \tfrac{1}{2}\mathbf{H}^O\cdot\boldsymbol{\omega}$.
+If the body has a point $O$ with zero velocity, ${\bf v}_O = {\bf 0}$, then
+\begin{align}
+    T = \frac{1}{2}{\bf H}^O\cdot\bomega.
+\end{align}
 
-**Work–energy theorem for a rigid body**:
+**The work-energy theorem for a rigid body** is
 \begin{align}
-    \frac{dT}{dt} = \mathbf{F}\cdot\mathbf{v}_C + \mathbf{M}\cdot\boldsymbol{\omega} = \sum_i \mathbf{F}_i\cdot\mathbf{v}_i + M_e\omega.
+    \frac{dT}{dt} = {\bf F}\cdot{\bf v}_C+{\bf M}^C\cdot\bomega = \sum_{i=1}^K{\bf F}_i\cdot{\bf v}_i+{\bf M}_e\cdot\bomega.
 \end{align}
+When integrated over $[t_A,t_B]$, the above expression becomes
+\begin{align}
+    T_B-T_A = \sum_{i=1}^K W_{{\bf F}_i,AB}+W_{{\bf M}_e,AB}.
+\end{align}
+To establish energy conservation results, this theorem is used in a similar manner to the one employed with particles and systems of particles.
+
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 4 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="rbenergy-q1" answer="c"}
+**1.** A uniform disk of mass $m$ rolls without slipping, and its center has speed $v$. What is its kinetic energy? ($I^C = \frac{1}{2}mR^2$)
+
+a. $\frac{1}{2}mv^2$
+b. $\frac{1}{4}mv^2$
+c. $\frac{3}{4}mv^2$
+d. $mv^2$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$\frac{1}{2}mv^2+\frac{1}{2}\left(\frac{1}{2}mR^2\right)\left(\frac{v}{R}\right)^2 = \frac{3}{4}mv^2$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbenergy-q2" answer="b"}
+**2.** A wheel rolls without slipping on fixed ground. The static friction force acting on it does no work because
+
+a. it is always zero.
+b. the material point where it acts has zero velocity.
+c. it is perpendicular to the velocity of the center.
+d. it is an internal force.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The power of a force acting on a rigid body is ${\bf F}_i\cdot{\bf v}_i$, where ${\bf v}_i$ is the velocity of its point of application. Here ${\bf v}_P = {\bf 0}$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbenergy-q3" answer="a"}
+**3.** A constant couple $M{\bf E}_z$ acts on a rigid body while it rotates by an angle $\Delta\theta$ about ${\bf E}_z$. The work of the couple is
+
+a. $M\Delta\theta$
+b. $M\omega$
+c. $\frac{1}{2}M\Delta\theta^2$
+d. zero, unless the body rotates about a fixed point
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Its power is ${\bf M}_e\cdot\bomega = M\dot{\theta}$, and integrating over time gives $M\Delta\theta$. $M\omega$ is the power, not the work.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbenergy-q4" answer="d"}
+**4.** A rigid body rotates about an axis through the fixed point $O$ with $\bomega = \omega{\bf E}_z$. Which expression gives its *total* kinetic energy?
+
+a. $\frac{1}{2}I^C_{zz}\omega^2$
+b. $\frac{1}{2}mv_C^2$
+c. $\frac{1}{2}mv_C^2+\frac{1}{2}I^O_{zz}\omega^2$
+d. $\frac{1}{2}I^O_{zz}\omega^2$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+This is the same as $\frac{1}{2}mv_C^2+\frac{1}{2}I^C_{zz}\omega^2$. Option (c) counts the translational part twice.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**5.** A uniform bar of mass $m$ and length $L$ is pinned at its end to a fixed point and released from rest in the horizontal position. Calculate its angular speed when it is vertical.
+
+::: {.callout-note title="Answer" collapse="true"}
+The pin does no work. The center of mass drops by $L/2$, so $mg\frac{L}{2} = \frac{1}{2}\left(\frac{1}{3}mL^2\right)\omega^2$ and $\omega = \sqrt{\dfrac{3g}{L}}$.
+:::
+:::::
+
+::::: {.quiz-question}
+**6.** A uniform disk rolls without slipping from rest down an incline, and its center descends by $h$. Calculate the speed of its center. Compare it with the speed of a block which slides down a smooth incline by the same height.
+
+::: {.callout-note title="Answer" collapse="true"}
+$mgh = \frac{3}{4}mv^2$, so $v = \sqrt{\frac{4}{3}gh}$. The block reaches $\sqrt{2gh}$, which is larger, because part of the energy of the disk goes into rotation.
+:::
+:::::
+
+::::: {.quiz-question}
+**7.** A torsional spring of stiffness $K_t = 10$ N$\cdot$m/rad is twisted by $0.5$ rad from its relaxed position. Calculate the magnitude of its moment and its potential energy. In what direction does the moment act on the body?
+
+::: {.callout-note title="Answer" collapse="true"}
+The magnitude is $K_t\theta = 5$ N$\cdot$m, and $U = \frac{1}{2}K_t\theta^2 = 1.25$ J. The moment acts opposite to the twist, towards the relaxed position.
+:::
+:::::
+
+::::: {.quiz-question}
+**8.** List the forces acting on a uniform disk which *slides and rotates* down a rough, fixed incline. Which ones do work?
+
+::: {.callout-note title="Answer" collapse="true"}
+The weight does work $mgh$. The normal force does no work, because it is perpendicular to the velocity of the contact point. Kinetic friction does negative work, because it is opposite to the slip velocity of the contact point, so the energy is not conserved.
+:::
+:::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 23)](https://mech230.github.io/S27/assets/problem_sets/set23_RB_work_energy_theorem.pdf){.btn .btn-primary .btn-sm role="button" download="set23_RB_work_energy_theorem.pdf"}
 
 *The following problems are from Set 23 – Work–Energy Theorem for Rigid Bodies.*
 
@@ -340,4 +447,3 @@ If a point $O$ has zero velocity: $T = \tfrac{1}{2}\mathbf{H}^O\cdot\boldsymbol{
 ![MKB 6/118.](../figures/work_energy_theorem/06-118.png){width=50%}
 
 {{< video https://youtu.be/-jdslhyHAIY title="Solution – MKB 6/118" >}}
-

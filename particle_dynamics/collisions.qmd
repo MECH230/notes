@@ -164,6 +164,30 @@ and hence ${\bf v}_1'\cdot{\bf n}-{\bf v}_2'\cdot{\bf n}$ and ${\bf v}_1\cdot{\b
 :::
 :::
 
+## Summary
+
+**Collision.** Consider a system of two colliding particles in the plane. Take ${\bf t}$ to be a unit vector tangent to the plane of collision and ${\bf n}$ to be a unit vector perpendicular to the plane of collision. In our simplified model, we assume that all the collision forces lie along ${\bf n}$.
+
+During the collision of two particles $A$ and $B$, the linear momentum of the system of two particles is conserved,
+\begin{align}
+    {\bf G}_A+{\bf G}_B = {\bf G}_A'+{\bf G}_B',
+\end{align}
+where the ($'$) denotes the post-collision quantities.
+
+Also during the collision, the linear momentum of each individual particle along ${\bf t}$ is conserved,
+\begin{align}
+    & {\bf G}_A\cdot{\bf t} = {\bf G}_A'\cdot{\bf t},\\
+    & {\bf G}_B\cdot{\bf t} = {\bf G}_B'\cdot{\bf t}.
+\end{align}
+
+Finally, the coefficient of restitution $e$ is experimentally obtained and relates the pre-impact and post-impact velocities through
+\begin{align}
+    e = -\frac{{\bf v}_B'\cdot{\bf n}-{\bf v}_A'\cdot{\bf n}}{{\bf v}_B\cdot{\bf n}-{\bf v}_A\cdot{\bf n}}.
+\end{align}
+A collision is termed elastic if $e=1$ and plastic if $e=0$.
+
+Assuming that the pre-impact velocities and the directions ${\bf t}$ and ${\bf n}$ are known, we can solve for the four scalar unknowns, which are the components of the post-impact velocities, using four scalar equations: the conservation of the total linear momentum projected along ${\bf n}$, the two conservations along ${\bf t}$, and the restitution equation.
+
 ## Quiz: Check Your Understanding
 
 Notation: ${\bf n}$ is the line of impact, ${\bf t}$ is tangent at contact, and $e$ is the coefficient of restitution,
@@ -297,6 +321,8 @@ The ball reaches the floor with speed $v = \sqrt{2gh}$ and leaves with $e v$. It
 
 ## Exercises
 
+[Download the exercises (PDF, Set 13)](https://mech230.github.io/S27/assets/problem_sets/set13_collisions.pdf){.btn .btn-primary .btn-sm role="button" download="set13_collisions.pdf"}
+
 *The following problems are from Set 13 – Collisions. In all of the following problems, specify the system you are considering. Are there any conservations in that system? Remember that the linear momentum of a system is conserved in a fixed direction if the sum of forces acting on the system along this direction is zero.*
 
 **1.** [MKB 3/142]
@@ -318,4 +344,3 @@ The ball reaches the floor with speed $v = \sqrt{2gh}$ and leaves with $e v$. It
 **5.** [MKB 3/212]
 
 ![MKB 3/212.](../figures/collisions/problems/03-212.png){width=50%}
-

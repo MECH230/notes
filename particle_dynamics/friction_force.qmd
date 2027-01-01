@@ -213,16 +213,123 @@ Other examples:
 
 {{< video https://www.youtube.com/watch?v=XNdP7Nk850s title="Particle moving on a curve vs surface" >}}
 
-
 ## Summary
 
-- **Static friction**: $\|\mathbf{F}_f\|\le\mu_s\|\mathbf{N}\|$.
-- **Kinetic (Coulomb) friction**: $\mathbf{F}_f = -\mu_k\|\mathbf{N}\|\dfrac{\mathbf{v}_{\mathrm{rel}}}{\|\mathbf{v}_{\mathrm{rel}}\|}$.
+**Friction forces.**
 
-Strategy: assume sticking; check the static criterion. If violated, resolve with kinetic friction.
+- Static friction is unknown but satisfies the static friction criterion $\lnorm{\bf F}_f\rnorm \leq \mu_s\lnorm{\bf N}\rnorm$.
+- Kinetic friction is prescribed according to Coulomb's friction model to be ${\bf F}_f = -\mu_k\lnorm{\bf N}\rnorm\dfrac{{\bf v}_{rel}}{\lnorm{\bf v}_{rel}\rnorm}$.
 
+Here, $\mu_s$ and $\mu_k$ are the static and kinetic friction coefficients respectively, and ${\bf v}_{rel}$ is the relative velocity between the two contacting surfaces. When friction is static, ${\bf v}_{rel}={\bf 0}$.
+
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 5 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="friction-q1" answer="b"}
+**1.** A $10$ kg block rests on a horizontal surface with $\mu_s = 0.5$. A horizontal force of magnitude $20$ N is applied, and the block does not move. What is the magnitude of the friction force?
+
+a. $49.1$ N
+b. $20$ N
+c. $0$
+d. $98.1$ N
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Static friction is found from the BoLM: it balances the applied force, so its magnitude is $20$ N. The value $\mu_s\lnorm{\bf N}\rnorm = 49.1$ N is only the maximum that static friction can reach.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="friction-q2" answer="c"}
+**2.** The kinetic friction force acting on a body points
+
+a. opposite to its acceleration.
+b. opposite to its weight.
+c. opposite to its velocity relative to the surface which it is in contact with.
+d. opposite to the applied force.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf F}_f = -\mu_k\lnorm{\bf N}\rnorm\dfrac{{\bf v}_{rel}}{\lnorm{\bf v}_{rel}\rnorm}$, where ${\bf v}_{rel}$ is the velocity of the body minus the velocity of the surface.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="friction-q3" answer="a"}
+**3.** A block slides on a horizontal surface. If its speed is doubled, the magnitude of the kinetic friction force (Coulomb's model)
+
+a. does not change.
+b. doubles.
+c. becomes four times larger.
+d. is halved.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$\mu_k\lnorm{\bf N}\rnorm$ does not depend on the speed.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="friction-q4" answer="d"}
+**4.** A block rests on an incline whose angle $\beta$ is increased slowly. The block starts to slide when
+
+a. $\sin(\beta) = \mu_s$
+b. $\cos(\beta) = \mu_s$
+c. $\tan(\beta) = \mu_k$
+d. $\tan(\beta) = \mu_s$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+At rest, $F_f = mg\sin(\beta)$ and $N = mg\cos(\beta)$. The criterion $F_f \leq \mu_sN$ is first violated past $\tan(\beta) = \mu_s$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="friction-q5" answer="b"}
+**5.** A box rests on the bed of a truck and does not slip while the truck speeds up to the right. The friction force acting on the box points
+
+a. to the left.
+b. to the right.
+c. upwards.
+d. There is no friction force.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The box accelerates to the right with the truck, and friction is the only horizontal force acting on it. Static friction opposes the relative slipping, not the motion itself.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**6.** A block of mass $m$ is at rest on a rough incline which makes an angle $\beta$ with the horizontal. Draw its FBD and find the magnitude of each force.
+
+::: {.callout-note title="Answer" collapse="true"}
+The weight $mg$ points vertically downwards. The normal force is perpendicular to the incline, with magnitude $mg\cos(\beta)$. The friction force points up the incline, with magnitude $mg\sin(\beta)$. The block stays at rest only if $\tan(\beta) \leq \mu_s$.
+:::
+:::::
+
+::::: {.quiz-question}
+**7.** A $10$ kg block is at rest on a horizontal surface with $\mu_s = 0.4$ and $\mu_k = 0.3$. A horizontal force of magnitude $50$ N is applied. Does the block move? If so, calculate its acceleration.
+
+::: {.callout-note title="Answer" collapse="true"}
+Assume that it sticks: the friction needed is $50$ N, which is larger than $\mu_smg = 39.2$ N, so the criterion is violated and the block slides. With kinetic friction, $a = \dfrac{50-(0.3)(10)(9.81)}{10} = 2.06$ m/s$^2$ in the direction of the applied force.
+:::
+:::::
+
+::::: {.quiz-question}
+**8.** A conveyor belt moves to the right at $2$ m/s. A block on the belt moves to the right at $1$ m/s, both measured with respect to the ground. In what direction does the friction force on the block point?
+
+::: {.callout-note title="Answer" collapse="true"}
+With ${\bf E}_x$ to the right, ${\bf v}_{rel} = 1{\bf E}_x-2{\bf E}_x = -{\bf E}_x$ m/s. Kinetic friction is opposite to ${\bf v}_{rel}$, so it points to the right and speeds up the block.
+:::
+:::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 10)](https://mech230.github.io/S27/assets/problem_sets/set10_friction_force.pdf){.btn .btn-primary .btn-sm role="button" download="set10_friction_force.pdf"}
 
 *The following problems are from Set 10 – Friction.*
 
@@ -251,4 +358,3 @@ Strategy: assume sticking; check the static criterion. If violated, resolve with
 ![MKB 3/71.](../figures/friction_force/03-071.png){width=50%}
 
 {{< video https://youtu.be/RDFfE0tFTnk title="Solution – MKB 3/71" >}}
-

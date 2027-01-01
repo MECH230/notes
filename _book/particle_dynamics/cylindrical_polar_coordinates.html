@@ -566,8 +566,8 @@ window.Quarto = {
   <li><a href="#example-particle-pushed-in-a-circle" id="toc-example-particle-pushed-in-a-circle" class="nav-link" data-scroll-target="#example-particle-pushed-in-a-circle"><span class="header-section-number">7.4.2</span> Example: Particle Pushed in a Circle</a></li>
   </ul></li>
   <li><a href="#cylindrical-polar-coordinates" id="toc-cylindrical-polar-coordinates" class="nav-link" data-scroll-target="#cylindrical-polar-coordinates"><span class="header-section-number">7.5</span> Cylindrical-Polar Coordinates</a></li>
-  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">7.6</span> Summary</a></li>
-  <li><a href="#lecture-videos" id="toc-lecture-videos" class="nav-link" data-scroll-target="#lecture-videos"><span class="header-section-number">7.7</span> Lecture Videos</a></li>
+  <li><a href="#lecture-videos" id="toc-lecture-videos" class="nav-link" data-scroll-target="#lecture-videos"><span class="header-section-number">7.6</span> Lecture Videos</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">7.7</span> Summary</a></li>
   <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">7.8</span> Quiz: Check Your Understanding</a></li>
   <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">7.9</span> Exercises</a></li>
   </ul>
@@ -1009,23 +1009,30 @@ N_\theta{\bf e}_\theta+N_z{\bf E}_z - mg{\bf E}_z &amp;= m\lp\ddot{r}-r\omega^2\
 \end{align*}\]</span></p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/FMEV8mmVqEE" title="Cylindrical basis for particle moving on a cone" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 </section>
-<section id="summary" class="level2" data-number="7.6">
-<h2 data-number="7.6" class="anchored" data-anchor-id="summary"><span class="header-section-number">7.6</span> Summary</h2>
-<p><strong>Cylindrical polar basis</strong> <span class="math inline">\(\{\mathbf{e}_r,\mathbf{e}_\theta,\mathbf{E}_z\}\)</span>: <span class="math display">\[\begin{align}
-    \mathbf{e}_r &amp;= \cos\theta\,\mathbf{E}_x+\sin\theta\,\mathbf{E}_y, &amp;
-    \mathbf{e}_\theta &amp;= -\sin\theta\,\mathbf{E}_x+\cos\theta\,\mathbf{E}_y, \\
-    \dot{\mathbf{e}}_r &amp;= \dot\theta\,\mathbf{e}_\theta, &amp;
-    \dot{\mathbf{e}}_\theta &amp;= -\dot\theta\,\mathbf{e}_r.
-\end{align}\]</span></p>
-<p><strong>Position, velocity, acceleration:</strong> <span class="math display">\[\begin{align}
-    \mathbf{r} &amp;= r\mathbf{e}_r+z\mathbf{E}_z,\\
-    \mathbf{v} &amp;= \dot r\,\mathbf{e}_r + r\dot\theta\,\mathbf{e}_\theta + \dot z\,\mathbf{E}_z,\\
-    \mathbf{a} &amp;= (\ddot r-r\dot\theta^2)\mathbf{e}_r + (r\ddot\theta+2\dot r\dot\theta)\mathbf{e}_\theta + \ddot z\,\mathbf{E}_z.
-\end{align}\]</span></p>
-</section>
-<section id="lecture-videos" class="level2" data-number="7.7">
-<h2 data-number="7.7" class="anchored" data-anchor-id="lecture-videos"><span class="header-section-number">7.7</span> Lecture Videos</h2>
+<section id="lecture-videos" class="level2" data-number="7.6">
+<h2 data-number="7.6" class="anchored" data-anchor-id="lecture-videos"><span class="header-section-number">7.6</span> Lecture Videos</h2>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/pj7kitk0VcI" title="Animating the motion of a pendulum in Python" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+</section>
+<section id="summary" class="level2" data-number="7.7">
+<h2 data-number="7.7" class="anchored" data-anchor-id="summary"><span class="header-section-number">7.7</span> Summary</h2>
+<p><strong>Kinematics in cylindrical polar coordinates.</strong> Define the polar basis <span class="math inline">\(\{{\bf e}_r,{\bf e}_\theta,{\bf E}_z\}\)</span> where <span class="math display">\[\begin{align}
+    {\bf e}_r = \cos(\theta){\bf E}_x+\sin(\theta){\bf E}_y,\quad \text{and}\quad{\bf e}_\theta = -\sin(\theta){\bf E}_x+\cos(\theta){\bf E}_y.
+\end{align}\]</span> Notice that <span class="math display">\[\begin{align}
+    \dot{\bf e}_r = \dot{\theta}{\bf e}_\theta,\quad \text{and}\quad \dot{\bf e}_\theta = -\dot{\theta}{\bf e}_r.
+\end{align}\]</span> The position, velocity, and acceleration vectors are expressed in this basis as <span class="math display">\[\begin{align}
+    \begin{split}
+        &amp; {\bf r} = r{\bf e}_r+z{\bf E}_z,\\
+        &amp; {\bf v} = \dot{r}{\bf e}_r+r\dot{\theta}{\bf e}_\theta+\dot{z}{\bf E}_z,\\
+        &amp; {\bf a} = \lp\ddot{r}-r\dot{\theta}^2\rp{\bf e}_r+\lp r\ddot{\theta}+2\dot{r}\dot{\theta}\rp{\bf e}_\theta+\ddot{z}{\bf E}_z.
+    \end{split}
+\end{align}\]</span></p>
+<p><strong>Kinetics in polar coordinates.</strong> Projecting the balance of linear momentum, <span class="math inline">\({\bf F}=m{\bf a}\)</span>, on the basis vectors <span class="math inline">\({\bf e}_r\)</span>, <span class="math inline">\({\bf e}_\theta\)</span>, and <span class="math inline">\({\bf E}_z\)</span> yields respectively <span class="math display">\[\begin{align}
+    \begin{split}
+        &amp; {\bf F}\cdot{\bf e}_r = m\lp\ddot{r}-r\dot{\theta}^2\rp,\\
+        &amp; {\bf F}\cdot{\bf e}_\theta = m\lp r\ddot{\theta}+2\dot{r}\dot{\theta}\rp,\\
+        &amp; {\bf F}\cdot{\bf E}_z = m\ddot{z}.
+    \end{split}
+\end{align}\]</span></p>
 </section>
 <section id="quiz-check-your-understanding" class="level2" data-number="7.8">
 <h2 data-number="7.8" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">7.8</span> Quiz: Check Your Understanding</h2>
@@ -1118,6 +1125,7 @@ N_\theta{\bf e}_\theta+N_z{\bf E}_z - mg{\bf E}_z &amp;= m\lp\ddot{r}-r\omega^2\
 </section>
 <section id="exercises" class="level2" data-number="7.9">
 <h2 data-number="7.9" class="anchored" data-anchor-id="exercises"><span class="header-section-number">7.9</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set05_cylinderical_polar_coordinates.pdf" class="btn btn-primary btn-sm" role="button" download="set05_cylinderical_polar_coordinates.pdf">Download the exercises (PDF, Set 05)</a></p>
 <p>In both the following problems, set up a cylindrical polar coordinate system whose origin is taken to be at the vertex of the cone.</p>
 <p><strong>a.</strong></p>
 <div class="quarto-figure quarto-figure-center">

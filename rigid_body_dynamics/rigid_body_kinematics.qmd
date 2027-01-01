@@ -1289,39 +1289,266 @@ As the body moves, the components of ${\bf I}^O$, ${\bf I}^C$, and ${\bf I}^P$ e
 
 ## Summary
 
-**Corotational basis** $\{\mathbf{e}_x,\mathbf{e}_y,\mathbf{E}_z\}$ fixed to the rigid body:
+**Angular velocity and angular acceleration.** Consider the reference and current configurations of a rigid body in general plane motion. At any time $t$, any material line on the rigid body in the current configuration makes the same angle $\theta$ with its precursor in the reference configuration. Define the angular velocity of the rigid body to be $\bomega = \dot{\theta}{\bf E}_z$, where ${\bf E}_z$ is the fixed axis of rotation. $\balpha =\dot{\bomega}$ is the angular acceleration of the rigid body.
+
+**Corotational basis.** Let the orthonormal basis $\{{\bf e}_x,{\bf e}_y,{\bf e}_z={\bf E}_z\}$ be a corotational basis that is fixed on and corotates with the rigid body such that
 \begin{align}
-    \dot{\mathbf{e}}_x = \boldsymbol{\omega}\times\mathbf{e}_x, \qquad
-    \dot{\mathbf{e}}_y = \boldsymbol{\omega}\times\mathbf{e}_y, \qquad
-    \boldsymbol{\omega}=\dot\theta\,\mathbf{E}_z.
+    & {\bf e}_x = \cos(\theta){\bf E}_x+\sin(\theta){\bf E}_y,\\
+    & {\bf e}_y = -\sin(\theta){\bf E}_x+\cos(\theta){\bf E}_y.
+\end{align}
+Then, $\dot{\bf e}_x = \bomega\times{\bf e}_x$ and $\dot{\bf e}_y=\bomega\times{\bf e}_y$.
+
+**Velocity and acceleration analysis for material points on a rigid body.** Consider two material points $A$ and $B$ with
+\begin{align}
+    {\bf r}_B-{\bf r}_A = x{\bf e}_x+y{\bf e}_y.
+\end{align}
+As the rigid body moves, $x$ and $y$ remain constant, hence
+\begin{align}
+    & {\bf v}_B-{\bf v}_A = \bomega\times({\bf r}_B-{\bf r}_A),\\
+    & {\bf a}_B-{\bf a}_A = \balpha\times ({\bf r}_B-{\bf r}_A)+\bomega\times ({\bf v}_B-{\bf v}_A).
 \end{align}
 
-**Velocity/acceleration of two points** $A$, $B$ on a rigid body:
+**Sine law and cosine law.**
+
+```{r}
+#| engine: tikz
+#| echo: false
+#| fig-align: center
+#| fig-width: 4
+\begin{tikzpicture}
+    \draw[thick] (0,0) -- (5,-1) -- (4,1) -- (0,0);
+    \node at (1,0) {$A$};
+    \node at (4.4,-0.6) {$B$};
+    \node at (3.8,0.6) {$C$};
+    \node at (2.5,-0.8) {$c$};
+    \node at (4.8,0) {$a$};
+    \node at (2.2,0.8) {$b$};
+\end{tikzpicture}
+```
+
+For a triangle with interior angles $A$, $B$, and $C$ and opposite side lengths $a$, $b$, and $c$, the sine law and the cosine law are respectively
 \begin{align}
-    \mathbf{v}_B - \mathbf{v}_A &= \boldsymbol{\omega}\times(\mathbf{r}_B-\mathbf{r}_A), \\
-    \mathbf{a}_B - \mathbf{a}_A &= \boldsymbol{\alpha}\times(\mathbf{r}_B-\mathbf{r}_A)+\boldsymbol{\omega}\times(\mathbf{v}_B-\mathbf{v}_A).
+    & \frac{\sin(A)}{a} = \frac{\sin(B)}{b} = \frac{\sin(C)}{c},\\
+    & c^2 = a^2+b^2-2ab\cos(C).
 \end{align}
 
-**Instantaneous center (IC)**: the point on a body (or its extension) with instantaneous zero velocity. Lies at the intersection of perpendiculars to the velocity vectors of two points.
-
-**Particle in a non-inertial frame** (point $A$ fixed to body, $B$ moving relative to body):
+**Instantaneous center (IC) of rotation.** If a rigid body is rotating about a fixed point $O$, then the velocity vector ${\bf v}_P$ of any point $P$ on the rigid body is perpendicular to the position vector from $O$ to $P$,
 \begin{align}
-    \mathbf{v}_B - \mathbf{v}_A &= \boldsymbol{\omega}\times(\mathbf{r}_B-\mathbf{r}_A)+\mathbf{v}_{\mathrm{rel}}, \\
-    \mathbf{a}_B - \mathbf{a}_A &= \boldsymbol{\alpha}\times(\mathbf{r}_B-\mathbf{r}_A)+\boldsymbol{\omega}\times(\boldsymbol{\omega}\times(\mathbf{r}_B-\mathbf{r}_A))+2\boldsymbol{\omega}\times\mathbf{v}_{\mathrm{rel}}+\mathbf{a}_{\mathrm{rel}}.
+    {\bf v}_P\perp\lp{\bf r}_P-{\bf r}_O\rp.
 \end{align}
-The Coriolis acceleration is $2\boldsymbol{\omega}\times\mathbf{v}_{\mathrm{rel}}$.
+A rotating body in general plane motion has, at each instant, an instantaneous center of rotation (IC) such that ${\bf v}_{IC} = {\bf 0}$ but, in general, ${\bf a}_{IC}\neq {\bf 0}$ because the center of rotation moves in space. If the velocities of two points on a rigid body are known, the IC lies on the intersection point of the two perpendiculars to the velocity vectors at these points.
 
-**Angular momentum and inertia tensor**:
+**A particle in a noninertial frame.** Consider two particles $A$ and $B$ with $A$ being fixed to the rigid body and $B$ moving with respect to the rigid body, then
 \begin{align}
-    H^C_z = I^C_{zz}\,\omega, \qquad
-    I^C_{zz} = \int_{\mathcal{B}}(x^2+y^2)\,dm.
+    & {\bf r}_B-{\bf r}_A = x{\bf e}_x+y{\bf e}_y,\\
+    & {\bf v}_B-{\bf v}_A = \bomega\times({\bf r}_B-{\bf r}_A)+{\bf v}_{rel},\\
+    & {\bf a}_B-{\bf a}_A = \balpha\times({\bf r}_B-{\bf r}_A)+ \bomega\times\lp\bomega\times\lp {\bf r}_B-{\bf r}_A\rp\rp+2\bomega\times{\bf v}_{rel} +{\bf a}_{rel},
+\end{align}
+where
+\begin{align}
+    {\bf v}_{rel} = \dot{x}{\bf e}_x+\dot{y}{\bf e}_y,\quad\text{and}\quad{\bf a}_{rel} = \ddot{x}{\bf e}_x+\ddot{y}{\bf e}_y.
+\end{align}
+The Coriolis acceleration is $2\bomega\times{\bf v}_{rel}$ and the centripetal acceleration is $\bomega\times\lp\bomega\times\lp{\bf r}_B-{\bf r}_A\rp\rp$.
+
+**Rolling.** Consider a circular object in contact with a surface. The circular object is said to be rolling without slipping with respect to the surface if the velocity of the contact point $P$ of the object matches the velocity of the surface. The acceleration of the material point $P$ is not ${\bf 0}$, because $P$ is in contact with the surface only for an instant. In this case, static friction acts at the point of contact.
+
+You can understand this process geometrically by imagining a disk whose edge is coated with paint. As the edge of the disk touches a surface, paint is deposited from the disk on the surface. If the disk is rolling without slipping on the surface, then the length of the paint deposited on the surface is equal to the length of paint lost by the disk.
+
+**Sliding.** If a circular object is sliding with respect to a surface at their point of contact, then the difference between their velocities at the contact point is called the slip velocity. A kinetic friction force acts at this point.
+
+**Center of mass.** The center of mass $C$ of a body $\mathcal{B}$ has position vector
+\begin{align}
+    {\bf r}_C = \frac{\int_{\mathcal{B}}{\bf r}\,dm}{\int_{\mathcal{B}}dm},
+\end{align}
+where ${\bf r}$ is the position vector to a typical differential mass $dm$ on the rigid body. The center of mass of a rigid body acts as if it is a material point of the rigid body.
+
+**Linear momentum.** The linear momentum of a rigid body $\mathcal{B}$ is
+\begin{align}
+    {\bf G} = \int_{\mathcal{B}}{\bf v}\,dm = m{\bf v}_C.
 \end{align}
 
-**Parallel axis theorem**: $I^A_{zz} = I^C_{zz} + m d^2$ where $d$ is the distance from $C$ to $A$.
+**Angular momentum.** The angular momentum of a rigid body $\mathcal{B}$ relative to any material point $P$ on the body is
+\begin{align}
+    {\bf H}^P = \int_{\mathcal{B}}({\bf r}-{\bf r}_P)\times {\bf v}\, dm.
+\end{align}
+In terms of the angular momentum ${\bf H}^C$ about the mass center,
+\begin{align*}
+    {\bf H}^P = {\bf H}^C + ({\bf r}_C-{\bf r}_P)\times{\bf G},\quad\text{where}\quad{\bf H}^C = \int_{\mathcal{B}}({\bf r}-{\bf r}_C)\times {\bf v}\,dm.
+\end{align*}
+Letting ${\bf r}-{\bf r}_C = x{\bf e}_x+y{\bf e}_y+z{\bf e}_z$, we can calculate
+\begin{align}
+    \begin{bmatrix}
+        {\bf H}^C\cdot{\bf e}_x\\
+        {\bf H}^C\cdot{\bf e}_y\\
+        {\bf H}^C\cdot{\bf e}_z
+    \end{bmatrix}
+    =
+    \begin{bmatrix}
+        I^C_{xx} & I^C_{xy} & I^C_{xz}\\
+        I^C_{xy} & I^C_{yy} & I^C_{yz}\\
+        I^C_{xz} & I^C_{yz} & I^C_{zz}
+    \end{bmatrix}
+    \begin{bmatrix}
+        \bomega\cdot{\bf e}_x\\
+        \bomega\cdot{\bf e}_y\\
+        \bomega\cdot{\bf e}_z
+    \end{bmatrix},
+\end{align}
+where
+\begin{align}
+    \begin{split}
+        & I_{xx}^C = \int_{\mathcal{B}}(y^2+z^2)\,dm, \quad I_{yy}^C = \int_{\mathcal{B}}(x^2+z^2)\,dm, \quad I_{zz}^C = \int_{\mathcal{B}}(x^2+y^2)\,dm,\\
+        & I_{xy}^C = -\int_{\mathcal{B}} xy\,dm, \quad I_{yz}^C = -\int_{\mathcal{B}} yz\,dm, \quad I_{xz}^C = -\int_{\mathcal{B}} xz\,dm.
+    \end{split}
+\end{align}
+The moments of inertia of typical shapes about regular axes can be found in tables or online.
+
+**Parallel axis theorem.** Consider a material point $A$ on the rigid body such that ${\bf r}_A-{\bf r}_C = A_x{\bf e}_x+A_y{\bf e}_y+A_z{\bf e}_z$, then according to the parallel axis theorem
+\begin{align}
+    I_{xx}^A = I_{xx}^C+m(A_y^2+A_z^2),\quad I_{xy}^A = I^C_{xy}-mA_xA_y, \quad \text{etc.}
+\end{align}
+
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 6 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="rbkin-q1" answer="a"}
+**1.** Points $A$ and $B$ belong to the same rigid body. Is the angular velocity different at $A$ and $B$?
+
+a. No, the angular velocity belongs to the whole body.
+b. Yes, it is larger for the point farther from the center of mass.
+c. Yes, it is larger for the point which moves faster.
+d. It is the same only if the body rotates about a fixed point.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Every material line on the body rotates through the same angle $\theta$, so there is one $\bomega = \dot{\theta}{\bf E}_z$. Velocities differ from point to point.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbkin-q2" answer="c"}
+**2.** A rigid body rotates about the fixed origin with $\bomega = 2{\bf E}_z$ rad/s. What is the velocity of the point at ${\bf r} = 3{\bf E}_x$ m?
+
+a. $6{\bf E}_x$ m/s
+b. $-6{\bf E}_y$ m/s
+c. $6{\bf E}_y$ m/s
+d. $6{\bf E}_z$ m/s
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf v} = \bomega\times{\bf r} = 2{\bf E}_z\times3{\bf E}_x = 6{\bf E}_y$ m/s.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbkin-q3" answer="b"}
+**3.** A wheel rolls without slipping on fixed ground. Its center has speed $v_O$. What is the speed of the highest point of the wheel?
+
+a. $v_O$
+b. $2v_O$
+c. $0$
+d. $\sqrt{2}v_O$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The contact point is the instantaneous center. The highest point is twice as far from it as the center.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbkin-q4" answer="d"}
+**4.** A wheel rolls without slipping on fixed, flat ground at constant speed. At the instant of contact, the material point $P$ of the wheel which touches the ground has
+
+a. zero velocity and zero acceleration.
+b. nonzero velocity and zero acceleration.
+c. nonzero velocity and nonzero acceleration.
+d. zero velocity and an acceleration which points towards the center of the wheel.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf v}_P = {\bf 0}$, but ${\bf a}_P = {\bf a}_O+\bomega\times(\bomega\times({\bf r}_P-{\bf r}_O)) = R\omega^2{\bf E}_y$, with ${\bf E}_y$ upwards.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbkin-q5" answer="b"}
+**5.** A bead slides along a rotating bar with ${\bf v}_{rel} = 3{\bf e}_x$ m/s. The bar has $\bomega = 2{\bf E}_z$ rad/s. What is the Coriolis acceleration of the bead?
+
+a. $6{\bf e}_y$ m/s$^2$
+b. $12{\bf e}_y$ m/s$^2$
+c. $-12{\bf e}_y$ m/s$^2$
+d. $12{\bf e}_x$ m/s$^2$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$2\bomega\times{\bf v}_{rel} = 2(2{\bf E}_z)\times(3{\bf e}_x) = 12{\bf e}_y$ m/s$^2$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbkin-q6" answer="c"}
+**6.** The moment of inertia of a slender uniform bar of mass $m$ and length $L$ about its center of mass is $\frac{1}{12}mL^2$. What is it about one end of the bar (parallel axes)?
+
+a. $\frac{1}{12}mL^2$
+b. $\frac{1}{4}mL^2$
+c. $\frac{1}{3}mL^2$
+d. $\frac{7}{12}mL^2$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+By the parallel axis theorem, $\frac{1}{12}mL^2+m\left(\frac{L}{2}\right)^2 = \frac{1}{3}mL^2$.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**7.** A ladder $AB$ slides with its top $A$ along a vertical wall on the left and its bottom $B$ along the horizontal floor. Sketch the velocities of $A$ and $B$ when $A$ moves downwards, and locate the instantaneous center. Is the ladder rotating clockwise or counterclockwise?
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf v}_A$ points downwards along the wall and ${\bf v}_B$ points to the right along the floor. The IC is at the intersection of the horizontal line through $A$ and the vertical line through $B$, which is not on the ladder. The ladder rotates counterclockwise.
+:::
+:::::
+
+::::: {.quiz-question}
+**8.** A wheel of radius $0.3$ m rolls without slipping on fixed ground. Its center has velocity $6{\bf E}_x$ m/s, with ${\bf E}_y$ upwards. Calculate $\bomega$ and the velocity of the highest point of the wheel.
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf v}_P = {\bf v}_O+\bomega\times(-R{\bf E}_y) = (6+0.3\omega){\bf E}_x = {\bf 0}$, so $\bomega = -20{\bf E}_z$ rad/s (clockwise). The velocity of the highest point is ${\bf v}_O+\bomega\times(R{\bf E}_y) = 12{\bf E}_x$ m/s.
+:::
+:::::
+
+::::: {.quiz-question}
+**9.** The center of the same wheel still has velocity $6{\bf E}_x$ m/s, but now $\bomega = -15{\bf E}_z$ rad/s. Calculate the velocity of the contact point. Is the wheel rolling or sliding? In what direction does the friction force on the wheel point?
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf v}_P = (6-(0.3)(15)){\bf E}_x = 1.5{\bf E}_x$ m/s. This is the slip velocity, so the wheel is sliding. Kinetic friction on the wheel is opposite to it, along $-{\bf E}_x$.
+:::
+:::::
+
+::::: {.quiz-question}
+**10.** Bar $AB$ has length $2$ m and is pinned at the fixed point $A$. At some instant, $\omega = 3$ rad/s and $\alpha = 2$ rad/s$^2$, both counterclockwise. Calculate the acceleration of $B$ in the corotational basis, where ${\bf e}_x$ points from $A$ to $B$.
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf a}_B = \alpha{\bf E}_z\times2{\bf e}_x-\omega^2(2{\bf e}_x) = -18{\bf e}_x+4{\bf e}_y$ m/s$^2$. The first component points from $B$ towards $A$.
+:::
+:::::
+
+::::: {.quiz-question}
+**11.** The moment of inertia of a uniform disk about its central axis is $\frac{1}{2}mR^2$. Calculate its moment of inertia about a parallel axis through a point on its rim.
+
+::: {.callout-note title="Answer" collapse="true"}
+$\frac{1}{2}mR^2+mR^2 = \frac{3}{2}mR^2$.
+:::
+:::::
 
 ## Exercises
 
 ### Set 15 – Rigid Body Kinematics
+
+[Download the exercises (PDF, Set 15)](https://mech230.github.io/S27/assets/problem_sets/set15_rigid_body_kinematics.pdf){.btn .btn-primary .btn-sm role="button" download="set15_rigid_body_kinematics.pdf"}
 
 **1.** [MKB 5/10] *(ans. $\mathbf{v}_B=-11\mathbf{E}_x$ m/s, $\mathbf{a}_B=22\mathbf{E}_x-220\mathbf{E}_y$ m/s$^2$)*
 
@@ -1349,6 +1576,8 @@ The Coriolis acceleration is $2\boldsymbol{\omega}\times\mathbf{v}_{\mathrm{rel}
 
 ### Set 16 – IC and Particle in Non-inertial Frame
 
+[Download the exercises (PDF, Set 16)](https://mech230.github.io/S27/assets/problem_sets/set16_IC_and_noninertial_frame.pdf){.btn .btn-primary .btn-sm role="button" download="set16_IC_and_noninertial_frame.pdf"}
+
 **1.** [MKB 5/102] *(ans. $\alpha=0.286$ rad/s$^2$, $a_A=0.653$ m/s$^2$ down)*
 
 ![MKB 5/102.](../figures/rigid_body_kinematics/problems/05-102.png){width=50%}
@@ -1368,6 +1597,8 @@ The Coriolis acceleration is $2\boldsymbol{\omega}\times\mathbf{v}_{\mathrm{rel}
 {{< video https://youtu.be/IG7Qtj2TdFQ title="Solution – MKB 5/143" >}}
 
 ### Set 17 – Rolling and Sliding
+
+[Download the exercises (PDF, Set 17)](https://mech230.github.io/S27/assets/problem_sets/set17_rolling_and_sliding.pdf){.btn .btn-primary .btn-sm role="button" download="set17_rolling_and_sliding.pdf"}
 
 **1.** [MKB 5/55] *(ans. $v_O=6.93$ m/s, $\omega=21.3$ rad/s CW)*
 
@@ -1390,6 +1621,8 @@ The Coriolis acceleration is $2\boldsymbol{\omega}\times\mathbf{v}_{\mathrm{rel}
 ![MKB 5/100.](../figures/rigid_body_kinematics/problems/05-100.png){width=50%}
 
 ### Set 18 – Moments of Inertia
+
+[Download the exercises (PDF, Set 18)](https://mech230.github.io/S27/assets/problem_sets/set18_angular_momentum_of_RB.pdf){.btn .btn-primary .btn-sm role="button" download="set18_angular_momentum_of_RB.pdf"}
 
 **1.** [MKB B/4] Integration required. *(ans. $I_{xx}=\frac{3}{10}mr^2$, $I_{yy}=\frac{2}{5}m(r^4+h^2)/(r^2)$)*
 

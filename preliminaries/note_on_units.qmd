@@ -24,12 +24,111 @@ You need to know how to convert **within** one unit system, for example ft to in
 :::
 :::
 
-
 ## Summary
 
-In U.S. customary units, the **slug** is the unit of mass: $1$ slug $= 1$ lb$\cdot$sec$^2$/ft. Use $g = 32.2$ ft/sec$^2$ in U.S. customary units and $g = 9.81$ m/s$^2$ in SI. Keep all variables in the unit system they are given, unless otherwise indicated.
+In this class, we will use both SI and US customary units; see the table at the top of this chapter.
+
+In US customary units, the pound is used both as a unit of force (lbf) and as a unit of mass (lbm). The lbm is the amount of mass which weighs 1 lbf under standard conditions (at a latitude of 45° and at sea level). MKB uses almost exclusively the slug as the unit of mass, $1$ slug $= 1$ lb$\cdot$sec$^2$/ft, and the symbol lb to mean pound force.
+
+Notice that seconds is abbreviated as s in SI units and sec in US customary units.
+
+For the gravitational acceleration, use the values $g = 9.81$ m s$^{-2}$ in SI units and $g = 32.2$ ft sec$^{-2}$ in US customary units.
+
+When solving a problem, keep all variables in the unit system they are given.
+
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 4 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="units-q1" answer="b"}
+**1.** Which of these is a unit of mass in US customary units?
+
+a. lb (as used in MKB)
+b. slug
+c. ft
+d. lb/sec
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+MKB uses lb for the pound force. The slug is the corresponding unit of mass: $1$ slug $= 1$ lb$\cdot$sec$^2$/ft.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="units-q2" answer="c"}
+**2.** A crate has a mass of $10$ slugs. What is its weight on the surface of the Earth?
+
+a. $10$ lb
+b. $98.1$ lb
+c. $322$ lb
+d. $0.311$ lb
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$W = mg = (10)(32.2) = 322$ lb.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="units-q3" answer="b"}
+**3.** A person weighs $161$ lb. What is the person's mass?
+
+a. $161$ slugs
+b. $5$ slugs
+c. $16.4$ slugs
+d. $5184$ slugs
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$m = W/g = 161/32.2 = 5$ slugs. Using $g = 9.81$ here would mix the two unit systems.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="units-q4" answer="a"}
+**4.** Which combination of units is equal to $1$ N?
+
+a. $1$ kg$\cdot$m/s$^2$
+b. $1$ kg$\cdot$m/s
+c. $1$ kg$\cdot$m$^2$/s$^2$
+d. $1$ g$\cdot$m/s$^2$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Force is mass times acceleration, so $1$ N $= 1$ kg$\cdot$m/s$^2$.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**5.** Convert $72$ km/h to m/s, and $30$ mi/h to ft/sec ($1$ mi $= 5280$ ft).
+
+::: {.callout-note title="Answer" collapse="true"}
+$72\cdot\dfrac{1000}{3600} = 20$ m/s, and $30\cdot\dfrac{5280}{3600} = 44$ ft/sec.
+:::
+:::::
+
+::::: {.quiz-question}
+**6.** $v$ is a speed, $h$ a height, $t$ a time, $m$ a mass, and $F$ the magnitude of a force. Which one of these expressions cannot be correct, whatever the problem is? $\;v = \sqrt{2gh}$, $\;v = gh$, $\;t = \sqrt{2h/g}$, $\;F = mv/t$.
+
+::: {.callout-note title="Answer" collapse="true"}
+$v = gh$ cannot be correct: $gh$ has units (m/s$^2$)(m) $=$ m$^2$/s$^2$, which is not a speed. The units of the other three agree on both sides.
+:::
+:::::
+
+::::: {.quiz-question}
+**7.** Calculate the magnitude of the resultant force on **(i)** a $2$ kg block with an acceleration of $3$ m/s$^2$, and **(ii)** a block which weighs $64.4$ lb with an acceleration of $3$ ft/sec$^2$.
+
+::: {.callout-note title="Answer" collapse="true"}
+**(i)** $F = (2)(3) = 6$ N. **(ii)** First find the mass, $m = 64.4/32.2 = 2$ slugs. Then $F = (2)(3) = 6$ lb.
+:::
+:::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 02)](https://mech230.github.io/S27/assets/problem_sets/set02_units.pdf){.btn .btn-primary .btn-sm role="button" download="set02_units.pdf"}
 
 *The following problems are from Set 02 – Units.*
 

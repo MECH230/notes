@@ -558,8 +558,9 @@ window.Quarto = {
    
   <ul>
   <li><a href="#supports-and-reactions" id="toc-supports-and-reactions" class="nav-link active" data-scroll-target="#supports-and-reactions"><span class="header-section-number">2.1</span> Supports and Reactions</a></li>
-  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">2.2</span> Quiz: Check Your Understanding</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">2.3</span> Exercises</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">2.2</span> Summary</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">2.3</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">2.4</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -948,7 +949,7 @@ window.Quarto = {
   .supports-3d .s3-rule { margin-top: 0.4rem; }
   @media (max-width: 600px) { .supports-3d .s3-tests { grid-template-columns: 1fr 1fr; } }
 </style>
-<script src="../animations/supports_3d.js" defer></script>
+<script src="../animations/supports_3d.js" defer=""></script>
 <p>When a body is held by two or more aligned bearings or hinges, their forces alone usually prevent the rotations. In that case, the moments are left out of the free body diagram.</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Think!">
 <div class="callout-header d-flex align-content-center">
@@ -962,7 +963,7 @@ window.Quarto = {
 <div class="callout-body-container callout-body">
 <p><strong>Question:</strong> What is the general rule which encompasses all the above supports and more?</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -971,7 +972,7 @@ window.Quarto = {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Whenever translation in a certain direction is constrained, a constraint force in that direction enforces the constraint. Whenever rotation about a certain axis is constrained, a constraint moment about the same axis results.</p>
 </div>
@@ -995,8 +996,14 @@ window.Quarto = {
 <p>For a massless inextensible string, the tension is the same at all points along the string.</p>
 <p>For a frictionless massless pulley, the tension in the string on either side of the pulley is the same.</p>
 </section>
-<section id="quiz-check-your-understanding" class="level2" data-number="2.2">
-<h2 data-number="2.2" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">2.2</span> Quiz: Check Your Understanding</h2>
+<section id="summary" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="summary"><span class="header-section-number">2.2</span> Summary</h2>
+<p><strong>Constraint forces and moments.</strong> Whenever translation in a certain direction is constrained, a constraint force in that direction enforces the constraint. Whenever rotation about a certain axis is constrained, a constraint moment about the same axis results. This general rule recovers every entry of the usual table of supports (pin, roller, fixed support, smooth surface, cable, …).</p>
+<p><strong>Strings and pulleys.</strong> For a massless inextensible string, the tension is the same at all points along the string. For a frictionless massless pulley, the tension in the string on either side of the pulley is the same.</p>
+<p><strong>Notation.</strong> In print, vectors are denoted by boldface, e.g.&nbsp;<span class="math inline">\({\bf v}\)</span> or <span class="math inline">\({\bf F}\)</span>. In writing, we denote vectors by a line underneath, e.g.&nbsp;<span class="math inline">\(\underline{v}\)</span>, and reserve the top of a vector for other accents.</p>
+</section>
+<section id="quiz-check-your-understanding" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">2.3</span> Quiz: Check Your Understanding</h2>
 <p><em>Gravity acts vertically down; all problems are set up in the vertical plane.</em></p>
 <p>Questions 1 to 7 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
 <div class="quiz-question" data-qid="fbd-q1" data-answer="b">
@@ -1093,324 +1100,6 @@ window.Quarto = {
 <p><strong>8.</strong> A sphere hangs from a cable and rests against a smooth wall. Sketch the directions of the forces that the cable and the wall exert on the sphere.</p>
 <p><img src="../figures/free_body_diagrams/problems/pq8_sphere_setup.svg" class="img-fluid" style="width:16.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk8-contents" aria-controls="callout-sk8" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk8" class="callout-sk8-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/pq8_sphere_fbd.svg" class="img-fluid" style="width:28.0%"></p>
-<p>The cable pulls the sphere along the cable, toward the anchor. The smooth wall pushes the sphere away from the wall, along the normal to the wall.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>9.</strong> A ladder leans against a smooth wall and stands on a smooth floor. Sketch the directions of the forces that the floor and the wall exert on the ladder.</p>
-<p><img src="../figures/free_body_diagrams/problems/pq9_ladder_setup.svg" class="img-fluid" style="width:28.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk9-contents" aria-controls="callout-sk9" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk9" class="callout-sk9-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/pq9_ladder_fbd.svg" class="img-fluid" style="width:31.0%"></p>
-<p>Each smooth contact exerts a force normal to the surface. The floor pushes the ladder up, and the wall pushes it to the left.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>10.</strong> A bar stands on a smooth floor and leans on the smooth corner of a step. Sketch the directions of the forces that the floor and the corner exert on the bar.</p>
-<p><img src="../figures/free_body_diagrams/problems/pq10_step_setup.svg" class="img-fluid" style="width:40.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk10-contents" aria-controls="callout-sk10" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk10" class="callout-sk10-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/pq10_step_fbd.svg" class="img-fluid" style="width:40.0%"></p>
-<p>The force of the floor is normal to the floor. The step touches the bar at a corner, so the force of the corner is normal to the bar.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>11.</strong> The pin at the end of the bar slides in a smooth slot. Sketch the direction of the force that the slot exerts on the pin. Can you tell its sense?</p>
-<p><img src="../figures/free_body_diagrams/problems/pq11_slot_setup.svg" class="img-fluid" style="width:28.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk11-contents" aria-controls="callout-sk11" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk11" class="callout-sk11-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/pq11_slot_fbd.svg" class="img-fluid" style="width:28.0%"></p>
-<p>The force is normal to the slot, because the pin is free to slide along the slot. The slot can push the pin from either side, so the sense is known only after solving.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>12.</strong> The spring is compressed. Sketch the direction of the force that the spring exerts on the block.</p>
-<p><img src="../figures/free_body_diagrams/problems/pq12_spring_setup.svg" class="img-fluid" style="width:38.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk12-contents" aria-controls="callout-sk12" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk12" class="callout-sk12-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/pq12_spring_fbd.svg" class="img-fluid" style="width:41.0%"></p>
-<p>A compressed spring pushes the block away from the wall.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>13.</strong> Two bars are pinned together at <span class="math inline">\(B\)</span>. The force <span class="math inline">\(\mathbf{R}\)</span> that the pin exerts on the left bar is shown. No external force acts on the pin. Sketch the force on the right bar at <span class="math inline">\(B\)</span>.</p>
-<p><img src="../figures/free_body_diagrams/problems/pq13_pinned_setup.svg" class="img-fluid" style="width:42.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk13-contents" aria-controls="callout-sk13" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk13" class="callout-sk13-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/pq13_pinned_fbd.svg" class="img-fluid" style="width:46.0%"></p>
-<p>The force on the right bar is <span class="math inline">\(-\mathbf{R}\)</span>. It has the same magnitude as <span class="math inline">\(\mathbf{R}\)</span> and the opposite direction.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>14.</strong> A block rests on a smooth floor. Its weight <span class="math inline">\(\mathbf{W}\)</span> has magnitude <span class="math inline">\(W = 30\)</span> N. A vertical cable pulls it up with a tension <span class="math inline">\(\mathbf{T}\)</span> of magnitude <span class="math inline">\(T = 10\)</span> N, and the block does not move. Sketch the FBD of the block. Calculate the magnitude <span class="math inline">\(N\)</span> of the normal force, then write the vectors <span class="math inline">\(\mathbf{W}\)</span>, <span class="math inline">\(\mathbf{T}\)</span>, and <span class="math inline">\(\mathbf{N}\)</span>.</p>
-<p><img src="../figures/free_body_diagrams/problems/pq14_block_setup.svg" class="img-fluid" style="width:27.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk14-contents" aria-controls="callout-sk14" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk14" class="callout-sk14-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/pq14_block_fbd.svg" class="img-fluid" style="width:16.0%"></p>
-<p>The block is in equilibrium, so <span class="math inline">\(\mathbf{N} + \mathbf{T} + \mathbf{W} = \mathbf{0}\)</span>. This gives <span class="math inline">\(N + T - W = 0\)</span>, so <span class="math inline">\(N = 30 - 10 = 20\)</span> N. The vectors are <span class="math inline">\(\mathbf{W} = -30\,\mathbf{E}_y\)</span> N, <span class="math inline">\(\mathbf{T} = 10\,\mathbf{E}_y\)</span> N, and <span class="math inline">\(\mathbf{N} = 20\,\mathbf{E}_y\)</span> N. The magnitudes of the normal force and the weight are not equal here.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>15.</strong> A massless rope passes over a massless, frictionless pulley, and both sides of the rope hang vertically. The tension on one side has magnitude <span class="math inline">\(40\)</span> N. What is the magnitude of the tension on the other side? Calculate the total force <span class="math inline">\(\mathbf{F}\)</span> that the rope exerts on the pulley, and its magnitude <span class="math inline">\(F\)</span>.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk15-contents" aria-controls="callout-sk15" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk15" class="callout-sk15-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>The tension on the other side also has magnitude <span class="math inline">\(40\)</span> N. Each side pulls the pulley down with the force <span class="math inline">\(-40\,\mathbf{E}_y\)</span> N, so <span class="math inline">\(\mathbf{F} = -80\,\mathbf{E}_y\)</span> N and <span class="math inline">\(F = 80\)</span> N.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>16.</strong> A block on a smooth surface is attached by a spring to a wall on its left. The spring has <span class="math inline">\(k = 200\)</span> N/m and <span class="math inline">\(\ell_0 = 0.5\)</span> m, and its length is now <span class="math inline">\(x = 0.4\)</span> m. Calculate the spring force <span class="math inline">\(\mathbf{F}_s\)</span> on the block and its magnitude <span class="math inline">\(F_s\)</span>. Does the spring push or pull?</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk16-contents" aria-controls="callout-sk16" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk16" class="callout-sk16-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><span class="math inline">\(\mathbf{F}_s = -k(x-\ell_0)\,\mathbf{E}_x = -200(0.4-0.5)\,\mathbf{E}_x = 20\,\mathbf{E}_x\)</span> N, so <span class="math inline">\(F_s = \|\mathbf{F}_s\| = k|x-\ell_0| = 20\)</span> N. The force points to the right, away from the wall, so the spring pushes the block.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>17.</strong> Why does a smooth pin exert no moment on a bar that moves in the plane?</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk17-contents" aria-controls="callout-sk17" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk17" class="callout-sk17-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>The bar is free to rotate about the pin. Nothing resists the rotation, so there is no reaction moment.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>18.</strong> A student draws the vector <span class="math inline">\(m\mathbf{a}\)</span> on the FBD of a block. What is wrong?</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-sk18-contents" aria-controls="callout-sk18" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-sk18" class="callout-sk18-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>An FBD shows only the forces and moments exerted on the body. The term <span class="math inline">\(m\mathbf{a}\)</span> is not a force. It belongs on the other side of <span class="math inline">\(\mathbf{F} = m\mathbf{a}\)</span>.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section id="exercises" class="level2" data-number="2.3">
-<h2 data-number="2.3" class="anchored" data-anchor-id="exercises"><span class="header-section-number">2.3</span> Exercises</h2>
-<p><em>Problems 3 to 15 are from Set 00 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.</em></p>
-<p><strong>1.</strong> A block of mass <span class="math inline">\(m\)</span> slides on a smooth horizontal surface. It is attached to a wall by a linear spring of stiffness <span class="math inline">\(k\)</span> and unstretched length <span class="math inline">\(\ell_0\)</span>. This system is a simple harmonic oscillator. Draw the FBD of the block when the spring is stretched.</p>
-<p><img src="../figures/free_body_diagrams/problems/p15_setup.svg" class="img-fluid" style="width:55.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-ex15-contents" aria-controls="callout-ex15" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-ex15" class="callout-ex15-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p15_fbd.svg" class="img-fluid" style="width:40.0%"></p>
-<p>The spring is stretched, so it pulls the block toward the wall: <span class="math inline">\(\mathbf{F}_s = -k(x-\ell_0)\,\mathbf{E}_x\)</span>, where <span class="math inline">\(\mathbf{E}_x\)</span> points to the right. If the spring is compressed, <span class="math inline">\(x&lt;\ell_0\)</span> and the same expression gives a force that pushes the block away from the wall.</p>
-</div>
-</div>
-</div>
-<p><strong>2.</strong> A simple pendulum consists of a particle of mass <span class="math inline">\(m\)</span> attached to a fixed point <span class="math inline">\(O\)</span> by a massless inextensible string of length <span class="math inline">\(\ell\)</span>. Draw the FBD of the particle.</p>
-<p><img src="../figures/free_body_diagrams/problems/p16_setup.svg" class="img-fluid" style="width:30.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-ex16-contents" aria-controls="callout-ex16" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-ex16" class="callout-ex16-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p16_fbd.svg" class="img-fluid" style="width:18.0%"></p>
-<p>The tension <span class="math inline">\(\mathbf{T}\)</span> acts along the string, toward <span class="math inline">\(O\)</span>. The weight <span class="math inline">\(\mathbf{W}\)</span> acts vertically down.</p>
-</div>
-</div>
-</div>
-<p><strong>3.</strong> Draw the FBD of the horizontal beam.</p>
-<p><img src="../figures/free_body_diagrams/problems/p1_setup.svg" class="img-fluid" style="width:60.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-ex1-contents" aria-controls="callout-ex1" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-ex1" class="callout-ex1-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p1_fbd.svg" class="img-fluid" style="width:60.0%"></p>
-</div>
-</div>
-</div>
-<p><strong>4.</strong> Draw the FBD of the horizontal beam.</p>
-<p><img src="../figures/free_body_diagrams/problems/p2_setup.svg" class="img-fluid" style="width:50.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p2_fbd.svg" class="img-fluid" style="width:50.0%"></p>
-</div>
-</div>
-</div>
-<p><strong>5.</strong> Draw the FBD of angled beam <span class="math inline">\(AB\)</span>.</p>
-<p><img src="../figures/free_body_diagrams/problems/p3_setup.svg" class="img-fluid" style="width:35.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-ex3-contents" aria-controls="callout-ex3" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-ex3" class="callout-ex3-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p3_fbd.svg" class="img-fluid" style="width:35.0%"></p>
-</div>
-</div>
-</div>
-<p><strong>6.</strong> Draw the FBD of the bar.</p>
-<p><img src="../figures/free_body_diagrams/problems/p4_setup.svg" class="img-fluid" style="width:65.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1422,30 +1111,15 @@ window.Quarto = {
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p4_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+<p><img src="../figures/free_body_diagrams/problems/pq8_sphere_fbd.svg" class="img-fluid" style="width:28.0%"></p>
+<p>The cable pulls the sphere along the cable, toward the anchor. The smooth wall pushes the sphere away from the wall, along the normal to the wall.</p>
 </div>
 </div>
 </div>
-<p><strong>7.</strong> Draw the FBD of beam <span class="math inline">\(AB\)</span>.</p>
-<p><img src="../figures/free_body_diagrams/problems/p5_setup.svg" class="img-fluid" style="width:50.0%"></p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-ex5-contents" aria-controls="callout-ex5" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
 </div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-ex5" class="callout-ex5-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p5_fbd.svg" class="img-fluid" style="width:50.0%"></p>
-</div>
-</div>
-</div>
-<p><strong>8.</strong> Draw the FBDs of disks <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> each separately.</p>
-<p><img src="../figures/free_body_diagrams/problems/p6_setup.svg" class="img-fluid" style="width:40.0%"></p>
+<div class="quiz-question">
+<p><strong>9.</strong> A ladder leans against a smooth wall and stands on a smooth floor. Sketch the directions of the forces that the floor and the wall exert on the ladder.</p>
+<p><img src="../figures/free_body_diagrams/problems/pq9_ladder_setup.svg" class="img-fluid" style="width:28.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -1458,12 +1132,15 @@ window.Quarto = {
 </div>
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p6_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+<p><img src="../figures/free_body_diagrams/problems/pq9_ladder_fbd.svg" class="img-fluid" style="width:31.0%"></p>
+<p>Each smooth contact exerts a force normal to the surface. The floor pushes the ladder up, and the wall pushes it to the left.</p>
 </div>
 </div>
 </div>
-<p><strong>9.</strong> Draw the FBD of the bar.</p>
-<p><img src="../figures/free_body_diagrams/problems/p7_setup.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+<div class="quiz-question">
+<p><strong>10.</strong> A bar stands on a smooth floor and leans on the smooth corner of a step. Sketch the directions of the forces that the floor and the corner exert on the bar.</p>
+<p><img src="../figures/free_body_diagrams/problems/pq10_step_setup.svg" class="img-fluid" style="width:40.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -1476,12 +1153,15 @@ window.Quarto = {
 </div>
 <div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p7_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+<p><img src="../figures/free_body_diagrams/problems/pq10_step_fbd.svg" class="img-fluid" style="width:40.0%"></p>
+<p>The force of the floor is normal to the floor. The step touches the bar at a corner, so the force of the corner is normal to the bar.</p>
 </div>
 </div>
 </div>
-<p><strong>10.</strong> Draw the FBD of bar <span class="math inline">\(AC\)</span>.</p>
-<p><img src="../figures/free_body_diagrams/problems/p8_setup.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+<div class="quiz-question">
+<p><strong>11.</strong> The pin at the end of the bar slides in a smooth slot. Sketch the direction of the force that the slot exerts on the pin. Can you tell its sense?</p>
+<p><img src="../figures/free_body_diagrams/problems/pq11_slot_setup.svg" class="img-fluid" style="width:28.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -1494,12 +1174,15 @@ window.Quarto = {
 </div>
 <div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p8_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+<p><img src="../figures/free_body_diagrams/problems/pq11_slot_fbd.svg" class="img-fluid" style="width:28.0%"></p>
+<p>The force is normal to the slot, because the pin is free to slide along the slot. The slot can push the pin from either side, so the sense is known only after solving.</p>
 </div>
 </div>
 </div>
-<p><strong>11.</strong> Draw the FBD of the horizontal beam. What are the forces acting at <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>?</p>
-<p><img src="../figures/free_body_diagrams/problems/p9_setup.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+<div class="quiz-question">
+<p><strong>12.</strong> The spring is compressed. Sketch the direction of the force that the spring exerts on the block.</p>
+<p><img src="../figures/free_body_diagrams/problems/pq12_spring_setup.svg" class="img-fluid" style="width:38.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -1512,12 +1195,15 @@ window.Quarto = {
 </div>
 <div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p9_fbd.svg" class="img-fluid" style="width:60.0%"></p>
+<p><img src="../figures/free_body_diagrams/problems/pq12_spring_fbd.svg" class="img-fluid" style="width:41.0%"></p>
+<p>A compressed spring pushes the block away from the wall.</p>
 </div>
 </div>
 </div>
-<p><strong>12.</strong> The cylinder of mass <span class="math inline">\(m\)</span> is in equilibrium. What forces act on it? Gravity acts vertically downwards (same direction as the drawn force <span class="math inline">\(\mathbf{P}\)</span>).</p>
-<p><img src="../figures/free_body_diagrams/problems/p10_setup.svg" class="img-fluid" style="width:38.0%"></p>
+</div>
+<div class="quiz-question">
+<p><strong>13.</strong> Two bars are pinned together at <span class="math inline">\(B\)</span>. The force <span class="math inline">\(\mathbf{R}\)</span> that the pin exerts on the left bar is shown. No external force acts on the pin. Sketch the force on the right bar at <span class="math inline">\(B\)</span>.</p>
+<p><img src="../figures/free_body_diagrams/problems/pq13_pinned_setup.svg" class="img-fluid" style="width:42.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -1530,12 +1216,15 @@ window.Quarto = {
 </div>
 <div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p10_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+<p><img src="../figures/free_body_diagrams/problems/pq13_pinned_fbd.svg" class="img-fluid" style="width:46.0%"></p>
+<p>The force on the right bar is <span class="math inline">\(-\mathbf{R}\)</span>. It has the same magnitude as <span class="math inline">\(\mathbf{R}\)</span> and the opposite direction.</p>
 </div>
 </div>
 </div>
-<p><strong>13.</strong> Draw the FBD of the beam.</p>
-<p><img src="../figures/free_body_diagrams/problems/p11_setup.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+<div class="quiz-question">
+<p><strong>14.</strong> A block rests on a smooth floor. Its weight <span class="math inline">\(\mathbf{W}\)</span> has magnitude <span class="math inline">\(W = 30\)</span> N. A vertical cable pulls it up with a tension <span class="math inline">\(\mathbf{T}\)</span> of magnitude <span class="math inline">\(T = 10\)</span> N, and the block does not move. Sketch the FBD of the block. Calculate the magnitude <span class="math inline">\(N\)</span> of the normal force, then write the vectors <span class="math inline">\(\mathbf{W}\)</span>, <span class="math inline">\(\mathbf{T}\)</span>, and <span class="math inline">\(\mathbf{N}\)</span>.</p>
+<p><img src="../figures/free_body_diagrams/problems/pq14_block_setup.svg" class="img-fluid" style="width:27.0%"></p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -1548,12 +1237,14 @@ window.Quarto = {
 </div>
 <div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p11_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+<p><img src="../figures/free_body_diagrams/problems/pq14_block_fbd.svg" class="img-fluid" style="width:16.0%"></p>
+<p>The block is in equilibrium, so <span class="math inline">\(\mathbf{N} + \mathbf{T} + \mathbf{W} = \mathbf{0}\)</span>. This gives <span class="math inline">\(N + T - W = 0\)</span>, so <span class="math inline">\(N = 30 - 10 = 20\)</span> N. The vectors are <span class="math inline">\(\mathbf{W} = -30\,\mathbf{E}_y\)</span> N, <span class="math inline">\(\mathbf{T} = 10\,\mathbf{E}_y\)</span> N, and <span class="math inline">\(\mathbf{N} = 20\,\mathbf{E}_y\)</span> N. The magnitudes of the normal force and the weight are not equal here.</p>
 </div>
 </div>
 </div>
-<p><strong>14.</strong> Draw the FBDs of bars <span class="math inline">\(AB\)</span> and <span class="math inline">\(BC\)</span>.</p>
-<p><img src="../figures/free_body_diagrams/problems/p12_setup.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+<div class="quiz-question">
+<p><strong>15.</strong> A massless rope passes over a massless, frictionless pulley, and both sides of the rope hang vertically. The tension on one side has magnitude <span class="math inline">\(40\)</span> N. What is the magnitude of the tension on the other side? Calculate the total force <span class="math inline">\(\mathbf{F}\)</span> that the rope exerts on the pulley, and its magnitude <span class="math inline">\(F\)</span>.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -1566,14 +1257,15 @@ window.Quarto = {
 </div>
 <div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><img src="../figures/free_body_diagrams/problems/p12_fbd.svg" class="img-fluid" style="width:60.0%"></p>
+<p>The tension on the other side also has magnitude <span class="math inline">\(40\)</span> N. Each side pulls the pulley down with the force <span class="math inline">\(-40\,\mathbf{E}_y\)</span> N, so <span class="math inline">\(\mathbf{F} = -80\,\mathbf{E}_y\)</span> N and <span class="math inline">\(F = 80\)</span> N.</p>
 </div>
 </div>
 </div>
-<p><strong>15.</strong> Draw the FBDs of bars <span class="math inline">\(AC\)</span> and <span class="math inline">\(ED\)</span>.</p>
-<p><img src="../figures/free_body_diagrams/problems/p13_setup.svg" class="img-fluid" style="width:35.0%"></p>
+</div>
+<div class="quiz-question">
+<p><strong>16.</strong> A block on a smooth surface is attached by a spring to a wall on its left. The spring has <span class="math inline">\(k = 200\)</span> N/m and <span class="math inline">\(\ell_0 = 0.5\)</span> m, and its length is now <span class="math inline">\(x = 0.4\)</span> m. Calculate the spring force <span class="math inline">\(\mathbf{F}_s\)</span> on the block and its magnitude <span class="math inline">\(F_s\)</span>. Does the spring push or pull?</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-ex13-contents" aria-controls="callout-ex13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1582,7 +1274,323 @@ window.Quarto = {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-ex13" class="callout-ex13-contents callout-collapse collapse">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\mathbf{F}_s = -k(x-\ell_0)\,\mathbf{E}_x = -200(0.4-0.5)\,\mathbf{E}_x = 20\,\mathbf{E}_x\)</span> N, so <span class="math inline">\(F_s = \|\mathbf{F}_s\| = k|x-\ell_0| = 20\)</span> N. The force points to the right, away from the wall, so the spring pushes the block.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>17.</strong> Why does a smooth pin exert no moment on a bar that moves in the plane?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The bar is free to rotate about the pin. Nothing resists the rotation, so there is no reaction moment.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>18.</strong> A student draws the vector <span class="math inline">\(m\mathbf{a}\)</span> on the FBD of a block. What is wrong?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>An FBD shows only the forces and moments exerted on the body. The term <span class="math inline">\(m\mathbf{a}\)</span> is not a force. It belongs on the other side of <span class="math inline">\(\mathbf{F} = m\mathbf{a}\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="exercises"><span class="header-section-number">2.4</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set00_FBDs.pdf" class="btn btn-primary btn-sm" role="button" download="set00_FBDs.pdf">Download the exercises (PDF, Set 00)</a> Problems 1 to 13 in the PDF are exercises 3 to 15 below, and its problem 14 is an additional one on pulleys.</p>
+<p><em>Problems 3 to 15 are from Set 00 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.</em></p>
+<p><strong>1.</strong> A block of mass <span class="math inline">\(m\)</span> slides on a smooth horizontal surface. It is attached to a wall by a linear spring of stiffness <span class="math inline">\(k\)</span> and unstretched length <span class="math inline">\(\ell_0\)</span>. This system is a simple harmonic oscillator. Draw the FBD of the block when the spring is stretched.</p>
+<p><img src="../figures/free_body_diagrams/problems/p15_setup.svg" class="img-fluid" style="width:55.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p15_fbd.svg" class="img-fluid" style="width:40.0%"></p>
+<p>The spring is stretched, so it pulls the block toward the wall: <span class="math inline">\(\mathbf{F}_s = -k(x-\ell_0)\,\mathbf{E}_x\)</span>, where <span class="math inline">\(\mathbf{E}_x\)</span> points to the right. If the spring is compressed, <span class="math inline">\(x&lt;\ell_0\)</span> and the same expression gives a force that pushes the block away from the wall.</p>
+</div>
+</div>
+</div>
+<p><strong>2.</strong> A simple pendulum consists of a particle of mass <span class="math inline">\(m\)</span> attached to a fixed point <span class="math inline">\(O\)</span> by a massless inextensible string of length <span class="math inline">\(\ell\)</span>. Draw the FBD of the particle.</p>
+<p><img src="../figures/free_body_diagrams/problems/p16_setup.svg" class="img-fluid" style="width:30.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p16_fbd.svg" class="img-fluid" style="width:18.0%"></p>
+<p>The tension <span class="math inline">\(\mathbf{T}\)</span> acts along the string, toward <span class="math inline">\(O\)</span>. The weight <span class="math inline">\(\mathbf{W}\)</span> acts vertically down.</p>
+</div>
+</div>
+</div>
+<p><strong>3.</strong> Draw the FBD of the horizontal beam.</p>
+<p><img src="../figures/free_body_diagrams/problems/p1_setup.svg" class="img-fluid" style="width:60.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p1_fbd.svg" class="img-fluid" style="width:60.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>4.</strong> Draw the FBD of the horizontal beam.</p>
+<p><img src="../figures/free_body_diagrams/problems/p2_setup.svg" class="img-fluid" style="width:50.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p2_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>5.</strong> Draw the FBD of angled beam <span class="math inline">\(AB\)</span>.</p>
+<p><img src="../figures/free_body_diagrams/problems/p3_setup.svg" class="img-fluid" style="width:35.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p3_fbd.svg" class="img-fluid" style="width:35.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>6.</strong> Draw the FBD of the bar.</p>
+<p><img src="../figures/free_body_diagrams/problems/p4_setup.svg" class="img-fluid" style="width:65.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p4_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>7.</strong> Draw the FBD of beam <span class="math inline">\(AB\)</span>.</p>
+<p><img src="../figures/free_body_diagrams/problems/p5_setup.svg" class="img-fluid" style="width:50.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-22" class="callout-22-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p5_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>8.</strong> Draw the FBDs of disks <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> each separately.</p>
+<p><img src="../figures/free_body_diagrams/problems/p6_setup.svg" class="img-fluid" style="width:40.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-23" class="callout-23-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p6_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>9.</strong> Draw the FBD of the bar.</p>
+<p><img src="../figures/free_body_diagrams/problems/p7_setup.svg" class="img-fluid" style="width:50.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-24" class="callout-24-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p7_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>10.</strong> Draw the FBD of bar <span class="math inline">\(AC\)</span>.</p>
+<p><img src="../figures/free_body_diagrams/problems/p8_setup.svg" class="img-fluid" style="width:50.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-25" class="callout-25-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p8_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>11.</strong> Draw the FBD of the horizontal beam. What are the forces acting at <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>?</p>
+<p><img src="../figures/free_body_diagrams/problems/p9_setup.svg" class="img-fluid" style="width:50.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-26" class="callout-26-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p9_fbd.svg" class="img-fluid" style="width:60.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>12.</strong> The cylinder of mass <span class="math inline">\(m\)</span> is in equilibrium. What forces act on it? Gravity acts vertically downwards (same direction as the drawn force <span class="math inline">\(\mathbf{P}\)</span>).</p>
+<p><img src="../figures/free_body_diagrams/problems/p10_setup.svg" class="img-fluid" style="width:38.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-27" class="callout-27-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p10_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>13.</strong> Draw the FBD of the beam.</p>
+<p><img src="../figures/free_body_diagrams/problems/p11_setup.svg" class="img-fluid" style="width:50.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-28" class="callout-28-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p11_fbd.svg" class="img-fluid" style="width:50.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>14.</strong> Draw the FBDs of bars <span class="math inline">\(AB\)</span> and <span class="math inline">\(BC\)</span>.</p>
+<p><img src="../figures/free_body_diagrams/problems/p12_setup.svg" class="img-fluid" style="width:50.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-29" class="callout-29-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><img src="../figures/free_body_diagrams/problems/p12_fbd.svg" class="img-fluid" style="width:60.0%"></p>
+</div>
+</div>
+</div>
+<p><strong>15.</strong> Draw the FBDs of bars <span class="math inline">\(AC\)</span> and <span class="math inline">\(ED\)</span>.</p>
+<p><img src="../figures/free_body_diagrams/problems/p13_setup.svg" class="img-fluid" style="width:35.0%"></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-30" class="callout-30-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><img src="../figures/free_body_diagrams/problems/p13_fbd.svg" class="img-fluid" style="width:60.0%"></p>
 </div>

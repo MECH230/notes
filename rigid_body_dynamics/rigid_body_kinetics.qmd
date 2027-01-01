@@ -223,24 +223,189 @@ https://www.youtube.com/watch?v=1VPfZ_XzisU&t=22s
 
 ## Summary
 
-For $K$ forces and a moment ${\bf M}_e$ acting on a rigid body, the balance laws are:
+**Kinetics of rigid bodies.** A rigid body is subject to Euler's first law, the balance of linear momentum (BoLM), and Euler's second law, the balance of angular momentum (BoAM). The BoLM is written as
 \begin{align}
-    {\bf F} = m\frac{d{\bf v}_C}{dt}, \qquad {\bf M}^O = \dot{\bf H}^O \quad (\text{or equivalently } {\bf M}^C = \dot{\bf H}^C).
+    {\bf F} = m{\bf a}_C,
+\end{align}
+where the resultant force ${\bf F}$ acting on the rigid body is the sum of all forces acting on it.
+
+The BoAM has three equivalent forms. About a fixed point $O$,
+\begin{align}
+    {\bf M}^O = \dot{\bf H}^O,
+\end{align}
+about the center of mass $C$,
+\begin{align}
+    {\bf M}^C = \dot{\bf H}^C,
+\end{align}
+and about any material point $P$ on the body,
+\begin{align}
+    {\bf M}^P = \dot{\bf H}^P+({\bf v}_P-{\bf v}_C)\times{\bf G} = \dot{\bf H}^C+({\bf r}_C-{\bf r}_P)\times m{\bf a}_C.
 \end{align}
 
-For fixed-axis rotation with $\bomega = \omega{\bf E}_z$ and $I_{xz}=I_{yz}=0$:
+Consider a rigid body with $K$ applied forces ${\bf F}_i$ at points with position vectors ${\bf r}_i$ and an applied couple ${\bf M}_e$, then the sum of moments about an arbitrary point $P$ on the body is
 \begin{align}
-    {\bf F} = m\dot{\bf v}_C, \qquad {\bf M} = I_{zz}\dot{\omega}{\bf E}_z.
+    {\bf M}^P = \sum_{i=1}^K({\bf r}_i-{\bf r}_P)\times{\bf F}_i+{\bf M}_e.
 \end{align}
 
-Four classes of applications: (1) purely translational motion ($\bomega=\balpha={\bf 0}$), (2) rigid body with a fixed point, (3) rolling and sliding rigid bodies, (4) imbalanced rotors.
+**The right-hand side of the BoAM** for the case $\bomega = \dot{\theta}{\bf E}_z = \omega{\bf E}_z$ is
+\begin{align}
+    \begin{split}
+        \dot{\bf H}^O &= (I_{xz}^O\dot{\omega}-I_{yz}^O\omega^2){\bf e}_x+(I_{yz}^O\dot{\omega}+I_{xz}^O\omega^2){\bf e}_y+I_{zz}^O\dot{\omega}{\bf E}_z,\\
+        \dot{\bf H}^C &= (I_{xz}^C\dot{\omega}-I_{yz}^C\omega^2){\bf e}_x+(I_{yz}^C\dot{\omega}+I_{xz}^C\omega^2){\bf e}_y+I_{zz}^C\dot{\omega}{\bf E}_z,\\
+        \dot{\bf H}^P &= (I_{xz}^P\dot{\omega}-I_{yz}^P\omega^2){\bf e}_x+(I_{yz}^P\dot{\omega}+I_{xz}^P\omega^2){\bf e}_y+I_{zz}^P\dot{\omega}{\bf E}_z\\
+        &\quad+\frac{d}{dt}\lp({\bf r}_C-{\bf r}_P)\times m{\bf v}_P\rp.
+    \end{split}
+\end{align}
 
-It is important to note that for the second set of applications, the balance law ${\bf M}^O=\dot{\bf H}^O$ is more convenient to use than ${\bf M}=\dot{\bf H}$. The role of ${\bf M}_R$ in these problems is to ensure that the axis of rotation remains ${\bf E}_z$. Finally, the four steps discussed are used as a guide to solving all of the applications.
+**Four classes of applications.** (1) Purely translational motion ($\bomega=\balpha={\bf 0}$), (2) a rigid body with a fixed point, (3) rolling and sliding rigid bodies, and (4) imbalanced rotors. The four steps are used as a guide to solving all of them. For a rigid body with a fixed point $O$, the form ${\bf M}^O=\dot{\bf H}^O$ is more convenient to use than ${\bf M}^C=\dot{\bf H}^C$.
 
+**The linear impulse - linear momentum equation** is
+\begin{align}
+    \int_{t_A}^{t_B}{\bf F}\,dt = {\bf G}(t_B)-{\bf G}(t_A).
+\end{align}
+
+**The angular impulse - angular momentum equations** are, equivalently, about the center of mass $C$,
+\begin{align}
+    \int_{t_A}^{t_B}{\bf M}^C\, dt = {\bf H}^C(t_B)-{\bf H}^C(t_A),
+\end{align}
+and, if there is a fixed point $O$,
+\begin{align}
+    \int_{t_A}^{t_B}{\bf M}^O\, dt = {\bf H}^O(t_B)-{\bf H}^O(t_A).
+\end{align}
+
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 6 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="rbkinetics-q1" answer="b"}
+**1.** A rigid body is in pure translation ($\bomega = \balpha = {\bf 0}$). Which moment must be zero, even if the body is accelerating?
+
+a. The resultant moment about any fixed point.
+b. The resultant moment about the center of mass.
+c. The resultant moment about any point of the body.
+d. The resultant moment about the contact points.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf H}^C = {\bf 0}$ at all times, so ${\bf M}^C = \dot{\bf H}^C = {\bf 0}$. About another point $P$ of the body, ${\bf M}^P = ({\bf r}_C-{\bf r}_P)\times m{\bf a}_C$, which is not zero in general.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbkinetics-q2" answer="a"}
+**2.** A bar rotates about a fixed pin $O$. Why is ${\bf M}^O = \dot{\bf H}^O$ convenient to use?
+
+a. The unknown reaction force at $O$ has no moment about $O$.
+b. The weight has no moment about $O$.
+c. The moment of inertia about $O$ is zero.
+d. It gives the reaction force at $O$ directly.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The reaction at $O$ does not appear, so the equation gives $\alpha$ directly. The reaction is then found from ${\bf F} = m{\bf a}_C$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbkinetics-q3" answer="c"}
+**3.** A rigid plate is at rest on a smooth horizontal table. A horizontal force ${\bf F}$ is applied to it at a point other than its center of mass. What is the initial acceleration of the center of mass?
+
+a. ${\bf 0}$
+b. Less than ${\bf F}/m$, because the plate also rotates
+c. ${\bf F}/m$
+d. It depends on the point of application.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf F} = m{\bf a}_C$ holds wherever the force is applied. The point of application affects only the rotation.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbkinetics-q4" answer="d"}
+**4.** What is the moment of the weight of a rigid body about its center of mass, in a uniform gravitational field?
+
+a. $mg$ times the height of $C$
+b. It depends on the orientation of the body.
+c. $mg$ times half the length of the body
+d. ${\bf 0}$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The weight is equivalent to a single force acting at the center of mass.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbkinetics-q5" answer="a"}
+**5.** A uniform solid disk and a thin hoop are released from rest and roll without slipping down the same incline. Which one reaches the bottom first?
+
+a. The disk.
+b. The hoop.
+c. They arrive together.
+d. It depends on their masses.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$a = \dfrac{g\sin(\beta)}{1+I^C/(mR^2)}$, with $I^C = \frac{1}{2}mR^2$ for the disk and $I^C = mR^2$ for the hoop. The masses and radii cancel.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="rbkinetics-q6" answer="b"}
+**6.** A figure skater spinning about a vertical axis on smooth ice pulls in their arms. Then
+
+a. the angular momentum about the axis increases.
+b. the angular momentum about the axis is conserved and the angular speed increases.
+c. the angular speed is conserved.
+d. the angular momentum about the axis and the angular speed both decrease.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+No external moment acts about the axis, so $I\omega$ is constant. $I$ decreases, so $\omega$ increases.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**7.** A uniform bar of mass $m$ and length $L$ is pinned at its end $O$ and released from rest in the horizontal position. Draw its FBD. Calculate its initial angular acceleration and the reaction force at $O$.
+
+::: {.callout-note title="Answer" collapse="true"}
+The weight acts at the center of the bar, $L/2$ from $O$, and the unknown reaction force acts at $O$. BoAM about $O$: $mg\frac{L}{2} = \frac{1}{3}mL^2\alpha$, so $\alpha = \dfrac{3g}{2L}$, turning the free end downwards. Then $a_C = \alpha\frac{L}{2} = \frac{3}{4}g$ downwards, and the BoLM gives a vertical reaction of $mg-\frac{3}{4}mg = \frac{1}{4}mg$ upwards. The horizontal reaction is zero at this instant, because $\omega = 0$.
+:::
+:::::
+
+::::: {.quiz-question}
+**8.** A uniform disk of mass $m$ and radius $R$ rolls without slipping down an incline of angle $\beta$. Draw its FBD. Find the acceleration of its center and the friction force.
+
+::: {.callout-note title="Answer" collapse="true"}
+The weight acts at the center $C$. The normal force and the friction force, which points up the incline, act at the contact point. Along the incline, $mg\sin(\beta)-F_f = ma$. About $C$, $F_fR = \frac{1}{2}mR^2\alpha$. Rolling gives $a = R\alpha$. Solving, $a = \frac{2}{3}g\sin(\beta)$ and $F_f = \frac{1}{3}mg\sin(\beta)$. The friction is static, so it is not equal to $\mu_sN$ in general.
+:::
+:::::
+
+::::: {.quiz-question}
+**9.** A disk with $m = 10$ kg and $R = 0.2$ m is free to rotate about a fixed axis through its center. A constant moment of $4$ N$\cdot$m is applied for $3$ s, starting from rest. Calculate its final angular speed.
+
+::: {.callout-note title="Answer" collapse="true"}
+$I = \frac{1}{2}(10)(0.2)^2 = 0.2$ kg$\cdot$m$^2$. The angular impulse is $(4)(3) = 12 = I\omega$, so $\omega = 60$ rad/s.
+:::
+:::::
+
+::::: {.quiz-question}
+**10.** A uniform bar of mass $m$ and length $L$ is at rest on a smooth horizontal table. It receives a horizontal impulse of magnitude $J$ at one end, perpendicular to the bar. Calculate the speed of its center of mass and its angular speed just after.
+
+::: {.callout-note title="Answer" collapse="true"}
+$mv_C = J$ gives $v_C = J/m$. About $C$, $\frac{1}{12}mL^2\omega = J\frac{L}{2}$ gives $\omega = \dfrac{6J}{mL}$.
+:::
+:::::
 
 ## Exercises
 
 ### Set 19 – Rigid Body Translation
+
+[Download the exercises (PDF, Set 19)](https://mech230.github.io/S27/assets/problem_sets/set19_RB_translation.pdf){.btn .btn-primary .btn-sm role="button" download="set19_RB_translation.pdf"}
 
 **1.** [MKB 6/6] *(ans. $a=5.66$ m/s$^2$)*
 
@@ -259,6 +424,8 @@ It is important to note that for the second set of applications, the balance law
 ![MKB 6/22.](../figures/rigid_body_kinetics/problems/06-022.png){width=50%}
 
 ### Set 20 – Fixed Point Rotation
+
+[Download the exercises (PDF, Set 20)](https://mech230.github.io/S27/assets/problem_sets/set20_fixed_point_rotation.pdf){.btn .btn-primary .btn-sm role="button" download="set20_fixed_point_rotation.pdf"}
 
 **1.** [MKB 6/29] *(ans. $\alpha=1.193$ rad/s$^2$ CCW, $F_A=769$ N)*
 
@@ -297,6 +464,8 @@ It is important to note that for the second set of applications, the balance law
 
 ### Set 21 – General Plane Motion
 
+[Download the exercises (PDF, Set 21)](https://mech230.github.io/S27/assets/problem_sets/set21_general_plane_motion.pdf){.btn .btn-primary .btn-sm role="button" download="set21_general_plane_motion.pdf"}
+
 **1.** [MKB 6/61] *(ans. $\alpha=48.8$ rad/s$^2$ CW, $\bar a_x=0$, $\bar a_y=5$ m/s$^2$)*
 
 ![MKB 6/61.](../figures/rigid_body_kinetics/problems/06-061.png){width=50%}
@@ -326,6 +495,8 @@ It is important to note that for the second set of applications, the balance law
 
 ### Set 22 – Impulse and Momentum for Rigid Bodies
 
+[Download the exercises (PDF, Set 22)](https://mech230.github.io/S27/assets/problem_sets/set22_RB_impulse_momentum.pdf){.btn .btn-primary .btn-sm role="button" download="set22_RB_impulse_momentum.pdf"}
+
 **1.** [MKB 6/136] *(ans. $\omega=1.811$ rad/s CCW)*
 
 ![MKB 6/136.](../figures/rigid_body_kinetics/problems/06-136.png){width=50%}
@@ -351,6 +522,3 @@ It is important to note that for the second set of applications, the balance law
 ![MKB 6/155.](../figures/rigid_body_kinetics/problems/06-155.png){width=50%}
 
 {{< video https://youtu.be/0N8tDgnrXNA title="Solution – MKB 6/155" >}}
-
-
-

@@ -387,6 +387,14 @@ For a massless inextensible string, the tension is the same at all points along 
 
 For a frictionless massless pulley, the tension in the string on either side of the pulley is the same. 
 
+## Summary
+
+**Constraint forces and moments.** Whenever translation in a certain direction is constrained, a constraint force in that direction enforces the constraint. Whenever rotation about a certain axis is constrained, a constraint moment about the same axis results. This general rule recovers every entry of the usual table of supports (pin, roller, fixed support, smooth surface, cable, ...).
+
+**Strings and pulleys.** For a massless inextensible string, the tension is the same at all points along the string. For a frictionless massless pulley, the tension in the string on either side of the pulley is the same.
+
+**Notation.** In print, vectors are denoted by boldface, e.g. ${\bf v}$ or ${\bf F}$. In writing, we denote vectors by a line underneath, e.g. $\underline{v}$, and reserve the top of a vector for other accents.
+
 ## Quiz: Check Your Understanding
 
 *Gravity acts vertically down; all problems are set up in the vertical plane.*
@@ -631,6 +639,8 @@ An FBD shows only the forces and moments exerted on the body. The term $m\mathbf
 ::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 00)](https://mech230.github.io/S27/assets/problem_sets/set00_FBDs.pdf){.btn .btn-primary .btn-sm role="button" download="set00_FBDs.pdf"} Problems 1 to 13 in the PDF are exercises 3 to 15 below, and its problem 14 is an additional one on pulleys.
 
 *Problems 3 to 15 are from Set 00 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.*
 

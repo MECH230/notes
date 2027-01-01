@@ -254,23 +254,117 @@ The equations of motion in this case (see primer section 1.6) need to be solved 
 
 {{< video https://youtu.be/RMkMK32vqyM title="Solving differential equations numerically in Python" >}}
 
-
 ## Summary
 
-**Balance of linear momentum (BoLM / Newton's 2nd law / Euler's 1st law):**
+**Kinetics of a particle in Cartesian coordinates.** The balance of linear momentum of a particle (also known as Newton's second law or Euler's first law) is
 \begin{align}
-    \mathbf{F} = \dot{\mathbf{G}} = m\mathbf{a}.
+    {\bf F} = \dot{\bf G},
 \end{align}
+where ${\bf F}$ is the sum of the external forces acting on the particle and ${\bf G}=m{\bf v}$ is the linear momentum of the particle. For a constant mass, ${\bf F} = m{\bf a}$.
 
-**The four steps:**
+**The four steps to solving a kinetics problem.** Follow these steps to solve a kinetics problem after reading the given carefully.
 
-1. Choose an origin; draw basis vectors; write and differentiate the position vector $\mathbf{r}$.
-2. Draw the free body diagram; write expressions for all forces.
-3. Write the vector BoLM equation $\sum\mathbf{F} = m\mathbf{a}$.
-4. Project along chosen directions and analyse to answer the question.
+1. Choose an origin and draw the basis vectors. Draw the position vector ${\bf r}$ from the origin to the particle, and differentiate it to obtain the velocity and acceleration vectors.
+2. Draw the free body diagram of the particle and write the expressions of all the forces on the side as applicable.
+3. Write the vector equation of the balance of linear momentum.
+4. Analyze your problem to answer the question. Your analysis will often involve projecting the equations of motion along certain directions.
 
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 4 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="kinetics-q1" answer="b"}
+**1.** The resultant force acting on a particle is ${\bf 0}$. What can you conclude?
+
+a. The particle is at rest.
+b. The velocity vector of the particle is constant.
+c. The speed of the particle is decreasing.
+d. No forces act on the particle.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf F} = m\dot{\bf v} = {\bf 0}$ means that ${\bf v}$ is constant. The particle may be at rest or moving along a straight line at constant speed, and there may be several forces which balance.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="kinetics-q2" answer="c"}
+**2.** A projectile moves without drag. At the highest point of its path, the resultant force acting on it is
+
+a. zero.
+b. horizontal, along its velocity.
+c. $-mg{\bf E}_y$, where ${\bf E}_y$ points upwards.
+d. $mg{\bf E}_y$, where ${\bf E}_y$ points upwards.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The weight is the only force at every point of the path. There is no force along the velocity which “carries” the projectile.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="kinetics-q3" answer="a"}
+**3.** A book rests on a table. By Newton's third law, the reaction to the weight of the book is
+
+a. the gravitational force that the book exerts on the Earth.
+b. the normal force that the table exerts on the book.
+c. the force that the book exerts on the table.
+d. the force that the floor exerts on the table.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+An action and its reaction act on two different bodies. The weight is the force by the Earth on the book, so its reaction is the force by the book on the Earth. The normal force balances the weight because the book does not accelerate (BoLM), not because of the third law.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="kinetics-q4" answer="d"}
+**4.** A person of mass $m$ stands on a scale in an elevator which accelerates upwards with an acceleration of magnitude $a$. What is the magnitude of the normal force that the scale exerts on the person?
+
+a. $mg$
+b. $ma$
+c. $m(g-a)$
+d. $m(g+a)$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Project the BoLM on the upward vertical: $N-mg = ma$.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**5.** The resultant force acting on a $2$ kg particle is ${\bf F} = 6{\bf E}_x-4{\bf E}_y$ N. Calculate its acceleration vector and the magnitude of this vector.
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf a} = {\bf F}/m = 3{\bf E}_x-2{\bf E}_y$ m/s$^2$, with magnitude $\sqrt{13} \approx 3.61$ m/s$^2$.
+:::
+:::::
+
+::::: {.quiz-question}
+**6.** A block of mass $m$ slides down a *smooth* incline which makes an angle $\beta$ with the horizontal. Follow the four steps to find its acceleration and the normal force. Take ${\bf E}_x$ down the incline and ${\bf E}_y$ perpendicular to it, pointing away from the surface.
+
+::: {.callout-note title="Answer" collapse="true"}
+1. ${\bf r} = x{\bf E}_x$ (up to a constant), so ${\bf a} = \ddot{x}{\bf E}_x$.
+2. The FBD has the weight ${\bf W} = mg\sin(\beta){\bf E}_x-mg\cos(\beta){\bf E}_y$, drawn vertically downwards, and the normal force ${\bf N} = N{\bf E}_y$.
+3. ${\bf W}+{\bf N} = m\ddot{x}{\bf E}_x$.
+4. Along ${\bf E}_x$: $\ddot{x} = g\sin(\beta)$. Along ${\bf E}_y$: $N = mg\cos(\beta)$.
+:::
+:::::
+
+::::: {.quiz-question}
+**7.** Sketch the FBD of a projectile subject to gravity and viscous drag, ${\bf F}_D = -c{\bf v}$, **(i)** while it is moving up and to the right, and **(ii)** while it is moving down and to the right. Then write its equations of motion.
+
+::: {.callout-note title="Answer" collapse="true"}
+The weight points vertically downwards in both. The drag force is opposite to ${\bf v}$: **(i)** it points down and to the left, and **(ii)** it points up and to the left. With ${\bf E}_y$ upwards, the equations of motion are the same in both cases, $m\ddot{x} = -c\dot{x}$ and $m\ddot{y} = -mg-c\dot{y}$.
+:::
+:::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 04)](https://mech230.github.io/S27/assets/problem_sets/set04_BoLM.pdf){.btn .btn-primary .btn-sm role="button" download="set04_BoLM.pdf"}
 
 *The following problems are from Set 04 – Balance of Linear Momentum.*
 

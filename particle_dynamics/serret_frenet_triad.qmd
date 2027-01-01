@@ -330,19 +330,147 @@ For plane curves, some texts define the angle $\beta = \beta(s)$ such that:
 \end{align}
 Then $\kappa = \left|\frac{d\beta}{ds}\right|$ and $\frac{d\beta}{ds}$ is the rate of rotation of the triad about ${\bf E}_z$.
 
-
 ## Summary
 
-**Serret–Frenet basis** $\{\mathbf{e}_t,\mathbf{e}_n,\mathbf{e}_b\}$:
+**Kinematics in the Serret-Frenet basis.** Define the Serret-Frenet basis $\{{\bf e}_t,{\bf e}_n,{\bf e}_b\}$ as
 \begin{align}
-    \mathbf{v} &= v\,\mathbf{e}_t, \qquad
-    \mathbf{a} = \dot v\,\mathbf{e}_t + \kappa v^2\,\mathbf{e}_n, \qquad
-    \mathbf{e}_b = \mathbf{e}_t\times\mathbf{e}_n.
+    v = \lnorm{\bf v}\rnorm = \frac{ds}{dt},\quad {\bf e}_t = \frac{{\bf v}}{v},\quad \frac{d{\bf e}_t}{ds} = \kappa{\bf e}_n,\quad{\bf e}_b={\bf e}_t\times{\bf e}_n,\quad\frac{d{\bf e}_b}{ds} = -\tau{\bf e}_n,
 \end{align}
-The curvature is $\kappa=1/\rho$ (radius of curvature $\rho$). The BoLM gives $F_t = m\dot v$ and $F_n = m\kappa v^2$.
+where $\kappa$ is the path's curvature, $\rho = \frac{1}{\kappa}$ is the path's radius of curvature, and $\tau$ is the path's torsion.
 
+The velocity and acceleration vectors in this basis are expressed as
+\begin{align}
+    \begin{split}
+        & {\bf v} = v{\bf e}_t,\\
+        & {\bf a} = \dot{v}{\bf e}_t+\kappa v^2{\bf e}_n.
+    \end{split}
+\end{align}
+
+**Kinetics in the Serret-Frenet basis.** The balance of linear momentum in the Serret-Frenet basis becomes
+\begin{align}
+    \begin{split}
+        {\bf F} &= m{\bf a}\\
+        F_t{\bf e}_t+F_n{\bf e}_n+F_b{\bf e}_b &= m\lp\dot{v}{\bf e}_t+\kappa v^2{\bf e}_n\rp.
+    \end{split}
+\end{align}
+Note that the forces in the binormal direction should always balance out.
+
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 5 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="serret-q1" answer="b"}
+**1.** At a point where the curvature is not zero, the vector ${\bf e}_n$ points
+
+a. along the velocity.
+b. towards the center of curvature of the path.
+c. away from the center of curvature of the path.
+d. along the acceleration.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$d{\bf e}_t/ds = \kappa{\bf e}_n$ with $\kappa > 0$, so ${\bf e}_n$ points to the side towards which the path bends.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="serret-q2" answer="a"}
+**2.** A car speeds up along a straight road. Its acceleration vector is
+
+a. $\dot{v}{\bf e}_t$
+b. $\kappa v^2{\bf e}_n$
+c. $\dot{v}{\bf e}_t+\kappa v^2{\bf e}_n$ with both components nonzero
+d. ${\bf 0}$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+A straight line has $\kappa = 0$, so there is no normal component.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="serret-q3" answer="c"}
+**3.** A particle moves at a constant speed of $10$ m/s around a circle of radius $20$ m. What is the magnitude of its acceleration vector?
+
+a. $0$
+b. $0.5$ m/s$^2$
+c. $5$ m/s$^2$
+d. $200$ m/s$^2$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+$\dot{v} = 0$, but the normal component is $v^2/\rho = 100/20 = 5$ m/s$^2$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="serret-q4" answer="d"}
+**4.** A car of mass $m$ passes the top of a hill with speed $v$. The radius of curvature of the road there is $\rho$. What is the magnitude of the normal force acting on the car?
+
+a. $mg$
+b. $mg+m\dfrac{v^2}{\rho}$
+c. $m\dfrac{v^2}{\rho}$
+d. $mg-m\dfrac{v^2}{\rho}$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+At the top, ${\bf e}_n$ points downwards, so $mg-N = mv^2/\rho$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="serret-q5" answer="b"}
+**5.** What is the component $F_b$ of the resultant force along ${\bf e}_b$?
+
+a. $m\dot{v}$
+b. $0$
+c. $m\kappa v^2$
+d. $m\tau v^2$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+${\bf a}$ has components only along ${\bf e}_t$ and ${\bf e}_n$, so the forces along ${\bf e}_b$ balance.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**6.** Sketch an ellipse in the plane of the page, and a particle moving along it counterclockwise. At three points of your choice, draw ${\bf e}_t$ and ${\bf e}_n$. In what direction does ${\bf e}_b$ point?
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf e}_t$ is tangent to the ellipse in the direction of motion. ${\bf e}_n$ is perpendicular to ${\bf e}_t$ and points to the inside of the ellipse (not towards its center in general). ${\bf e}_b = {\bf e}_t\times{\bf e}_n$ points out of the page at every point.
+:::
+:::::
+
+::::: {.quiz-question}
+**7.** At some instant, a particle has ${\bf v} = 4{\bf E}_x$ m/s and ${\bf a} = 3{\bf E}_x+2{\bf E}_y$ m/s$^2$. Find ${\bf e}_t$, ${\bf e}_n$, $\dot{v}$, and the radius of curvature $\rho$.
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf e}_t = {\bf E}_x$, so $\dot{v} = {\bf a}\cdot{\bf e}_t = 3$ m/s$^2$. The rest of the acceleration is normal: $\kappa v^2{\bf e}_n = 2{\bf E}_y$, so ${\bf e}_n = {\bf E}_y$ and $\rho = v^2/2 = 8$ m.
+:::
+:::::
+
+::::: {.quiz-question}
+**8.** The top of a hill has a radius of curvature of $40$ m. At what speed does a car passing over the top lose contact with the road?
+
+::: {.callout-note title="Answer" collapse="true"}
+Contact is lost when $N = mg-mv^2/\rho = 0$, so $v = \sqrt{g\rho} = \sqrt{(9.81)(40)} = 19.8$ m/s. The answer does not depend on the mass.
+:::
+:::::
+
+::::: {.quiz-question}
+**9.** At which point of the parabola $y = x^2$ ($x$ and $y$ in meters) is the curvature the largest? Calculate the radius of curvature at this point.
+
+::: {.callout-note title="Answer" collapse="true"}
+$\kappa = \dfrac{|y''|}{(1+y'^2)^{3/2}} = \dfrac{2}{(1+4x^2)^{3/2}}$ is the largest at $x = 0$, where $\kappa = 2$ m$^{-1}$ and $\rho = 0.5$ m.
+:::
+:::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 07)](https://mech230.github.io/S27/assets/problem_sets/set07_serret_frenet.pdf){.btn .btn-primary .btn-sm role="button" download="set07_serret_frenet.pdf"}
 
 *The following problems are from Set 07 – The Serret–Frenet Basis.*
 

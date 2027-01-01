@@ -565,7 +565,8 @@ window.Quarto = {
   <li><a href="#kinetics-balance-of-angular-momentum" id="toc-kinetics-balance-of-angular-momentum" class="nav-link" data-scroll-target="#kinetics-balance-of-angular-momentum"><span class="header-section-number">16.6</span> Kinetics: Balance of Angular Momentum</a></li>
   <li><a href="#work-energy-theorem" id="toc-work-energy-theorem" class="nav-link" data-scroll-target="#work-energy-theorem"><span class="header-section-number">16.7</span> Work-Energy Theorem</a></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">16.8</span> Summary</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">16.9</span> Exercises</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">16.9</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">16.10</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -934,33 +935,159 @@ window.Quarto = {
 </section>
 <section id="summary" class="level2" data-number="16.8">
 <h2 data-number="16.8" class="anchored" data-anchor-id="summary"><span class="header-section-number">16.8</span> Summary</h2>
-<p><strong>Kinematics of a system of particles</strong></p>
-<p>Consider a system of <span class="math inline">\(n\)</span> particles each with mass <span class="math inline">\(m_i\)</span> and with position vector <span class="math inline">\({\bf r}_i\)</span> from the origin. The total mass of the system of particles is <span class="math inline">\(m = \sum_{i=1}^n m_i\)</span>. The center of mass of the system of particles <span class="math inline">\(C\)</span> is defined to be located at <span class="math display">\[\begin{align}
+<p><strong>Kinematics of a system of particles.</strong> Consider a system of <span class="math inline">\(n\)</span> particles, each with mass <span class="math inline">\(m_i\)</span> and with position vector <span class="math inline">\({\bf r}_i\)</span> from the origin. The total mass of the system of particles is <span class="math inline">\(m = \sum_{i=1}^n m_i\)</span>.</p>
+<p>The center of mass <span class="math inline">\(C\)</span> of the system of particles is defined to be located at <span class="math display">\[\begin{align}
     {\bf r}_C = \frac{\sum_{i=1}^n m_i{\bf r}_i}{m}.
-\end{align}\]</span> The velocity and acceleration of the center of mass are then obtained by differentiation <span class="math inline">\({\bf r}_C\)</span>. <span class="math display">\[\begin{align}
+\end{align}\]</span> The velocity and acceleration of the center of mass are then obtained by differentiating <span class="math inline">\({\bf r}_C\)</span>, <span class="math display">\[\begin{align}
     {\bf v}_C = \frac{\sum_{i=1}^n m_i{\bf v}_i}{m},\quad\text{and}\quad{\bf a}_C = \frac{\sum_{i=1}^n m_i{\bf a}_i}{m}.
-\end{align}\]</span> The linear momentum of a system of particles is the sum of the linear momenta of its constituents which is also the linear momentum of the center of mass <span class="math display">\[\begin{align}
+\end{align}\]</span></p>
+<p>The linear momentum of a system of particles is the sum of the linear momenta of its constituents, which is also the linear momentum of the center of mass, <span class="math display">\[\begin{align}
     {\bf G} = \sum_{i=1}^n{\bf G}_i = m{\bf v}_C.
-\end{align}\]</span> The angular momentum of a system of particles about point <span class="math inline">\(P\)</span> is the sum of the angular momenta of its constituents about <span class="math inline">\(P\)</span> <span class="math display">\[\begin{align}
+\end{align}\]</span></p>
+<p>The angular momentum of a system of particles about point <span class="math inline">\(P\)</span> is the sum of the angular momenta of its constituents about <span class="math inline">\(P\)</span>, <span class="math display">\[\begin{align}
     {\bf H}^P = \sum_{i=1}^n\lp{\bf r}_i-{\bf r}_P\rp\times m_i{\bf v}_i.
 \end{align}\]</span> This expression can be rewritten as <span class="math display">\[\begin{align}
-    {\bf H}^P = {\bf H} + ({\bf r}-{\bf r}_P)\times {\bf G}.
+    {\bf H}^P = {\bf H}^C + ({\bf r}_C-{\bf r}_P)\times {\bf G},
 \end{align}\]</span> where the angular momentum <span class="math inline">\({\bf H}^C\)</span> of the system about the center of mass can be written equivalently as <span class="math display">\[\begin{align}
-    {\bf H} =  \sum_{i=1}^n({\bf r}_i-{\bf r}_C)\times m_k{\bf v}_i= \sum_{i=1}^n({\bf r}_i-{\bf r}_C)\times m_i({\bf v}_i-{\bf v}_C).
-\end{align}\]</span> The kinetic energy of the system of particles is the sum of the kinetic energies of its constituents. This is not equal to the <span class="math inline">\(\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C\)</span>. <span class="math display">\[\begin{align}
-    T = \sum_{i=1}^nT_i = \sum_{i=1}^n\frac{1}{2}m_i{\bf v}_i\cdot{\bf v}_i = \frac{1}{2}m{\bf v}_C\cdot{\bf v}_C + \frac{1}{2}\sum_{i=1}^nm_k({\bf v}_i-{\bf v}_C)\cdot({\bf v}_i-{\bf v}_C).
+    {\bf H}^C = \sum_{i=1}^n({\bf r}_i-{\bf r}_C)\times m_i{\bf v}_i= \sum_{i=1}^n({\bf r}_i-{\bf r}_C)\times m_i({\bf v}_i-{\bf v}_C).
 \end{align}\]</span></p>
-<p><strong>Kinetics of a system of particles</strong></p>
-<p>The balance of linear momentum for a system of particles is obtained by adding the balance of linear momenta of the individual particles <span class="math inline">\({\bf F}_i = m_i{\bf a}_i\)</span> <span class="math display">\[\begin{align}
-    {\bf F} = \sum{\bf F}_i = \sum m_i{\bf a}_i = m{\bf a}_c.
-\end{align}\]</span> Here, <span class="math inline">\({\bf F}\)</span> is the net external force acting on the system. The balance of angular momentum of a system of particles about any point <span class="math inline">\(P\)</span> is <span class="math display">\[\begin{align}
-    \dot{\bf H}^P = {\bf M}^P-{\bf v}^P\times{\bf G}.
-\end{align}\]</span> If <span class="math inline">\(P\)</span> is a fixed point <span class="math inline">\(O\)</span>, then this equation simplifies to <span class="math inline">\({\bf M}^O=\dot{\bf H}^O\)</span>. If <span class="math inline">\(P\)</span> is the center of mass <span class="math inline">\(C\)</span>, then this equation simplifies to <span class="math inline">\({\bf M}^C = \dot{\bf H}^C\)</span>. The work-energy theorem for a system of particles is the sum of the work-energy theorems of the individual particles <span class="math display">\[\begin{align}
-    \sum \dot{T}_i = \sum {\bf F}_i\cdot{\bf v}_i.
-\end{align}\]</span> Now that different points in the system have different displacements/velocities, it is important to note that the work of a force <span class="math inline">\(i\)</span> is obtained by dotting <span class="math inline">\({\bf F}_i\)</span> with the velocity/displacement of its point of application.</p>
+<p>The kinetic energy of the system of particles is the sum of the kinetic energies of its constituents. In general, this is not equal to <span class="math inline">\(\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C\)</span>: <span class="math display">\[\begin{align}
+    T = \sum_{i=1}^nT_i = \sum_{i=1}^n\frac{1}{2}m_i{\bf v}_i\cdot{\bf v}_i = \frac{1}{2}m{\bf v}_C\cdot{\bf v}_C + \frac{1}{2}\sum_{i=1}^nm_i({\bf v}_i-{\bf v}_C)\cdot({\bf v}_i-{\bf v}_C).
+\end{align}\]</span></p>
+<p><strong>Kinetics of a system of particles.</strong> The balance of linear momentum for a system of particles is obtained by adding the balances of linear momentum of the individual particles, <span class="math inline">\({\bf F}_i = m_i{\bf a}_i\)</span>, <span class="math display">\[\begin{align}
+    {\bf F} = \sum_{i=1}^n{\bf F}_i = \sum_{i=1}^n m_i{\bf a}_i = m{\bf a}_C.
+\end{align}\]</span> Here, <span class="math inline">\({\bf F}\)</span> is the net external force acting on the system.</p>
+<p>The balance of angular momentum of a system of particles about any point <span class="math inline">\(P\)</span> is <span class="math display">\[\begin{align}
+    \dot{\bf H}^P = {\bf M}^P-{\bf v}_P\times{\bf G}.
+\end{align}\]</span> If <span class="math inline">\(P\)</span> is a fixed point <span class="math inline">\(O\)</span>, then this equation simplifies to <span class="math inline">\({\bf M}^O=\dot{\bf H}^O\)</span>. If <span class="math inline">\(P\)</span> is the center of mass <span class="math inline">\(C\)</span>, then this equation simplifies to <span class="math inline">\({\bf M}^C = \dot{\bf H}^C\)</span>.</p>
+<p>The work-energy theorem for a system of particles is the sum of the work-energy theorems of the individual particles, <span class="math display">\[\begin{align}
+    \sum_{i=1}^n \dot{T}_i = \sum_{i=1}^n {\bf F}_i\cdot{\bf v}_i.
+\end{align}\]</span> Now that different points in the system have different displacements/velocities, it is important to note that the work of a force <span class="math inline">\({\bf F}_i\)</span> is obtained by dotting <span class="math inline">\({\bf F}_i\)</span> with the velocity/displacement of its point of application.</p>
 </section>
-<section id="exercises" class="level2" data-number="16.9">
-<h2 data-number="16.9" class="anchored" data-anchor-id="exercises"><span class="header-section-number">16.9</span> Exercises</h2>
+<section id="quiz-check-your-understanding" class="level2" data-number="16.9">
+<h2 data-number="16.9" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">16.9</span> Quiz: Check Your Understanding</h2>
+<p>Questions 1 to 5 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
+<div class="quiz-question" data-qid="system-q1" data-answer="b">
+<p><strong>1.</strong> The internal forces of a system of particles are equal and opposite in pairs. They cannot change</p>
+<ol type="a">
+<li>the kinetic energy of the system.</li>
+<li>the linear momentum of the system.</li>
+<li>the velocity of each particle.</li>
+<li>the distance between the particles.</li>
+</ol>
+<div class="quiz-explanation">
+<p>The internal forces cancel in the sum, so <span class="math inline">\({\bf F} = m{\bf a}_C\)</span> involves only the external forces. Internal forces can do work, for example the force of a spring connecting two particles.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="system-q2" data-answer="c">
+<p><strong>2.</strong> A <span class="math inline">\(1\)</span> kg particle is at the origin and a <span class="math inline">\(3\)</span> kg particle is at <span class="math inline">\(4{\bf E}_x\)</span> m. Where is the center of mass?</p>
+<ol type="a">
+<li><span class="math inline">\(1{\bf E}_x\)</span> m</li>
+<li><span class="math inline">\(2{\bf E}_x\)</span> m</li>
+<li><span class="math inline">\(3{\bf E}_x\)</span> m</li>
+<li><span class="math inline">\(4{\bf E}_x\)</span> m</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\({\bf r}_C = \dfrac{(1){\bf 0}+(3)(4{\bf E}_x)}{4} = 3{\bf E}_x\)</span> m, closer to the heavier particle.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="system-q3" data-answer="d">
+<p><strong>3.</strong> The kinetic energy of a system of particles of total mass <span class="math inline">\(m\)</span> is</p>
+<ol type="a">
+<li>always equal to <span class="math inline">\(\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C\)</span>.</li>
+<li>always smaller than <span class="math inline">\(\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C\)</span>.</li>
+<li>zero if <span class="math inline">\({\bf v}_C = {\bf 0}\)</span>.</li>
+<li>at least <span class="math inline">\(\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C\)</span>.</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(T\)</span> is <span class="math inline">\(\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C\)</span> plus the kinetic energy of the motion relative to <span class="math inline">\(C\)</span>, which is never negative.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="system-q4" data-answer="a">
+<p><strong>4.</strong> For which choices of the point <span class="math inline">\(P\)</span> does <span class="math inline">\(\dot{\bf H}^P = {\bf M}^P\)</span> always hold?</p>
+<ol type="a">
+<li>A fixed point or the center of mass.</li>
+<li>Any point.</li>
+<li>Only the center of mass.</li>
+<li>Any point which moves with one of the particles.</li>
+</ol>
+<div class="quiz-explanation">
+<p>In general, <span class="math inline">\(\dot{\bf H}^P = {\bf M}^P-{\bf v}_P\times{\bf G}\)</span>. The last term vanishes if <span class="math inline">\({\bf v}_P = {\bf 0}\)</span>, or if <span class="math inline">\(P = C\)</span> because <span class="math inline">\({\bf G} = m{\bf v}_C\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="system-q5" data-answer="c">
+<p><strong>5.</strong> Two skaters are at rest on smooth ice. They push each other and move apart. Their center of mass</p>
+<ol type="a">
+<li>moves with the heavier skater.</li>
+<li>moves with the lighter skater.</li>
+<li>stays at rest.</li>
+<li>moves with constant, nonzero velocity.</li>
+</ol>
+<div class="quiz-explanation">
+<p>There is no horizontal external force, so <span class="math inline">\({\bf v}_C\)</span> keeps its initial value, <span class="math inline">\({\bf 0}\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>6.</strong> A <span class="math inline">\(1\)</span> kg particle has velocity <span class="math inline">\(4{\bf E}_x\)</span> m/s and a <span class="math inline">\(3\)</span> kg particle is at rest. Calculate <span class="math inline">\({\bf v}_C\)</span>, <span class="math inline">\({\bf G}\)</span>, <span class="math inline">\(T\)</span>, and the part of <span class="math inline">\(T\)</span> due to the motion relative to <span class="math inline">\(C\)</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\({\bf v}_C = {\bf E}_x\)</span> m/s, <span class="math inline">\({\bf G} = 4{\bf E}_x\)</span> kg<span class="math inline">\(\cdot\)</span>m/s, and <span class="math inline">\(T = \frac{1}{2}(1)(4)^2 = 8\)</span> J. Since <span class="math inline">\(\frac{1}{2}m{\bf v}_C\cdot{\bf v}_C = \frac{1}{2}(4)(1)^2 = 2\)</span> J, the relative part is <span class="math inline">\(6\)</span> J. Check: <span class="math inline">\(\frac{1}{2}(1)(3)^2+\frac{1}{2}(3)(1)^2 = 6\)</span> J.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>7.</strong> A shell explodes in midair. Ignore drag. Sketch the path of its center of mass before and after the explosion, until the first fragment hits the ground.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The path is one parabola, as if the explosion never happened. The forces of the explosion are internal, and the only external force is the weight, so <span class="math inline">\({\bf a}_C = -g{\bf E}_y\)</span> throughout.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>8.</strong> A pendulum swings from a cart which is free to roll on smooth horizontal rails. Draw the FBD of the system (cart and pendulum together). Which quantities are conserved?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The external forces are the two weights and the vertical normal forces of the rails. The tension is internal and is not drawn. There is no horizontal external force, so <span class="math inline">\({\bf G}\cdot{\bf E}_x\)</span> is conserved. The energy of the system is also conserved: the normal forces do no work, the weights are conservative, and the total work of the tension on the two bodies is zero because the string is inextensible. The linear momentum and energy of the pendulum alone are not conserved.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="16.10">
+<h2 data-number="16.10" class="anchored" data-anchor-id="exercises"><span class="header-section-number">16.10</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set14_systems_of_particles.pdf" class="btn btn-primary btn-sm" role="button" download="set14_systems_of_particles.pdf">Download the exercises (PDF, Set 14)</a></p>
 <p><em>The following problems are from Set 14 – System of Particles.</em></p>
 <p><strong>1.</strong> [MKB 3/168] Show that during the (very brief) collision, the linear momentum of the bullet–pendulum system is conserved. <em>(ans. <span class="math inline">\(\theta=20.7^\circ\)</span>, <span class="math inline">\(n=99.8\%\)</span>)</em></p>
 <div class="quarto-figure quarto-figure-center">

@@ -572,7 +572,8 @@ window.Quarto = {
   <li><a href="#constant-acceleration" id="toc-constant-acceleration" class="nav-link" data-scroll-target="#constant-acceleration"><span class="header-section-number">5.4.5</span> Constant Acceleration</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">5.5</span> Summary</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">5.6</span> Exercises</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">5.6</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">5.7</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -1097,15 +1098,166 @@ v^2(s)-v^2(s_0)
 </section>
 <section id="summary" class="level2" data-number="5.5">
 <h2 data-number="5.5" class="anchored" data-anchor-id="summary"><span class="header-section-number">5.5</span> Summary</h2>
-<p><strong>Kinematics in Cartesian coordinates:</strong> <span class="math display">\[\begin{align}
-    \mathbf{r} &amp;= x\mathbf{E}_x + y\mathbf{E}_y + z\mathbf{E}_z, \\
-    \mathbf{v} &amp;= \dot{x}\mathbf{E}_x + \dot{y}\mathbf{E}_y + \dot{z}\mathbf{E}_z, \\
-    \mathbf{a} &amp;= \ddot{x}\mathbf{E}_x + \ddot{y}\mathbf{E}_y + \ddot{z}\mathbf{E}_z.
+<p><strong>Kinematics in Cartesian coordinates.</strong> The position, velocity, and acceleration vectors of a particle expressed in Cartesian coordinates are respectively <span class="math display">\[\begin{align}
+    \begin{split}
+        &amp; {\bf r} = x{\bf E}_x+y{\bf E}_y+z{\bf E}_z,\\
+        &amp; {\bf v} = v_x{\bf E}_x+v_y{\bf E}_y+v_z{\bf E}_z = \dot{x}{\bf E}_x+\dot{y}{\bf E}_y+\dot{z}{\bf E}_z,\\
+        &amp; {\bf a} = a_x{\bf E}_x+a_y{\bf E}_y+a_z{\bf E}_z = \ddot{x}{\bf E}_x+\ddot{y}{\bf E}_y+\ddot{z}{\bf E}_z.
+    \end{split}
 \end{align}\]</span></p>
-<p><strong>Rectilinear motion</strong> (along <span class="math inline">\(\mathbf{E}_x\)</span>): <span class="math inline">\(\mathbf{r}=x\mathbf{E}_x\)</span>, <span class="math inline">\(\mathbf{v}=\dot{x}\mathbf{E}_x\)</span>, <span class="math inline">\(\mathbf{a}=\ddot{x}\mathbf{E}_x\)</span>, and <span class="math inline">\(a = v\,dv/dx\)</span>.</p>
+<p><strong>Rectilinear motion.</strong> Consider the rectilinear motion of a particle in the direction of <span class="math inline">\({\bf E}_x\)</span>: <span class="math display">\[\begin{align}
+    \begin{split}
+        &amp; {\bf r} = x{\bf E}_x,\\
+        &amp; {\bf v} = v{\bf E}_x = \dot{x}{\bf E}_x,\\
+        &amp; {\bf a} = a{\bf E}_x = \ddot{x}{\bf E}_x.
+    \end{split}
+\end{align}\]</span> We can then relate the position, velocity, and acceleration of the particle through an expression without explicit dependence on time, <span class="math display">\[\begin{align}
+    a = \frac{dv}{dt} = \frac{dv}{dx}\frac{dx}{dt} = v\frac{dv}{dx}.
+\end{align}\]</span></p>
 </section>
-<section id="exercises" class="level2" data-number="5.6">
-<h2 data-number="5.6" class="anchored" data-anchor-id="exercises"><span class="header-section-number">5.6</span> Exercises</h2>
+<section id="quiz-check-your-understanding" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">5.6</span> Quiz: Check Your Understanding</h2>
+<p>Questions 1 to 5 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
+<div class="quiz-question" data-qid="kinematics-q1" data-answer="a">
+<p><strong>1.</strong> At any instant when a particle is moving, its velocity vector is</p>
+<ol type="a">
+<li>tangent to its path.</li>
+<li>normal to its path.</li>
+<li>along its position vector.</li>
+<li>along its acceleration vector.</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\({\bf v} = \dfrac{ds}{dt}{\bf e}_t\)</span>, where <span class="math inline">\({\bf e}_t\)</span> is the unit tangent vector to the path.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="kinematics-q2" data-answer="b">
+<p><strong>2.</strong> A particle moves along <span class="math inline">\({\bf E}_x\)</span> with <span class="math inline">\(x(t) = t^3-6t^2\)</span> m, where <span class="math inline">\(t\)</span> is in seconds. At what time <span class="math inline">\(t&gt;0\)</span> is it instantaneously at rest?</p>
+<ol type="a">
+<li><span class="math inline">\(2\)</span> s</li>
+<li><span class="math inline">\(4\)</span> s</li>
+<li><span class="math inline">\(6\)</span> s</li>
+<li><span class="math inline">\(12\)</span> s</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(\dot{x} = 3t^2-12t = 3t(t-4)\)</span> vanishes at <span class="math inline">\(t = 4\)</span> s. At <span class="math inline">\(t=2\)</span> s the acceleration vanishes, and at <span class="math inline">\(t = 6\)</span> s the particle is back at <span class="math inline">\(x=0\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="kinematics-q3" data-answer="c">
+<p><strong>3.</strong> In rectilinear motion, the acceleration is given as a function of the speed, <span class="math inline">\(a = -kv\)</span>. Which equation should you integrate to find the speed <span class="math inline">\(v\)</span> as a function of the displacement <span class="math inline">\(x\)</span>?</p>
+<ol type="a">
+<li><span class="math inline">\(\dfrac{dv}{dx} = -kv\)</span></li>
+<li><span class="math inline">\(\dfrac{dx}{dt} = -kv\)</span></li>
+<li><span class="math inline">\(v\dfrac{dv}{dx} = -kv\)</span></li>
+<li><span class="math inline">\(\dfrac{dv}{dt} = -kx\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>Use the identity <span class="math inline">\(a = v\,dv/dx\)</span>, which does not involve time. Here it gives <span class="math inline">\(dv/dx = -k\)</span>, so the speed decreases linearly with the displacement.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="kinematics-q4" data-answer="d">
+<p><strong>4.</strong> A ball is thrown straight up. Ignore drag. At the highest point of its path,</p>
+<ol type="a">
+<li><span class="math inline">\({\bf v} = {\bf 0}\)</span> and <span class="math inline">\({\bf a} = {\bf 0}\)</span>.</li>
+<li><span class="math inline">\({\bf v} \neq {\bf 0}\)</span> and <span class="math inline">\({\bf a} = {\bf 0}\)</span>.</li>
+<li><span class="math inline">\({\bf v} \neq {\bf 0}\)</span> and <span class="math inline">\({\bf a}\)</span> points downwards.</li>
+<li><span class="math inline">\({\bf v} = {\bf 0}\)</span> and <span class="math inline">\({\bf a}\)</span> points downwards.</li>
+</ol>
+<div class="quiz-explanation">
+<p>The velocity is zero for an instant, but it is changing: the acceleration is <span class="math inline">\(-g{\bf E}_y\)</span> during the whole flight.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="kinematics-q5" data-answer="c">
+<p><strong>5.</strong> The position vector of a particle is <span class="math inline">\({\bf r} = 3t{\bf E}_x+4t{\bf E}_y\)</span> m, where <span class="math inline">\(t\)</span> is in seconds. What is its speed?</p>
+<ol type="a">
+<li><span class="math inline">\(7\)</span> m/s</li>
+<li><span class="math inline">\(5t\)</span> m/s</li>
+<li><span class="math inline">\(5\)</span> m/s</li>
+<li><span class="math inline">\(25\)</span> m/s</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\({\bf v} = 3{\bf E}_x+4{\bf E}_y\)</span> m/s, and the speed is its magnitude, <span class="math inline">\(\sqrt{3^2+4^2} = 5\)</span> m/s.</p>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>6.</strong> The position vector of a particle is <span class="math inline">\({\bf r} = 2t{\bf E}_x+t^2{\bf E}_y\)</span> m, where <span class="math inline">\(t\)</span> is in seconds. Calculate <span class="math inline">\({\bf v}\)</span>, <span class="math inline">\({\bf a}\)</span>, the speed, and the unit tangent vector <span class="math inline">\({\bf e}_t\)</span> at <span class="math inline">\(t = 1\)</span> s.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\({\bf v} = 2{\bf E}_x+2t{\bf E}_y\)</span> and <span class="math inline">\({\bf a} = 2{\bf E}_y\)</span>. At <span class="math inline">\(t = 1\)</span> s, <span class="math inline">\({\bf v} = 2{\bf E}_x+2{\bf E}_y\)</span> m/s, <span class="math inline">\({\bf a} = 2{\bf E}_y\)</span> m/s<span class="math inline">\(^2\)</span>, the speed is <span class="math inline">\(2\sqrt{2} \approx 2.83\)</span> m/s, and <span class="math inline">\({\bf e}_t = \dfrac{1}{\sqrt{2}}({\bf E}_x+{\bf E}_y)\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>7.</strong> Sketch the path of the particle in the previous question for <span class="math inline">\(t \geq 0\)</span>. At <span class="math inline">\(t = 1\)</span> s, draw <span class="math inline">\({\bf r}\)</span>, <span class="math inline">\({\bf v}\)</span>, and <span class="math inline">\({\bf a}\)</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>With <span class="math inline">\(x = 2t\)</span> and <span class="math inline">\(y = t^2\)</span>, the path is the parabola <span class="math inline">\(y = x^2/4\)</span>, starting at the origin. At <span class="math inline">\(t=1\)</span> s the particle is at <span class="math inline">\((2,1)\)</span>: <span class="math inline">\({\bf r}\)</span> goes from the origin to this point, <span class="math inline">\({\bf v}\)</span> is tangent to the parabola at <span class="math inline">\(45^\circ\)</span> above <span class="math inline">\({\bf E}_x\)</span>, and <span class="math inline">\({\bf a}\)</span> points vertically upwards. Notice that <span class="math inline">\({\bf a}\)</span> is not tangent to the path.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>8.</strong> A car moving at <span class="math inline">\(20\)</span> m/s brakes with a constant deceleration of <span class="math inline">\(5\)</span> m/s<span class="math inline">\(^2\)</span>. What distance does it travel before it stops?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Integrate <span class="math inline">\(v\,dv = a\,dx\)</span>: <span class="math inline">\(\;0-\frac{1}{2}(20)^2 = -5\,\Delta x\)</span>, so <span class="math inline">\(\Delta x = 40\)</span> m.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>9.</strong> For the motion <span class="math inline">\(x(t) = t^3-6t^2\)</span> m, calculate the displacement and the distance traveled between <span class="math inline">\(t=0\)</span> and <span class="math inline">\(t = 6\)</span> s.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(x(0) = 0\)</span> and <span class="math inline">\(x(6) = 0\)</span>, so the displacement is <span class="math inline">\({\bf 0}\)</span>. The particle turns around at <span class="math inline">\(t = 4\)</span> s, where <span class="math inline">\(x(4) = -32\)</span> m, so the distance traveled is <span class="math inline">\(32+32 = 64\)</span> m.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="5.7">
+<h2 data-number="5.7" class="anchored" data-anchor-id="exercises"><span class="header-section-number">5.7</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set03_rectilinear_motion.pdf" class="btn btn-primary btn-sm" role="button" download="set03_rectilinear_motion.pdf">Download the exercises (PDF, Set 03)</a></p>
 <p><em>The following problems are from Set 03 – Rectilinear Motion.</em></p>
 <p><strong>1.</strong> [MKB 2/24] Solve <span class="math inline">\(a(x)\)</span> as a piecewise function. <em>(ans. <span class="math inline">\(v = 8\)</span> ft/sec)</em></p>
 <div class="quarto-figure quarto-figure-center">

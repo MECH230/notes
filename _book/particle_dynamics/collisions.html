@@ -568,8 +568,9 @@ window.Quarto = {
   <li><a href="#example-the-most-general-planar-impact-problem" id="toc-example-the-most-general-planar-impact-problem" class="nav-link" data-scroll-target="#example-the-most-general-planar-impact-problem"><span class="header-section-number">15.3</span> Example: The Most General Planar Impact Problem</a></li>
   <li><a href="#energy-loss-during-impact" id="toc-energy-loss-during-impact" class="nav-link" data-scroll-target="#energy-loss-during-impact"><span class="header-section-number">15.4</span> Energy Loss During Impact</a></li>
   <li><a href="#negative-values-of-the-coefficient-of-restitution" id="toc-negative-values-of-the-coefficient-of-restitution" class="nav-link" data-scroll-target="#negative-values-of-the-coefficient-of-restitution"><span class="header-section-number">15.5</span> Negative Values of the Coefficient of Restitution</a></li>
-  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">15.6</span> Quiz: Check Your Understanding</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">15.7</span> Exercises</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">15.6</span> Summary</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">15.7</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">15.8</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
@@ -888,8 +889,23 @@ window.Quarto = {
 </div>
 </div>
 </section>
-<section id="quiz-check-your-understanding" class="level2" data-number="15.6">
-<h2 data-number="15.6" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">15.6</span> Quiz: Check Your Understanding</h2>
+<section id="summary" class="level2" data-number="15.6">
+<h2 data-number="15.6" class="anchored" data-anchor-id="summary"><span class="header-section-number">15.6</span> Summary</h2>
+<p><strong>Collision.</strong> Consider a system of two colliding particles in the plane. Take <span class="math inline">\({\bf t}\)</span> to be a unit vector tangent to the plane of collision and <span class="math inline">\({\bf n}\)</span> to be a unit vector perpendicular to the plane of collision. In our simplified model, we assume that all the collision forces lie along <span class="math inline">\({\bf n}\)</span>.</p>
+<p>During the collision of two particles <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>, the linear momentum of the system of two particles is conserved, <span class="math display">\[\begin{align}
+    {\bf G}_A+{\bf G}_B = {\bf G}_A'+{\bf G}_B',
+\end{align}\]</span> where the (<span class="math inline">\('\)</span>) denotes the post-collision quantities.</p>
+<p>Also during the collision, the linear momentum of each individual particle along <span class="math inline">\({\bf t}\)</span> is conserved, <span class="math display">\[\begin{align}
+    &amp; {\bf G}_A\cdot{\bf t} = {\bf G}_A'\cdot{\bf t},\\
+    &amp; {\bf G}_B\cdot{\bf t} = {\bf G}_B'\cdot{\bf t}.
+\end{align}\]</span></p>
+<p>Finally, the coefficient of restitution <span class="math inline">\(e\)</span> is experimentally obtained and relates the pre-impact and post-impact velocities through <span class="math display">\[\begin{align}
+    e = -\frac{{\bf v}_B'\cdot{\bf n}-{\bf v}_A'\cdot{\bf n}}{{\bf v}_B\cdot{\bf n}-{\bf v}_A\cdot{\bf n}}.
+\end{align}\]</span> A collision is termed elastic if <span class="math inline">\(e=1\)</span> and plastic if <span class="math inline">\(e=0\)</span>.</p>
+<p>Assuming that the pre-impact velocities and the directions <span class="math inline">\({\bf t}\)</span> and <span class="math inline">\({\bf n}\)</span> are known, we can solve for the four scalar unknowns, which are the components of the post-impact velocities, using four scalar equations: the conservation of the total linear momentum projected along <span class="math inline">\({\bf n}\)</span>, the two conservations along <span class="math inline">\({\bf t}\)</span>, and the restitution equation.</p>
+</section>
+<section id="quiz-check-your-understanding" class="level2" data-number="15.7">
+<h2 data-number="15.7" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">15.7</span> Quiz: Check Your Understanding</h2>
 <p>Notation: <span class="math inline">\({\bf n}\)</span> is the line of impact, <span class="math inline">\({\bf t}\)</span> is tangent at contact, and <span class="math inline">\(e\)</span> is the coefficient of restitution, <span class="math display">\[\begin{align*}
     e = \frac{{\bf v}_2'\cdot{\bf n}-{\bf v}_1'\cdot{\bf n}}{{\bf v}_1\cdot{\bf n}-{\bf v}_2\cdot{\bf n}},
 \end{align*}\]</span> where primes denote velocities just after impact.</p>
@@ -986,8 +1002,9 @@ window.Quarto = {
 </div>
 </div>
 </section>
-<section id="exercises" class="level2" data-number="15.7">
-<h2 data-number="15.7" class="anchored" data-anchor-id="exercises"><span class="header-section-number">15.7</span> Exercises</h2>
+<section id="exercises" class="level2" data-number="15.8">
+<h2 data-number="15.8" class="anchored" data-anchor-id="exercises"><span class="header-section-number">15.8</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set13_collisions.pdf" class="btn btn-primary btn-sm" role="button" download="set13_collisions.pdf">Download the exercises (PDF, Set 13)</a></p>
 <p><em>The following problems are from Set 13 – Collisions. In all of the following problems, specify the system you are considering. Are there any conservations in that system? Remember that the linear momentum of a system is conserved in a fixed direction if the sum of forces acting on the system along this direction is zero.</em></p>
 <p><strong>1.</strong> [MKB 3/142]</p>
 <div class="quarto-figure quarto-figure-center">

@@ -595,12 +595,13 @@ window.Quarto = {
   <li><a href="#radius-of-gyration" id="toc-radius-of-gyration" class="nav-link" data-scroll-target="#radius-of-gyration"><span class="header-section-number">17.16</span> Radius of Gyration</a></li>
   <li><a href="#angular-momentum-about-a-moving-point-p" id="toc-angular-momentum-about-a-moving-point-p" class="nav-link" data-scroll-target="#angular-momentum-about-a-moving-point-p"><span class="header-section-number">17.17</span> Angular Momentum About a Moving Point <span class="math inline">\(P\)</span></a></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">17.18</span> Summary</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">17.19</span> Exercises</a>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">17.19</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">17.20</span> Exercises</a>
   <ul class="collapse">
-  <li><a href="#set-15-rigid-body-kinematics" id="toc-set-15-rigid-body-kinematics" class="nav-link" data-scroll-target="#set-15-rigid-body-kinematics"><span class="header-section-number">17.19.1</span> Set 15 – Rigid Body Kinematics</a></li>
-  <li><a href="#set-16-ic-and-particle-in-non-inertial-frame" id="toc-set-16-ic-and-particle-in-non-inertial-frame" class="nav-link" data-scroll-target="#set-16-ic-and-particle-in-non-inertial-frame"><span class="header-section-number">17.19.2</span> Set 16 – IC and Particle in Non-inertial Frame</a></li>
-  <li><a href="#set-17-rolling-and-sliding" id="toc-set-17-rolling-and-sliding" class="nav-link" data-scroll-target="#set-17-rolling-and-sliding"><span class="header-section-number">17.19.3</span> Set 17 – Rolling and Sliding</a></li>
-  <li><a href="#set-18-moments-of-inertia" id="toc-set-18-moments-of-inertia" class="nav-link" data-scroll-target="#set-18-moments-of-inertia"><span class="header-section-number">17.19.4</span> Set 18 – Moments of Inertia</a></li>
+  <li><a href="#set-15-rigid-body-kinematics" id="toc-set-15-rigid-body-kinematics" class="nav-link" data-scroll-target="#set-15-rigid-body-kinematics"><span class="header-section-number">17.20.1</span> Set 15 – Rigid Body Kinematics</a></li>
+  <li><a href="#set-16-ic-and-particle-in-non-inertial-frame" id="toc-set-16-ic-and-particle-in-non-inertial-frame" class="nav-link" data-scroll-target="#set-16-ic-and-particle-in-non-inertial-frame"><span class="header-section-number">17.20.2</span> Set 16 – IC and Particle in Non-inertial Frame</a></li>
+  <li><a href="#set-17-rolling-and-sliding" id="toc-set-17-rolling-and-sliding" class="nav-link" data-scroll-target="#set-17-rolling-and-sliding"><span class="header-section-number">17.20.3</span> Set 17 – Rolling and Sliding</a></li>
+  <li><a href="#set-18-moments-of-inertia" id="toc-set-18-moments-of-inertia" class="nav-link" data-scroll-target="#set-18-moments-of-inertia"><span class="header-section-number">17.20.4</span> Set 18 – Moments of Inertia</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -2019,30 +2020,257 @@ window.Quarto = {
 </section>
 <section id="summary" class="level2" data-number="17.18">
 <h2 data-number="17.18" class="anchored" data-anchor-id="summary"><span class="header-section-number">17.18</span> Summary</h2>
-<p><strong>Corotational basis</strong> <span class="math inline">\(\{\mathbf{e}_x,\mathbf{e}_y,\mathbf{E}_z\}\)</span> fixed to the rigid body: <span class="math display">\[\begin{align}
-    \dot{\mathbf{e}}_x = \boldsymbol{\omega}\times\mathbf{e}_x, \qquad
-    \dot{\mathbf{e}}_y = \boldsymbol{\omega}\times\mathbf{e}_y, \qquad
-    \boldsymbol{\omega}=\dot\theta\,\mathbf{E}_z.
+<p><strong>Angular velocity and angular acceleration.</strong> Consider the reference and current configurations of a rigid body in general plane motion. At any time <span class="math inline">\(t\)</span>, any material line on the rigid body in the current configuration makes the same angle <span class="math inline">\(\theta\)</span> with its precursor in the reference configuration. Define the angular velocity of the rigid body to be <span class="math inline">\(\bomega = \dot{\theta}{\bf E}_z\)</span>, where <span class="math inline">\({\bf E}_z\)</span> is the fixed axis of rotation. <span class="math inline">\(\balpha =\dot{\bomega}\)</span> is the angular acceleration of the rigid body.</p>
+<p><strong>Corotational basis.</strong> Let the orthonormal basis <span class="math inline">\(\{{\bf e}_x,{\bf e}_y,{\bf e}_z={\bf E}_z\}\)</span> be a corotational basis that is fixed on and corotates with the rigid body such that <span class="math display">\[\begin{align}
+    &amp; {\bf e}_x = \cos(\theta){\bf E}_x+\sin(\theta){\bf E}_y,\\
+    &amp; {\bf e}_y = -\sin(\theta){\bf E}_x+\cos(\theta){\bf E}_y.
+\end{align}\]</span> Then, <span class="math inline">\(\dot{\bf e}_x = \bomega\times{\bf e}_x\)</span> and <span class="math inline">\(\dot{\bf e}_y=\bomega\times{\bf e}_y\)</span>.</p>
+<p><strong>Velocity and acceleration analysis for material points on a rigid body.</strong> Consider two material points <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> with <span class="math display">\[\begin{align}
+    {\bf r}_B-{\bf r}_A = x{\bf e}_x+y{\bf e}_y.
+\end{align}\]</span> As the rigid body moves, <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> remain constant, hence <span class="math display">\[\begin{align}
+    &amp; {\bf v}_B-{\bf v}_A = \bomega\times({\bf r}_B-{\bf r}_A),\\
+    &amp; {\bf a}_B-{\bf a}_A = \balpha\times ({\bf r}_B-{\bf r}_A)+\bomega\times ({\bf v}_B-{\bf v}_A).
 \end{align}\]</span></p>
-<p><strong>Velocity/acceleration of two points</strong> <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span> on a rigid body: <span class="math display">\[\begin{align}
-    \mathbf{v}_B - \mathbf{v}_A &amp;= \boldsymbol{\omega}\times(\mathbf{r}_B-\mathbf{r}_A), \\
-    \mathbf{a}_B - \mathbf{a}_A &amp;= \boldsymbol{\alpha}\times(\mathbf{r}_B-\mathbf{r}_A)+\boldsymbol{\omega}\times(\mathbf{v}_B-\mathbf{v}_A).
+<p><strong>Sine law and cosine law.</strong></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="rigid_body_kinematics_files/figure-html/unnamed-chunk-10-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="384"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>For a triangle with interior angles <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span>, and <span class="math inline">\(C\)</span> and opposite side lengths <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span>, and <span class="math inline">\(c\)</span>, the sine law and the cosine law are respectively <span class="math display">\[\begin{align}
+    &amp; \frac{\sin(A)}{a} = \frac{\sin(B)}{b} = \frac{\sin(C)}{c},\\
+    &amp; c^2 = a^2+b^2-2ab\cos(C).
 \end{align}\]</span></p>
-<p><strong>Instantaneous center (IC)</strong>: the point on a body (or its extension) with instantaneous zero velocity. Lies at the intersection of perpendiculars to the velocity vectors of two points.</p>
-<p><strong>Particle in a non-inertial frame</strong> (point <span class="math inline">\(A\)</span> fixed to body, <span class="math inline">\(B\)</span> moving relative to body): <span class="math display">\[\begin{align}
-    \mathbf{v}_B - \mathbf{v}_A &amp;= \boldsymbol{\omega}\times(\mathbf{r}_B-\mathbf{r}_A)+\mathbf{v}_{\mathrm{rel}}, \\
-    \mathbf{a}_B - \mathbf{a}_A &amp;= \boldsymbol{\alpha}\times(\mathbf{r}_B-\mathbf{r}_A)+\boldsymbol{\omega}\times(\boldsymbol{\omega}\times(\mathbf{r}_B-\mathbf{r}_A))+2\boldsymbol{\omega}\times\mathbf{v}_{\mathrm{rel}}+\mathbf{a}_{\mathrm{rel}}.
-\end{align}\]</span> The Coriolis acceleration is <span class="math inline">\(2\boldsymbol{\omega}\times\mathbf{v}_{\mathrm{rel}}\)</span>.</p>
-<p><strong>Angular momentum and inertia tensor</strong>: <span class="math display">\[\begin{align}
-    H^C_z = I^C_{zz}\,\omega, \qquad
-    I^C_{zz} = \int_{\mathcal{B}}(x^2+y^2)\,dm.
+<p><strong>Instantaneous center (IC) of rotation.</strong> If a rigid body is rotating about a fixed point <span class="math inline">\(O\)</span>, then the velocity vector <span class="math inline">\({\bf v}_P\)</span> of any point <span class="math inline">\(P\)</span> on the rigid body is perpendicular to the position vector from <span class="math inline">\(O\)</span> to <span class="math inline">\(P\)</span>, <span class="math display">\[\begin{align}
+    {\bf v}_P\perp\lp{\bf r}_P-{\bf r}_O\rp.
+\end{align}\]</span> A rotating body in general plane motion has, at each instant, an instantaneous center of rotation (IC) such that <span class="math inline">\({\bf v}_{IC} = {\bf 0}\)</span> but, in general, <span class="math inline">\({\bf a}_{IC}\neq {\bf 0}\)</span> because the center of rotation moves in space. If the velocities of two points on a rigid body are known, the IC lies on the intersection point of the two perpendiculars to the velocity vectors at these points.</p>
+<p><strong>A particle in a noninertial frame.</strong> Consider two particles <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> with <span class="math inline">\(A\)</span> being fixed to the rigid body and <span class="math inline">\(B\)</span> moving with respect to the rigid body, then <span class="math display">\[\begin{align}
+    &amp; {\bf r}_B-{\bf r}_A = x{\bf e}_x+y{\bf e}_y,\\
+    &amp; {\bf v}_B-{\bf v}_A = \bomega\times({\bf r}_B-{\bf r}_A)+{\bf v}_{rel},\\
+    &amp; {\bf a}_B-{\bf a}_A = \balpha\times({\bf r}_B-{\bf r}_A)+ \bomega\times\lp\bomega\times\lp {\bf r}_B-{\bf r}_A\rp\rp+2\bomega\times{\bf v}_{rel} +{\bf a}_{rel},
+\end{align}\]</span> where <span class="math display">\[\begin{align}
+    {\bf v}_{rel} = \dot{x}{\bf e}_x+\dot{y}{\bf e}_y,\quad\text{and}\quad{\bf a}_{rel} = \ddot{x}{\bf e}_x+\ddot{y}{\bf e}_y.
+\end{align}\]</span> The Coriolis acceleration is <span class="math inline">\(2\bomega\times{\bf v}_{rel}\)</span> and the centripetal acceleration is <span class="math inline">\(\bomega\times\lp\bomega\times\lp{\bf r}_B-{\bf r}_A\rp\rp\)</span>.</p>
+<p><strong>Rolling.</strong> Consider a circular object in contact with a surface. The circular object is said to be rolling without slipping with respect to the surface if the velocity of the contact point <span class="math inline">\(P\)</span> of the object matches the velocity of the surface. The acceleration of the material point <span class="math inline">\(P\)</span> is not <span class="math inline">\({\bf 0}\)</span>, because <span class="math inline">\(P\)</span> is in contact with the surface only for an instant. In this case, static friction acts at the point of contact.</p>
+<p>You can understand this process geometrically by imagining a disk whose edge is coated with paint. As the edge of the disk touches a surface, paint is deposited from the disk on the surface. If the disk is rolling without slipping on the surface, then the length of the paint deposited on the surface is equal to the length of paint lost by the disk.</p>
+<p><strong>Sliding.</strong> If a circular object is sliding with respect to a surface at their point of contact, then the difference between their velocities at the contact point is called the slip velocity. A kinetic friction force acts at this point.</p>
+<p><strong>Center of mass.</strong> The center of mass <span class="math inline">\(C\)</span> of a body <span class="math inline">\(\mathcal{B}\)</span> has position vector <span class="math display">\[\begin{align}
+    {\bf r}_C = \frac{\int_{\mathcal{B}}{\bf r}\,dm}{\int_{\mathcal{B}}dm},
+\end{align}\]</span> where <span class="math inline">\({\bf r}\)</span> is the position vector to a typical differential mass <span class="math inline">\(dm\)</span> on the rigid body. The center of mass of a rigid body acts as if it is a material point of the rigid body.</p>
+<p><strong>Linear momentum.</strong> The linear momentum of a rigid body <span class="math inline">\(\mathcal{B}\)</span> is <span class="math display">\[\begin{align}
+    {\bf G} = \int_{\mathcal{B}}{\bf v}\,dm = m{\bf v}_C.
 \end{align}\]</span></p>
-<p><strong>Parallel axis theorem</strong>: <span class="math inline">\(I^A_{zz} = I^C_{zz} + m d^2\)</span> where <span class="math inline">\(d\)</span> is the distance from <span class="math inline">\(C\)</span> to <span class="math inline">\(A\)</span>.</p>
+<p><strong>Angular momentum.</strong> The angular momentum of a rigid body <span class="math inline">\(\mathcal{B}\)</span> relative to any material point <span class="math inline">\(P\)</span> on the body is <span class="math display">\[\begin{align}
+    {\bf H}^P = \int_{\mathcal{B}}({\bf r}-{\bf r}_P)\times {\bf v}\, dm.
+\end{align}\]</span> In terms of the angular momentum <span class="math inline">\({\bf H}^C\)</span> about the mass center, <span class="math display">\[\begin{align*}
+    {\bf H}^P = {\bf H}^C + ({\bf r}_C-{\bf r}_P)\times{\bf G},\quad\text{where}\quad{\bf H}^C = \int_{\mathcal{B}}({\bf r}-{\bf r}_C)\times {\bf v}\,dm.
+\end{align*}\]</span> Letting <span class="math inline">\({\bf r}-{\bf r}_C = x{\bf e}_x+y{\bf e}_y+z{\bf e}_z\)</span>, we can calculate <span class="math display">\[\begin{align}
+    \begin{bmatrix}
+        {\bf H}^C\cdot{\bf e}_x\\
+        {\bf H}^C\cdot{\bf e}_y\\
+        {\bf H}^C\cdot{\bf e}_z
+    \end{bmatrix}
+    =
+    \begin{bmatrix}
+        I^C_{xx} &amp; I^C_{xy} &amp; I^C_{xz}\\
+        I^C_{xy} &amp; I^C_{yy} &amp; I^C_{yz}\\
+        I^C_{xz} &amp; I^C_{yz} &amp; I^C_{zz}
+    \end{bmatrix}
+    \begin{bmatrix}
+        \bomega\cdot{\bf e}_x\\
+        \bomega\cdot{\bf e}_y\\
+        \bomega\cdot{\bf e}_z
+    \end{bmatrix},
+\end{align}\]</span> where <span class="math display">\[\begin{align}
+    \begin{split}
+        &amp; I_{xx}^C = \int_{\mathcal{B}}(y^2+z^2)\,dm, \quad I_{yy}^C = \int_{\mathcal{B}}(x^2+z^2)\,dm, \quad I_{zz}^C = \int_{\mathcal{B}}(x^2+y^2)\,dm,\\
+        &amp; I_{xy}^C = -\int_{\mathcal{B}} xy\,dm, \quad I_{yz}^C = -\int_{\mathcal{B}} yz\,dm, \quad I_{xz}^C = -\int_{\mathcal{B}} xz\,dm.
+    \end{split}
+\end{align}\]</span> The moments of inertia of typical shapes about regular axes can be found in tables or online.</p>
+<p><strong>Parallel axis theorem.</strong> Consider a material point <span class="math inline">\(A\)</span> on the rigid body such that <span class="math inline">\({\bf r}_A-{\bf r}_C = A_x{\bf e}_x+A_y{\bf e}_y+A_z{\bf e}_z\)</span>, then according to the parallel axis theorem <span class="math display">\[\begin{align}
+    I_{xx}^A = I_{xx}^C+m(A_y^2+A_z^2),\quad I_{xy}^A = I^C_{xy}-mA_xA_y, \quad \text{etc.}
+\end{align}\]</span></p>
 </section>
-<section id="exercises" class="level2" data-number="17.19">
-<h2 data-number="17.19" class="anchored" data-anchor-id="exercises"><span class="header-section-number">17.19</span> Exercises</h2>
-<section id="set-15-rigid-body-kinematics" class="level3" data-number="17.19.1">
-<h3 data-number="17.19.1" class="anchored" data-anchor-id="set-15-rigid-body-kinematics"><span class="header-section-number">17.19.1</span> Set 15 – Rigid Body Kinematics</h3>
+<section id="quiz-check-your-understanding" class="level2" data-number="17.19">
+<h2 data-number="17.19" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">17.19</span> Quiz: Check Your Understanding</h2>
+<p>Questions 1 to 6 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
+<div class="quiz-question" data-qid="rbkin-q1" data-answer="a">
+<p><strong>1.</strong> Points <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> belong to the same rigid body. Is the angular velocity different at <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>?</p>
+<ol type="a">
+<li>No, the angular velocity belongs to the whole body.</li>
+<li>Yes, it is larger for the point farther from the center of mass.</li>
+<li>Yes, it is larger for the point which moves faster.</li>
+<li>It is the same only if the body rotates about a fixed point.</li>
+</ol>
+<div class="quiz-explanation">
+<p>Every material line on the body rotates through the same angle <span class="math inline">\(\theta\)</span>, so there is one <span class="math inline">\(\bomega = \dot{\theta}{\bf E}_z\)</span>. Velocities differ from point to point.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="rbkin-q2" data-answer="c">
+<p><strong>2.</strong> A rigid body rotates about the fixed origin with <span class="math inline">\(\bomega = 2{\bf E}_z\)</span> rad/s. What is the velocity of the point at <span class="math inline">\({\bf r} = 3{\bf E}_x\)</span> m?</p>
+<ol type="a">
+<li><span class="math inline">\(6{\bf E}_x\)</span> m/s</li>
+<li><span class="math inline">\(-6{\bf E}_y\)</span> m/s</li>
+<li><span class="math inline">\(6{\bf E}_y\)</span> m/s</li>
+<li><span class="math inline">\(6{\bf E}_z\)</span> m/s</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\({\bf v} = \bomega\times{\bf r} = 2{\bf E}_z\times3{\bf E}_x = 6{\bf E}_y\)</span> m/s.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="rbkin-q3" data-answer="b">
+<p><strong>3.</strong> A wheel rolls without slipping on fixed ground. Its center has speed <span class="math inline">\(v_O\)</span>. What is the speed of the highest point of the wheel?</p>
+<ol type="a">
+<li><span class="math inline">\(v_O\)</span></li>
+<li><span class="math inline">\(2v_O\)</span></li>
+<li><span class="math inline">\(0\)</span></li>
+<li><span class="math inline">\(\sqrt{2}v_O\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>The contact point is the instantaneous center. The highest point is twice as far from it as the center.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="rbkin-q4" data-answer="d">
+<p><strong>4.</strong> A wheel rolls without slipping on fixed, flat ground at constant speed. At the instant of contact, the material point <span class="math inline">\(P\)</span> of the wheel which touches the ground has</p>
+<ol type="a">
+<li>zero velocity and zero acceleration.</li>
+<li>nonzero velocity and zero acceleration.</li>
+<li>nonzero velocity and nonzero acceleration.</li>
+<li>zero velocity and an acceleration which points towards the center of the wheel.</li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\({\bf v}_P = {\bf 0}\)</span>, but <span class="math inline">\({\bf a}_P = {\bf a}_O+\bomega\times(\bomega\times({\bf r}_P-{\bf r}_O)) = R\omega^2{\bf E}_y\)</span>, with <span class="math inline">\({\bf E}_y\)</span> upwards.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="rbkin-q5" data-answer="b">
+<p><strong>5.</strong> A bead slides along a rotating bar with <span class="math inline">\({\bf v}_{rel} = 3{\bf e}_x\)</span> m/s. The bar has <span class="math inline">\(\bomega = 2{\bf E}_z\)</span> rad/s. What is the Coriolis acceleration of the bead?</p>
+<ol type="a">
+<li><span class="math inline">\(6{\bf e}_y\)</span> m/s<span class="math inline">\(^2\)</span></li>
+<li><span class="math inline">\(12{\bf e}_y\)</span> m/s<span class="math inline">\(^2\)</span></li>
+<li><span class="math inline">\(-12{\bf e}_y\)</span> m/s<span class="math inline">\(^2\)</span></li>
+<li><span class="math inline">\(12{\bf e}_x\)</span> m/s<span class="math inline">\(^2\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p><span class="math inline">\(2\bomega\times{\bf v}_{rel} = 2(2{\bf E}_z)\times(3{\bf e}_x) = 12{\bf e}_y\)</span> m/s<span class="math inline">\(^2\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question" data-qid="rbkin-q6" data-answer="c">
+<p><strong>6.</strong> The moment of inertia of a slender uniform bar of mass <span class="math inline">\(m\)</span> and length <span class="math inline">\(L\)</span> about its center of mass is <span class="math inline">\(\frac{1}{12}mL^2\)</span>. What is it about one end of the bar (parallel axes)?</p>
+<ol type="a">
+<li><span class="math inline">\(\frac{1}{12}mL^2\)</span></li>
+<li><span class="math inline">\(\frac{1}{4}mL^2\)</span></li>
+<li><span class="math inline">\(\frac{1}{3}mL^2\)</span></li>
+<li><span class="math inline">\(\frac{7}{12}mL^2\)</span></li>
+</ol>
+<div class="quiz-explanation">
+<p>By the parallel axis theorem, <span class="math inline">\(\frac{1}{12}mL^2+m\left(\frac{L}{2}\right)^2 = \frac{1}{3}mL^2\)</span>.</p>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>7.</strong> A ladder <span class="math inline">\(AB\)</span> slides with its top <span class="math inline">\(A\)</span> along a vertical wall on the left and its bottom <span class="math inline">\(B\)</span> along the horizontal floor. Sketch the velocities of <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> when <span class="math inline">\(A\)</span> moves downwards, and locate the instantaneous center. Is the ladder rotating clockwise or counterclockwise?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-44-contents" aria-controls="callout-44" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-44" class="callout-44-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\({\bf v}_A\)</span> points downwards along the wall and <span class="math inline">\({\bf v}_B\)</span> points to the right along the floor. The IC is at the intersection of the horizontal line through <span class="math inline">\(A\)</span> and the vertical line through <span class="math inline">\(B\)</span>, which is not on the ladder. The ladder rotates counterclockwise.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>8.</strong> A wheel of radius <span class="math inline">\(0.3\)</span> m rolls without slipping on fixed ground. Its center has velocity <span class="math inline">\(6{\bf E}_x\)</span> m/s, with <span class="math inline">\({\bf E}_y\)</span> upwards. Calculate <span class="math inline">\(\bomega\)</span> and the velocity of the highest point of the wheel.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-45-contents" aria-controls="callout-45" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-45" class="callout-45-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\({\bf v}_P = {\bf v}_O+\bomega\times(-R{\bf E}_y) = (6+0.3\omega){\bf E}_x = {\bf 0}\)</span>, so <span class="math inline">\(\bomega = -20{\bf E}_z\)</span> rad/s (clockwise). The velocity of the highest point is <span class="math inline">\({\bf v}_O+\bomega\times(R{\bf E}_y) = 12{\bf E}_x\)</span> m/s.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>9.</strong> The center of the same wheel still has velocity <span class="math inline">\(6{\bf E}_x\)</span> m/s, but now <span class="math inline">\(\bomega = -15{\bf E}_z\)</span> rad/s. Calculate the velocity of the contact point. Is the wheel rolling or sliding? In what direction does the friction force on the wheel point?</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-46-contents" aria-controls="callout-46" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-46" class="callout-46-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\({\bf v}_P = (6-(0.3)(15)){\bf E}_x = 1.5{\bf E}_x\)</span> m/s. This is the slip velocity, so the wheel is sliding. Kinetic friction on the wheel is opposite to it, along <span class="math inline">\(-{\bf E}_x\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>10.</strong> Bar <span class="math inline">\(AB\)</span> has length <span class="math inline">\(2\)</span> m and is pinned at the fixed point <span class="math inline">\(A\)</span>. At some instant, <span class="math inline">\(\omega = 3\)</span> rad/s and <span class="math inline">\(\alpha = 2\)</span> rad/s<span class="math inline">\(^2\)</span>, both counterclockwise. Calculate the acceleration of <span class="math inline">\(B\)</span> in the corotational basis, where <span class="math inline">\({\bf e}_x\)</span> points from <span class="math inline">\(A\)</span> to <span class="math inline">\(B\)</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-47-contents" aria-controls="callout-47" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-47" class="callout-47-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\({\bf a}_B = \alpha{\bf E}_z\times2{\bf e}_x-\omega^2(2{\bf e}_x) = -18{\bf e}_x+4{\bf e}_y\)</span> m/s<span class="math inline">\(^2\)</span>. The first component points from <span class="math inline">\(B\)</span> towards <span class="math inline">\(A\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="quiz-question">
+<p><strong>11.</strong> The moment of inertia of a uniform disk about its central axis is <span class="math inline">\(\frac{1}{2}mR^2\)</span>. Calculate its moment of inertia about a parallel axis through a point on its rim.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Answer">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-48-contents" aria-controls="callout-48" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-48" class="callout-48-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(\frac{1}{2}mR^2+mR^2 = \frac{3}{2}mR^2\)</span>.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="exercises" class="level2" data-number="17.20">
+<h2 data-number="17.20" class="anchored" data-anchor-id="exercises"><span class="header-section-number">17.20</span> Exercises</h2>
+<section id="set-15-rigid-body-kinematics" class="level3" data-number="17.20.1">
+<h3 data-number="17.20.1" class="anchored" data-anchor-id="set-15-rigid-body-kinematics"><span class="header-section-number">17.20.1</span> Set 15 – Rigid Body Kinematics</h3>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set15_rigid_body_kinematics.pdf" class="btn btn-primary btn-sm" role="button" download="set15_rigid_body_kinematics.pdf">Download the exercises (PDF, Set 15)</a></p>
 <p><strong>1.</strong> [MKB 5/10] <em>(ans. <span class="math inline">\(\mathbf{v}_B=-11\mathbf{E}_x\)</span> m/s, <span class="math inline">\(\mathbf{a}_B=22\mathbf{E}_x-220\mathbf{E}_y\)</span> m/s<span class="math inline">\(^2\)</span>)</em></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -2086,8 +2314,9 @@ window.Quarto = {
 </figure>
 </div>
 </section>
-<section id="set-16-ic-and-particle-in-non-inertial-frame" class="level3" data-number="17.19.2">
-<h3 data-number="17.19.2" class="anchored" data-anchor-id="set-16-ic-and-particle-in-non-inertial-frame"><span class="header-section-number">17.19.2</span> Set 16 – IC and Particle in Non-inertial Frame</h3>
+<section id="set-16-ic-and-particle-in-non-inertial-frame" class="level3" data-number="17.20.2">
+<h3 data-number="17.20.2" class="anchored" data-anchor-id="set-16-ic-and-particle-in-non-inertial-frame"><span class="header-section-number">17.20.2</span> Set 16 – IC and Particle in Non-inertial Frame</h3>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set16_IC_and_noninertial_frame.pdf" class="btn btn-primary btn-sm" role="button" download="set16_IC_and_noninertial_frame.pdf">Download the exercises (PDF, Set 16)</a></p>
 <p><strong>1.</strong> [MKB 5/102] <em>(ans. <span class="math inline">\(\alpha=0.286\)</span> rad/s<span class="math inline">\(^2\)</span>, <span class="math inline">\(a_A=0.653\)</span> m/s<span class="math inline">\(^2\)</span> down)</em></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -2113,8 +2342,9 @@ window.Quarto = {
 </div>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/IG7Qtj2TdFQ" title="Solution – MKB 5/143" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 </section>
-<section id="set-17-rolling-and-sliding" class="level3" data-number="17.19.3">
-<h3 data-number="17.19.3" class="anchored" data-anchor-id="set-17-rolling-and-sliding"><span class="header-section-number">17.19.3</span> Set 17 – Rolling and Sliding</h3>
+<section id="set-17-rolling-and-sliding" class="level3" data-number="17.20.3">
+<h3 data-number="17.20.3" class="anchored" data-anchor-id="set-17-rolling-and-sliding"><span class="header-section-number">17.20.3</span> Set 17 – Rolling and Sliding</h3>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set17_rolling_and_sliding.pdf" class="btn btn-primary btn-sm" role="button" download="set17_rolling_and_sliding.pdf">Download the exercises (PDF, Set 17)</a></p>
 <p><strong>1.</strong> [MKB 5/55] <em>(ans. <span class="math inline">\(v_O=6.93\)</span> m/s, <span class="math inline">\(\omega=21.3\)</span> rad/s CW)</em></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -2151,8 +2381,9 @@ window.Quarto = {
 </figure>
 </div>
 </section>
-<section id="set-18-moments-of-inertia" class="level3" data-number="17.19.4">
-<h3 data-number="17.19.4" class="anchored" data-anchor-id="set-18-moments-of-inertia"><span class="header-section-number">17.19.4</span> Set 18 – Moments of Inertia</h3>
+<section id="set-18-moments-of-inertia" class="level3" data-number="17.20.4">
+<h3 data-number="17.20.4" class="anchored" data-anchor-id="set-18-moments-of-inertia"><span class="header-section-number">17.20.4</span> Set 18 – Moments of Inertia</h3>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set18_angular_momentum_of_RB.pdf" class="btn btn-primary btn-sm" role="button" download="set18_angular_momentum_of_RB.pdf">Download the exercises (PDF, Set 18)</a></p>
 <p><strong>1.</strong> [MKB B/4] Integration required. <em>(ans. <span class="math inline">\(I_{xx}=\frac{3}{10}mr^2\)</span>, <span class="math inline">\(I_{yy}=\frac{2}{5}m(r^4+h^2)/(r^2)\)</span>)</em></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">

@@ -241,20 +241,151 @@ Watch this [video on Kepler's laws](https://www.youtube.com/watch?v=pdst6HQkdrc)
 Show that ${\bf H}^O\cdot{\bf E}_z$ is conserved.
 
 
-## Summary
-
-**Linear impulse–momentum**: $\int_{t_A}^{t_B}\mathbf{F}\,dt = \mathbf{G}_B - \mathbf{G}_A$.
-
-**Angular momentum** about fixed $O$: $\mathbf{H}^O = \mathbf{r}\times m\mathbf{v}$.
-
-**BoAM**: $\mathbf{M}^O = \dot{\mathbf{H}}^O$.
-
-**Conservation** of $\mathbf{G}$ if $\mathbf{F}=\mathbf{0}$; conservation of $\mathbf{H}^O$ if $\mathbf{M}^O=\mathbf{0}$.
-
 {{< video https://youtu.be/MEwpRoLB7KM title="Conservations – linear vs. angular momentum vs. energy" >}}
 
+## Summary
+
+**Linear impulse - linear momentum equation.** Integrating the balance of linear momentum with respect to time yields the linear impulse - linear momentum equation
+\begin{align}
+    \int_{t_A}^{t_B} {\bf F}\, dt = {\bf G}_{B}-{\bf G}_A,
+\end{align}
+where $\int_{t_A}^{t_B} {\bf F}\, dt$ is termed the linear impulse of the force ${\bf F}$. Here, ${\bf G}_A = {\bf G}(t_A)$ and ${\bf G}_B = {\bf G}(t_B)$.
+
+**Conservation of linear momentum.** If ${\bf F}={\bf 0}$, then the linear momentum of the system is conserved, ${\bf G}_A = {\bf G}_B$. The linear momentum is conserved in a certain unit direction ${\bf c}$ only if ${\bf F}\cdot{\bf c}+{\bf G}\cdot\dot{\bf c}=0$. If ${\bf c}$ is a constant, this expression simplifies to ${\bf F}\cdot{\bf c}=0$.
+
+**Angular momentum of a particle.** The angular momentum of a particle about the fixed origin $O$ is defined to be
+\begin{align}
+    {\bf H}^O = {\bf r}\times m{\bf v}.
+\end{align}
+
+**Moment.** The moment of a force ${\bf F}$ applied at point $A$ about point $P$ is the position vector from $P$ to a point on the line of action of ${\bf F}$ crossed with ${\bf F}$,
+\begin{align}
+    {\bf M}^P = \lp{\bf r}_A-{\bf r}_P\rp\times {\bf F}.
+\end{align}
+
+**Balance of angular momentum of a particle.** Crossing ${\bf r}$ with the balance of linear momentum equation, we obtain the balance of angular momentum equation for a particle
+\begin{align}
+    {\bf M}^O = \dot{\bf H}^O.
+\end{align}
+
+**Conservation of angular momentum.** If ${\bf M}^O = {\bf 0}$, then the angular momentum of the system about point $O$, ${\bf H}^O$, is conserved. The angular momentum is conserved in a certain unit direction ${\bf c}$ only if ${\bf M}^O\cdot{\bf c}+{\bf H}^O\cdot\dot{\bf c}=0$. If ${\bf c}$ is a constant, this expression simplifies to ${\bf M}^O\cdot{\bf c}=0$.
+
+## Quiz: Check Your Understanding
+
+::: {.content-visible when-format="html"}
+Questions 1 to 5 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="momenta-q1" answer="b"}
+**1.** A constant resultant force of magnitude $10$ N acts for $3$ s on a $2$ kg particle which is initially at rest. What is its final speed?
+
+a. $5$ m/s
+b. $15$ m/s
+c. $30$ m/s
+d. $60$ m/s
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The linear impulse is $30$ N$\cdot$s $= mv-0$, so $v = 15$ m/s.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="momenta-q2" answer="a"}
+**2.** A projectile moves without drag. Its linear momentum is conserved
+
+a. in the horizontal direction only.
+b. in the vertical direction only.
+c. in all directions.
+d. in no direction.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The weight is the only force, and ${\bf F}\cdot{\bf E}_x = 0$ for the constant horizontal direction ${\bf E}_x$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="momenta-q3" answer="c"}
+**3.** The only force acting on a particle always points towards the fixed point $O$. Which quantity is always conserved?
+
+a. ${\bf G}$
+b. The speed
+c. ${\bf H}^O$
+d. ${\bf F}$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The force is parallel to ${\bf r}$, so ${\bf M}^O = {\bf r}\times{\bf F} = {\bf 0}$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="momenta-q4" answer="d"}
+**4.** A particle moves with constant velocity along a straight line which does *not* pass through the fixed point $O$. Its angular momentum ${\bf H}^O$ is
+
+a. zero, because the path is straight.
+b. increasing as the particle moves away.
+c. changing direction.
+d. constant and not zero.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+No resultant force acts, so ${\bf M}^O = {\bf 0}$ and ${\bf H}^O$ is constant. Its magnitude is $mv$ times the perpendicular distance from $O$ to the line.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="momenta-q5" answer="b"}
+**5.** A $0.2$ kg ball hits a wall perpendicularly at $10$ m/s and rebounds at $8$ m/s. What is the magnitude of the impulse of the wall on the ball?
+
+a. $0.4$ N$\cdot$s
+b. $3.6$ N$\cdot$s
+c. $1.6$ N$\cdot$s
+d. $18$ N$\cdot$s
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The velocity reverses direction, so its change has magnitude $10+8 = 18$ m/s, and the impulse is $(0.2)(18) = 3.6$ N$\cdot$s.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**6.** The force ${\bf F} = 4{\bf E}_x-{\bf E}_y$ N is applied at ${\bf r} = 2{\bf E}_x+3{\bf E}_y$ m. Calculate its moment about the origin $O$. Seen with ${\bf E}_z$ pointing at you, is it clockwise or counterclockwise?
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf M}^O = {\bf r}\times{\bf F} = [(2)(-1)-(3)(4)]{\bf E}_z = -14{\bf E}_z$ N$\cdot$m. It is clockwise.
+:::
+:::::
+
+::::: {.quiz-question}
+**7.** A $2$ kg particle at ${\bf r} = 3{\bf E}_x$ m has velocity ${\bf v} = 4{\bf E}_x+5{\bf E}_y$ m/s. Calculate its angular momentum about the origin. Which component of the velocity contributes?
+
+::: {.callout-note title="Answer" collapse="true"}
+${\bf H}^O = {\bf r}\times m{\bf v} = (3)(2)(5){\bf E}_z = 30{\bf E}_z$ kg$\cdot$m$^2$/s. Only the component perpendicular to ${\bf r}$ contributes.
+:::
+:::::
+
+::::: {.quiz-question}
+**8.** A puck slides on a smooth horizontal table. It is attached to a string which passes through a small hole $O$ in the table and is pulled slowly from below, so that the radius of the path decreases from $r_0$ to $r_0/2$. Which of these are conserved: ${\bf G}$, ${\bf H}^O\cdot{\bf E}_z$, the energy? What happens to the speed component $r\dot{\theta}$?
+
+::: {.callout-note title="Answer" collapse="true"}
+Only ${\bf H}^O\cdot{\bf E}_z = mr^2\dot{\theta}$ is conserved, because the tension passes through $O$ and the normal force balances the weight. ${\bf G}$ changes because of the tension. The energy changes because the tension does work as the radius changes. Since $r(r\dot{\theta})$ is constant, $r\dot{\theta}$ doubles.
+:::
+:::::
+
+::::: {.quiz-question}
+**9.** Is the angular momentum of a simple pendulum about its fixed support $O$ conserved? Explain using the moment of each force.
+
+::: {.callout-note title="Answer" collapse="true"}
+No. The tension passes through $O$ and has no moment, but the weight has a moment about $O$ with magnitude $mg\ell\left|\sin(\theta)\right|$, where $\theta$ is measured from the vertical. This moment is zero only at the instants when the string is vertical.
+:::
+:::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 12)](https://mech230.github.io/S27/assets/problem_sets/set12_impulse_and_momentum.pdf){.btn .btn-primary .btn-sm role="button" download="set12_impulse_and_momentum.pdf"}
 
 *The following problems are from Set 12 – Impulse and Momentum.*
 

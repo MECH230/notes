@@ -151,17 +151,129 @@ where $x$ is measured from the **static equilibrium** position.
 
 {{< video https://www.youtube.com/watch?v=YE9N2f2qTqg title="Vertical Simple Harmonic Oscillator"  >}}
 
-
 ## Summary
 
-The spring force on a mass $m$ at position $\mathbf{r}$, attached to a spring (stiffness $K$, unstretched length $\ell_0$) with base at $\mathbf{r}_A$:
+**The spring force.** A spring of stiffness $K$ with unstretched length $\ell_0$ whose base is at point $A$ and whose free end is attached to a mass $m$ with position vector ${\bf r}$ applies a force on $m$ that is
 \begin{align}
-    \mathbf{F}_s = -K(\|\mathbf{r}-\mathbf{r}_A\|-\ell_0)\,\frac{\mathbf{r}-\mathbf{r}_A}{\|\mathbf{r}-\mathbf{r}_A\|}.
+    {\bf F}_s = -K\lp\lnorm{\bf r}-{\bf r}_A\rnorm-\ell_0\rp\frac{{\bf r}-{\bf r}_A}{\lnorm{\bf r}-{\bf r}_A\rnorm}.
 \end{align}
 
+## Quiz: Check Your Understanding
 
+::: {.content-visible when-format="html"}
+Questions 1 to 5 are multiple choice. Choose one answer per question and press **Check answer**. You have two attempts per question. If you are signed in, your answers to these questions are saved.
+:::
+
+::::: {.quiz-question qid="spring-q1" answer="b"}
+**1.** A linear spring connects a fixed point $A$ to a particle. When the spring is *stretched*, the spring force acting on the particle points
+
+a. from $A$ towards the particle.
+b. from the particle towards $A$.
+c. along the velocity of the particle.
+d. opposite to the velocity of the particle.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The spring pulls the particle back towards $A$. The direction depends on the stretch, not on the velocity.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="spring-q2" answer="c"}
+**2.** A spring has stiffness $K = 200$ N/m and unstretched length $\ell_0 = 0.5$ m. Its current length is $0.4$ m. The force that it exerts on the particle at its end
+
+a. has magnitude $20$ N and points towards the base.
+b. has magnitude $80$ N and points towards the base.
+c. has magnitude $20$ N and points away from the base.
+d. has magnitude $80$ N and points away from the base.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The stretch is $0.4-0.5 = -0.1$ m. The spring is compressed, so it pushes the particle away with a force of magnitude $(200)(0.1) = 20$ N. The force is proportional to the stretch, not to the length.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="spring-q3" answer="a"}
+**3.** The equation of motion of an oscillator is $m\ddot{x}+Kx = 0$. What is its natural (angular) frequency?
+
+a. $\sqrt{K/m}$
+b. $\sqrt{m/K}$
+c. $K/m$
+d. $2\pi\sqrt{m/K}$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The solutions are $x = A\cos(\omega t)+B\sin(\omega t)$ with $\omega^2 = K/m$. The last option is the period.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="spring-q4" answer="d"}
+**4.** Compare a mass on a horizontal spring (smooth surface) with the same mass hanging vertically from the same spring. Gravity changes
+
+a. the natural frequency only.
+b. both the natural frequency and the equilibrium position.
+c. neither.
+d. the equilibrium position only.
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+Measured from the static equilibrium position, the vertical oscillator also satisfies $m\ddot{x}+Kx = 0$. The equilibrium position is shifted by $mg/K$.
+:::
+::::
+:::::
+
+::::: {.quiz-question qid="spring-q5" answer="b"}
+**5.** The mass of a simple harmonic oscillator is doubled. Its period is multiplied by
+
+a. $1/\sqrt{2}$
+b. $\sqrt{2}$
+c. $2$
+d. $4$
+
+:::: {.content-visible when-format="html"}
+::: {.quiz-explanation}
+The period is $2\pi\sqrt{m/K}$, which is proportional to $\sqrt{m}$.
+:::
+::::
+:::::
+
+::::: {.quiz-question}
+**6.** A block on a smooth horizontal surface is attached to a wall on its left by a spring. Sketch the spring force acting on the block when the spring is **(i)** stretched, **(ii)** unstretched, **(iii)** compressed.
+
+::: {.callout-note title="Answer" collapse="true"}
+**(i)** The force points to the left, towards the wall. **(ii)** There is no spring force. **(iii)** The force points to the right, away from the wall. In all cases the force acts along the spring.
+:::
+:::::
+
+::::: {.quiz-question}
+**7.** A spring with $K = 10$ N/m and $\ell_0 = 2$ m has its base at the origin. Calculate the spring force acting on a particle at ${\bf r} = 3{\bf E}_x+4{\bf E}_y$ m.
+
+::: {.callout-note title="Answer" collapse="true"}
+The length of the spring is $\lnorm{\bf r}\rnorm = 5$ m and its stretch is $5-2 = 3$ m. Then ${\bf F}_s = -(10)(3)\dfrac{3{\bf E}_x+4{\bf E}_y}{5} = -18{\bf E}_x-24{\bf E}_y$ N, with magnitude $30$ N.
+:::
+:::::
+
+::::: {.quiz-question}
+**8.** A block of mass $m$ moves along ${\bf E}_x$ on a smooth surface. It is attached to a wall by a spring of stiffness $K$ and unstretched length $\ell_0$. Write its equation of motion if the origin is taken **(i)** at the wall, and **(ii)** at the position of the block when the spring is unstretched.
+
+::: {.callout-note title="Answer" collapse="true"}
+**(i)** The stretch is $x-\ell_0$, so $m\ddot{x}+K(x-\ell_0) = 0$. **(ii)** The stretch is $x$, so $m\ddot{x}+Kx = 0$. Both describe the same motion; the second is simpler.
+:::
+:::::
+
+::::: {.quiz-question}
+**9.** A $2$ kg mass hangs at rest from a vertical spring with $K = 100$ N/m. Calculate the stretch of the spring and the natural frequency of small vertical oscillations.
+
+::: {.callout-note title="Answer" collapse="true"}
+At rest, $K\varepsilon = mg$, so $\varepsilon = (2)(9.81)/100 = 0.196$ m. The natural frequency is $\sqrt{K/m} = \sqrt{50} = 7.07$ rad/s.
+:::
+:::::
 
 ## Exercises
+
+[Download the exercises (PDF, Set 09)](https://mech230.github.io/S27/assets/problem_sets/set09_spring_force.pdf){.btn .btn-primary .btn-sm role="button" download="set09_spring_force.pdf"}
 
 Complete [this](https://colab.research.google.com/drive/1zIuB6Ovq1QWNSRoEht7LhWr2APq-lmqb?usp=sharing) introduction to vibrations.
 
