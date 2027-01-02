@@ -640,9 +640,9 @@ An FBD shows only the forces and moments exerted on the body. The term $m\mathbf
 
 ## Exercises
 
-[Download the exercises (PDF, Set 01)](https://mech230.github.io/S27/assets/problem_sets/set01_FBDs.pdf){.btn .btn-primary .btn-sm role="button" download="set01_FBDs.pdf"} Problems 1 to 13 in the PDF are exercises 3 to 15 below, and its problem 14 is an additional one on pulleys.
+[Download the exercises (PDF, Set 02)](https://mech230.github.io/S27/assets/problem_sets/set02_FBDs.pdf){.btn .btn-primary .btn-sm role="button" download="set02_FBDs.pdf"} Problems 1 to 13 in the PDF are exercises 3 to 15 below, and its problem 14 is an additional one on pulleys.
 
-*Problems 3 to 15 are from Set 01 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.*
+*Problems 3 to 15 are from Set 02 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.*
 
 **1.** A block of mass $m$ slides on a smooth horizontal surface. It is attached to a wall by a linear spring of stiffness $k$ and unstretched length $\ell_0$. This system is a simple harmonic oscillator. Draw the FBD of the block when the spring is stretched.
 
