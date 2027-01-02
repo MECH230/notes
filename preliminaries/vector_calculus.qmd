@@ -726,9 +726,9 @@ $\frac{d}{dt}({\bf v}\cdot{\bf v}) = 2{\bf v}\cdot{\bf a}$. At $t=1$ s, ${\bf v}
 
 ## Exercises
 
-[Download the exercises (PDF, Set 01)](https://mech230.github.io/S27/assets/problem_sets/set01_vectors.pdf){.btn .btn-primary .btn-sm role="button" download="set01_vectors.pdf"} Exercise 7 is only on this page.
+[Download the exercises (PDF, Set 02)](https://mech230.github.io/S27/assets/problem_sets/set02_vectors.pdf){.btn .btn-primary .btn-sm role="button" download="set02_vectors.pdf"} Exercise 7 is only on this page.
 
-*Problems 1 to 6 are from Set 01 – Vector Calculus.*
+*Problems 1 to 6 are from Set 02 – Vector Calculus.*
 
 **1.** Two cords are pulling on a hook with tensions $T_1 = 100$ N and $T_2 = 50$ N as shown. Using the parallelogram law, determine the magnitude of the resultant force and the angle it makes with the horizontal, measured counterclockwise. Do not introduce a Cartesian basis.
 

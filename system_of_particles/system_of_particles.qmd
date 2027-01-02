@@ -379,9 +379,9 @@ The external forces are the two weights and the vertical normal forces of the ra
 
 ## Exercises
 
-[Download the exercises (PDF, Set 14)](https://mech230.github.io/S27/assets/problem_sets/set14_systems_of_particles.pdf){.btn .btn-primary .btn-sm role="button" download="set14_systems_of_particles.pdf"}
+[Download the exercises (PDF, Set 15)](https://mech230.github.io/S27/assets/problem_sets/set15_systems_of_particles.pdf){.btn .btn-primary .btn-sm role="button" download="set15_systems_of_particles.pdf"}
 
-*The following problems are from Set 14 – System of Particles.*
+*The following problems are from Set 15 – System of Particles.*
 
 **1.** [MKB 3/168] Show that during the (very brief) collision, the linear momentum of the bullet–pendulum system is conserved. *(ans. $\theta=20.7^\circ$, $n=99.8\%$)*
 

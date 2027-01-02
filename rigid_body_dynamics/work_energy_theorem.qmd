@@ -422,9 +422,9 @@ The weight does work $mgh$. The normal force does no work, because it is perpend
 
 ## Exercises
 
-[Download the exercises (PDF, Set 23)](https://mech230.github.io/S27/assets/problem_sets/set23_RB_work_energy_theorem.pdf){.btn .btn-primary .btn-sm role="button" download="set23_RB_work_energy_theorem.pdf"}
+[Download the exercises (PDF, Set 24)](https://mech230.github.io/S27/assets/problem_sets/set24_RB_work_energy_theorem.pdf){.btn .btn-primary .btn-sm role="button" download="set24_RB_work_energy_theorem.pdf"}
 
-*The following problems are from Set 23 – Work–Energy Theorem for Rigid Bodies.*
+*The following problems are from Set 24 – Work–Energy Theorem for Rigid Bodies.*
 
 **1.** [MKB 6/96] *(ans. $v_A=\sqrt{2gx\sin\theta}$, $v_B=\sqrt{gx\sin\theta}$)*
 

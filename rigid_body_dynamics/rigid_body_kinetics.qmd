@@ -403,9 +403,9 @@ $mv_C = J$ gives $v_C = J/m$. About $C$, $\frac{1}{12}mL^2\omega = J\frac{L}{2}$
 
 ## Exercises
 
-### Set 19 – Rigid Body Translation
+### Set 20 – Rigid Body Translation
 
-[Download the exercises (PDF, Set 19)](https://mech230.github.io/S27/assets/problem_sets/set19_RB_translation.pdf){.btn .btn-primary .btn-sm role="button" download="set19_RB_translation.pdf"}
+[Download the exercises (PDF, Set 20)](https://mech230.github.io/S27/assets/problem_sets/set20_RB_translation.pdf){.btn .btn-primary .btn-sm role="button" download="set20_RB_translation.pdf"}
 
 **1.** [MKB 6/6] *(ans. $a=5.66$ m/s$^2$)*
 
@@ -423,9 +423,9 @@ $mv_C = J$ gives $v_C = J/m$. About $C$, $\frac{1}{12}mL^2\omega = J\frac{L}{2}$
 
 ![MKB 6/22.](../figures/rigid_body_kinetics/problems/06-022.png){width=50%}
 
-### Set 20 – Fixed Point Rotation
+### Set 21 – Fixed Point Rotation
 
-[Download the exercises (PDF, Set 20)](https://mech230.github.io/S27/assets/problem_sets/set20_fixed_point_rotation.pdf){.btn .btn-primary .btn-sm role="button" download="set20_fixed_point_rotation.pdf"}
+[Download the exercises (PDF, Set 21)](https://mech230.github.io/S27/assets/problem_sets/set21_fixed_point_rotation.pdf){.btn .btn-primary .btn-sm role="button" download="set21_fixed_point_rotation.pdf"}
 
 **1.** [MKB 6/29] *(ans. $\alpha=1.193$ rad/s$^2$ CCW, $F_A=769$ N)*
 
@@ -462,9 +462,9 @@ $mv_C = J$ gives $v_C = J/m$. About $C$, $\frac{1}{12}mL^2\omega = J\frac{L}{2}$
 {{< video https://youtu.be/HGiVnQbItTI title="Solution – MKB 7/66 A rotating shaft with a mass imbalance" >}}
 
 
-### Set 21 – General Plane Motion
+### Set 22 – General Plane Motion
 
-[Download the exercises (PDF, Set 21)](https://mech230.github.io/S27/assets/problem_sets/set21_general_plane_motion.pdf){.btn .btn-primary .btn-sm role="button" download="set21_general_plane_motion.pdf"}
+[Download the exercises (PDF, Set 22)](https://mech230.github.io/S27/assets/problem_sets/set22_general_plane_motion.pdf){.btn .btn-primary .btn-sm role="button" download="set22_general_plane_motion.pdf"}
 
 **1.** [MKB 6/61] *(ans. $\alpha=48.8$ rad/s$^2$ CW, $\bar a_x=0$, $\bar a_y=5$ m/s$^2$)*
 
@@ -493,9 +493,9 @@ $mv_C = J$ gives $v_C = J/m$. About $C$, $\frac{1}{12}mL^2\omega = J\frac{L}{2}$
 
 ![MKB 6/77.](../figures/rigid_body_kinetics/problems/06-077.png){width=50%}
 
-### Set 22 – Impulse and Momentum for Rigid Bodies
+### Set 23 – Impulse and Momentum for Rigid Bodies
 
-[Download the exercises (PDF, Set 22)](https://mech230.github.io/S27/assets/problem_sets/set22_RB_impulse_momentum.pdf){.btn .btn-primary .btn-sm role="button" download="set22_RB_impulse_momentum.pdf"}
+[Download the exercises (PDF, Set 23)](https://mech230.github.io/S27/assets/problem_sets/set23_RB_impulse_momentum.pdf){.btn .btn-primary .btn-sm role="button" download="set23_RB_impulse_momentum.pdf"}
 
 **1.** [MKB 6/136] *(ans. $\omega=1.811$ rad/s CCW)*
 

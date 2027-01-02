@@ -986,7 +986,7 @@ For rigid bodies, $C$ behaves as a material point:
     {\bf a}_C-{\bf a}_A = \balpha\times({\bf r}_C-{\bf r}_A)+\bomega\times\lp\bomega\times({\bf r}_C-{\bf r}_A)\rp.
 \end{align}
 
-*Example: Find the center of mass of any body from Set 15.*
+*Example: Find the center of mass of any body from Set 16.*
 
 ## Linear Momentum
 
@@ -1546,9 +1546,9 @@ $\frac{1}{2}mR^2+mR^2 = \frac{3}{2}mR^2$.
 
 ## Exercises
 
-### Set 15 – Rigid Body Kinematics
+### Set 16 – Rigid Body Kinematics
 
-[Download the exercises (PDF, Set 15)](https://mech230.github.io/S27/assets/problem_sets/set15_rigid_body_kinematics.pdf){.btn .btn-primary .btn-sm role="button" download="set15_rigid_body_kinematics.pdf"}
+[Download the exercises (PDF, Set 16)](https://mech230.github.io/S27/assets/problem_sets/set16_rigid_body_kinematics.pdf){.btn .btn-primary .btn-sm role="button" download="set16_rigid_body_kinematics.pdf"}
 
 **1.** [MKB 5/10] *(ans. $\mathbf{v}_B=-11\mathbf{E}_x$ m/s, $\mathbf{a}_B=22\mathbf{E}_x-220\mathbf{E}_y$ m/s$^2$)*
 
@@ -1574,9 +1574,9 @@ $\frac{1}{2}mR^2+mR^2 = \frac{3}{2}mR^2$.
 
 ![MKB 5/69.](../figures/rigid_body_kinematics/problems/05-069.png){width=50%}
 
-### Set 16 – IC and Particle in Non-inertial Frame
+### Set 17 – IC and Particle in Non-inertial Frame
 
-[Download the exercises (PDF, Set 16)](https://mech230.github.io/S27/assets/problem_sets/set16_IC_and_noninertial_frame.pdf){.btn .btn-primary .btn-sm role="button" download="set16_IC_and_noninertial_frame.pdf"}
+[Download the exercises (PDF, Set 17)](https://mech230.github.io/S27/assets/problem_sets/set17_IC_and_noninertial_frame.pdf){.btn .btn-primary .btn-sm role="button" download="set17_IC_and_noninertial_frame.pdf"}
 
 **1.** [MKB 5/102] *(ans. $\alpha=0.286$ rad/s$^2$, $a_A=0.653$ m/s$^2$ down)*
 
@@ -1596,9 +1596,9 @@ $\frac{1}{2}mR^2+mR^2 = \frac{3}{2}mR^2$.
 
 {{< video https://youtu.be/IG7Qtj2TdFQ title="Solution – MKB 5/143" >}}
 
-### Set 17 – Rolling and Sliding
+### Set 18 – Rolling and Sliding
 
-[Download the exercises (PDF, Set 17)](https://mech230.github.io/S27/assets/problem_sets/set17_rolling_and_sliding.pdf){.btn .btn-primary .btn-sm role="button" download="set17_rolling_and_sliding.pdf"}
+[Download the exercises (PDF, Set 18)](https://mech230.github.io/S27/assets/problem_sets/set18_rolling_and_sliding.pdf){.btn .btn-primary .btn-sm role="button" download="set18_rolling_and_sliding.pdf"}
 
 **1.** [MKB 5/55] *(ans. $v_O=6.93$ m/s, $\omega=21.3$ rad/s CW)*
 
@@ -1620,9 +1620,9 @@ $\frac{1}{2}mR^2+mR^2 = \frac{3}{2}mR^2$.
 
 ![MKB 5/100.](../figures/rigid_body_kinematics/problems/05-100.png){width=50%}
 
-### Set 18 – Moments of Inertia
+### Set 19 – Moments of Inertia
 
-[Download the exercises (PDF, Set 18)](https://mech230.github.io/S27/assets/problem_sets/set18_angular_momentum_of_RB.pdf){.btn .btn-primary .btn-sm role="button" download="set18_angular_momentum_of_RB.pdf"}
+[Download the exercises (PDF, Set 19)](https://mech230.github.io/S27/assets/problem_sets/set19_angular_momentum_of_RB.pdf){.btn .btn-primary .btn-sm role="button" download="set19_angular_momentum_of_RB.pdf"}
 
 **1.** [MKB B/4] Integration required. *(ans. $I_{xx}=\frac{3}{10}mr^2$, $I_{yy}=\frac{2}{5}m(r^4+h^2)/(r^2)$)*
 

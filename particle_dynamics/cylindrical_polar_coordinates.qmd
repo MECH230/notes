@@ -576,7 +576,7 @@ By the product rule, $\dot r\,{\bf e}_r + r\,\dfrac{d{\bf e}_r}{dt}$, and $\dfra
 
 ## Exercises
 
-[Download the exercises (PDF, Set 05)](https://mech230.github.io/S27/assets/problem_sets/set05_cylinderical_polar_coordinates.pdf){.btn .btn-primary .btn-sm role="button" download="set05_cylinderical_polar_coordinates.pdf"}
+[Download the exercises (PDF, Set 06)](https://mech230.github.io/S27/assets/problem_sets/set06_cylinderical_polar_coordinates.pdf){.btn .btn-primary .btn-sm role="button" download="set06_cylinderical_polar_coordinates.pdf"}
 
 In both the following problems, set up a cylindrical polar coordinate system whose origin is taken to be at the vertex of the cone.
 
@@ -591,7 +591,7 @@ See an animation of the cylindrical-polar basis for a particle moving aroubd a c
 ![MKB 3/193.](../figures/cylindrical_polar_coordinates/03-193.png){width=50%}
 
 
-*The following problems are from Set 05 – Cylindrical Polar Coordinates.*
+*The following problems are from Set 06 – Cylindrical Polar Coordinates.*
 
 **1.** [MKB 2/121] Take the origin at the satellite; $\mathbf{E}_x$ rightwards, $\mathbf{E}_y$ upwards. Write the position in both cylindrical and Cartesian coordinates. *(ans. $v = 360$ m/s, $a = 20.1$ m/s$^2$)*
 

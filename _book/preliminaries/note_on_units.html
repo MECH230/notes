@@ -33,7 +33,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../preliminaries/free_body_diagrams.html" rel="next">
+<link href="../preliminaries/vector_calculus.html" rel="next">
 <link href="../grades.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -348,14 +348,14 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../preliminaries/free_body_diagrams.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Free Body Diagrams</span></span></a>
+  <a href="../preliminaries/vector_calculus.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Vector Calculus</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../preliminaries/vector_calculus.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Vector Calculus</span></span></a>
+  <a href="../preliminaries/free_body_diagrams.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Free Body Diagrams</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -647,7 +647,7 @@ window.Quarto = {
 </section>
 <section id="quiz-check-your-understanding" class="level2" data-number="1.2">
 <h2 data-number="1.2" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">1.2</span> Quiz: Check Your Understanding</h2>
-<p>Questions 1 to 4 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
+<p>Choose or type one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers are saved.</p>
 <div class="quiz-question" data-qid="units-q1" data-answer="b">
 <p><strong>1.</strong> Which of these is a unit of mass in US customary units?</p>
 <ol type="a">
@@ -696,68 +696,35 @@ window.Quarto = {
 <p>Force is mass times acceleration, so <span class="math inline">\(1\)</span> N <span class="math inline">\(= 1\)</span> kg<span class="math inline">\(\cdot\)</span>m/s<span class="math inline">\(^2\)</span>.</p>
 </div>
 </div>
-<div class="quiz-question">
-<p><strong>5.</strong> Convert <span class="math inline">\(72\)</span> km/h to m/s, and <span class="math inline">\(30\)</span> mi/h to ft/sec (<span class="math inline">\(1\)</span> mi <span class="math inline">\(= 5280\)</span> ft).</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><span class="math inline">\(72\cdot\dfrac{1000}{3600} = 20\)</span> m/s, and <span class="math inline">\(30\cdot\dfrac{5280}{3600} = 44\)</span> ft/sec.</p>
+<div class="quiz-question" data-qid="units-q5" data-input="number" data-answer="20" data-unit="m/s">
+<p><strong>5.</strong> Convert <span class="math inline">\(72\)</span> km/h to m/s.</p>
+<div class="quiz-explanation">
+<p><span class="math inline">\(72\cdot\dfrac{1000}{3600} = 20\)</span> m/s.</p>
 </div>
 </div>
+<div class="quiz-question" data-qid="units-q6" data-input="number" data-answer="44" data-unit="ft/sec">
+<p><strong>6.</strong> Convert <span class="math inline">\(30\)</span> mi/h to ft/sec (<span class="math inline">\(1\)</span> mi <span class="math inline">\(= 5280\)</span> ft).</p>
+<div class="quiz-explanation">
+<p><span class="math inline">\(30\cdot\dfrac{5280}{3600} = 44\)</span> ft/sec.</p>
 </div>
 </div>
-<div class="quiz-question">
-<p><strong>6.</strong> <span class="math inline">\(v\)</span> is a speed, <span class="math inline">\(h\)</span> a height, <span class="math inline">\(t\)</span> a time, <span class="math inline">\(m\)</span> a mass, and <span class="math inline">\(F\)</span> the magnitude of a force. Which one of these expressions cannot be correct, whatever the problem is? <span class="math inline">\(\;v = \sqrt{2gh}\)</span>, <span class="math inline">\(\;v = gh\)</span>, <span class="math inline">\(\;t = \sqrt{2h/g}\)</span>, <span class="math inline">\(\;F = mv/t\)</span>.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
+<div class="quiz-question" data-qid="units-q7" data-answer="b">
+<p><strong>7.</strong> <span class="math inline">\(v\)</span> is a speed, <span class="math inline">\(h\)</span> a height, <span class="math inline">\(t\)</span> a time, <span class="math inline">\(m\)</span> a mass, and <span class="math inline">\(F\)</span> the magnitude of a force. Which one of these expressions cannot be correct, whatever the problem is?</p>
+<ol type="a">
+<li><span class="math inline">\(v = \sqrt{2gh}\)</span></li>
+<li><span class="math inline">\(v = gh\)</span></li>
+<li><span class="math inline">\(t = \sqrt{2h/g}\)</span></li>
+<li><span class="math inline">\(F = mv/t\)</span></li>
+</ol>
+<div class="quiz-explanation">
 <p><span class="math inline">\(v = gh\)</span> cannot be correct: <span class="math inline">\(gh\)</span> has units (m/s<span class="math inline">\(^2\)</span>)(m) <span class="math inline">\(=\)</span> m<span class="math inline">\(^2\)</span>/s<span class="math inline">\(^2\)</span>, which is not a speed. The units of the other three agree on both sides.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="quiz-question">
-<p><strong>7.</strong> Calculate the magnitude of the resultant force on <strong>(i)</strong> a <span class="math inline">\(2\)</span> kg block with an acceleration of <span class="math inline">\(3\)</span> m/s<span class="math inline">\(^2\)</span>, and <strong>(ii)</strong> a block which weighs <span class="math inline">\(64.4\)</span> lb with an acceleration of <span class="math inline">\(3\)</span> ft/sec<span class="math inline">\(^2\)</span>.</p>
-<div class="callout callout-style-default callout-note callout-titled" title="Answer">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Answer
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><strong>(i)</strong> <span class="math inline">\(F = (2)(3) = 6\)</span> N. <strong>(ii)</strong> First find the mass, <span class="math inline">\(m = 64.4/32.2 = 2\)</span> slugs. Then <span class="math inline">\(F = (2)(3) = 6\)</span> lb.</p>
-</div>
-</div>
 </div>
 </div>
 </section>
 <section id="exercises" class="level2" data-number="1.3">
 <h2 data-number="1.3" class="anchored" data-anchor-id="exercises"><span class="header-section-number">1.3</span> Exercises</h2>
-<p><a href="https://mech230.github.io/S27/assets/problem_sets/set02_units.pdf" class="btn btn-primary btn-sm" role="button" download="set02_units.pdf">Download the exercises (PDF, Set 02)</a></p>
-<p><em>The following problems are from Set 02 – Units.</em></p>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set03_units.pdf" class="btn btn-primary btn-sm" role="button" download="set03_units.pdf">Download the exercises (PDF, Set 03)</a></p>
+<p><em>The following problems are from Set 03 – Units.</em></p>
 <p><strong>1.</strong> [MKB 1/2] Familiarise yourself with the U.S. unit of mass (slugs). Note that <span class="math inline">\(1\)</span> kg <span class="math inline">\(\approx 0.0685\)</span> slugs. <em>(ans. <span class="math inline">\(W = 14\,720\)</span> N or <span class="math inline">\(3310\)</span> lb; <span class="math inline">\(m = 102.8\)</span> slugs)</em></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -969,6 +936,8 @@ W10=
   MECH230 quiz questions (Phase 5)
   Turns each  ::: {.quiz-question qid="..." answer="c"}  block in a page
   into a multiple-choice question with a "Check answer" button.
+  A block with  input="number" answer="20" unit="m/s"  gets a box to type
+  a number instead (accepted within 1%, or set tol="0.05" for 5%).
   - 2 attempts; after a correct answer or 2 wrong ones, the answer and the
     explanation (::: {.quiz-explanation}) are shown.
   - If the student is signed in, every attempt is saved to the
@@ -985,6 +954,10 @@ W10=
   .quiz-choice .quiz-letter { font-weight: 600; min-width: 1.6rem; }
   .quiz-choice.is-correct { border-color: #198754; background: rgba(25, 135, 84, 0.08); }
   .quiz-choice.is-wrong { border-color: #dc3545; background: rgba(220, 53, 69, 0.06); }
+  .quiz-typed { display: flex; align-items: center; gap: 0.5rem; margin: 0.75rem 0; }
+  .quiz-typed input { max-width: 11rem; }
+  .quiz-typed.is-correct input { border-color: #198754; background: rgba(25, 135, 84, 0.08); }
+  .quiz-typed.is-wrong input { border-color: #dc3545; background: rgba(220, 53, 69, 0.06); }
   .quiz-locked .quiz-choice { cursor: default; }
   .quiz-feedback { margin-top: 0.5rem; font-weight: 500; }
   .quiz-feedback.ok { color: #198754; }
@@ -999,16 +972,30 @@ W10=
   const letters = "abcdefghij";
   const quizzes = [];
 
+  // "1,250 m/s", "-3.2e2" or "6" -> number; NaN if it is not a number, or has another unit
+  function readNumber(text, unit) {
+    const m = text.trim().replace(/\u2212/g, "-").replace(/(\d),(?=\d{3}(\D|$))/g, "$1").match(/^([-+]?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?)\s*(.*)$/i);
+    const clean = u => (u || "").toLowerCase().replace(/\s/g, "").replace(/sec/g, "s");
+    return m && (!m[2] || clean(m[2]) === clean(unit)) ? Number(m[1]) : NaN;
+  }
+
   function setup(el) {
     const qid = el.dataset.qid;
     const answer = (el.dataset.answer || "").toLowerCase();
     if (!qid || !answer) return;
+    const typed = el.dataset.input === "number", unit = el.dataset.unit || "";
     const list = [...el.querySelectorAll("ol, ul")].find(l => !l.closest(".quiz-explanation"));
-    if (!list) return;
+    if (!list && !typed) return;
     const explanation = el.querySelector(".quiz-explanation");
     if (explanation) explanation.hidden = true;
 
     const choices = document.createElement("div");
+    if (typed) {
+      choices.className = "quiz-typed";
+      choices.innerHTML = `<input type="text" class="form-control" inputmode="text" autocomplete="off" maxlength="40" placeholder="Type your answer"><span></span>`;
+      choices.querySelector("input").setAttribute("aria-label", "Your answer" + (unit ? " in " + unit : ""));
+      choices.querySelector("span").textContent = unit;
+    } else {
     choices.className = "quiz-choices";
     choices.setAttribute("role", "radiogroup");
     [...list.children].forEach((li, i) => {
@@ -1021,7 +1008,9 @@ W10=
       while (li.firstChild) text.appendChild(li.firstChild);
       choices.appendChild(label);
     });
-    list.replaceWith(choices);
+    }
+    if (typed) (explanation?.closest(".quiz-question > *") || el.lastElementChild).before(choices);
+    else list.replaceWith(choices);
 
     const controls = document.createElement("div");
     controls.innerHTML = `<button type="button" class="btn btn-primary btn-sm">Check answer</button>
@@ -1035,12 +1024,13 @@ W10=
 
     q.show = (choice, correct, restoring = false) => {
       choices.querySelectorAll(".quiz-choice").forEach(c => c.classList.remove("is-wrong"));
-      const picked = choices.querySelector(`[data-letter="${choice}"]`);
+      const picked = typed ? null : choices.querySelector(`[data-letter="${choice}"]`);
+      if (typed) { choices.querySelector("input").value = choice ?? ""; choices.classList.toggle("is-correct", correct); choices.classList.toggle("is-wrong", !correct); }
       if (picked) { picked.querySelector("input").checked = true; picked.classList.add(correct ? "is-correct" : "is-wrong"); }
       if (correct) {
         feedback.className = "quiz-feedback ok"; feedback.textContent = "Correct!";
       } else if (q.attempts >= MAX_ATTEMPTS) {
-        feedback.className = "quiz-feedback bad"; feedback.textContent = `Not quite. The correct answer is (${answer}).`;
+        feedback.className = "quiz-feedback bad"; feedback.textContent = `Not quite. The correct answer is ${typed ? `${answer} ${unit}`.trim() : `(${answer})`}.`;
       } else {
         feedback.className = "quiz-feedback bad";
         feedback.textContent = `Not quite. You have ${MAX_ATTEMPTS - q.attempts} more attempt${MAX_ATTEMPTS - q.attempts === 1 ? "" : "s"}.`;
@@ -1051,16 +1041,22 @@ W10=
     q.lock = () => {
       q.done = true;
       el.classList.add("quiz-locked");
-      choices.querySelector(`[data-letter="${answer}"]`)?.classList.add("is-correct");
+      if (!typed) choices.querySelector(`[data-letter="${answer}"]`)?.classList.add("is-correct");
       choices.querySelectorAll("input").forEach(i => (i.disabled = true));
       button.hidden = true;
       if (explanation) explanation.hidden = false;
     };
 
     button.addEventListener("click", async () => {
-      const sel = choices.querySelector("input:checked");
-      if (!sel) { feedback.className = "quiz-feedback bad"; feedback.textContent = "Choose an answer first."; return; }
-      const choice = sel.value, correct = choice === answer;
+      const sel = choices.querySelector(typed ? "input" : "input:checked");
+      const value = typed ? readNumber(sel.value, unit) : null;
+      if (!sel || (typed && Number.isNaN(value))) {     // does not use up an attempt
+        feedback.className = "quiz-feedback bad";
+        feedback.textContent = !typed ? "Choose an answer first." : unit ? `Type a number in ${unit}.` : "Type a number.";
+        return;
+      }
+      const choice = typed ? sel.value.trim() : sel.value;
+      const correct = typed ? Math.abs(value - Number(answer)) <= Math.abs(Number(answer)) * Number(el.dataset.tol || 0.01) + 1e-9 : choice === answer;
       q.attempts += 1;
       q.show(choice, correct);
       const m = window.mech230;
@@ -1074,11 +1070,14 @@ W10=
       }
     });
 
+    if (typed) choices.querySelector("input").addEventListener("keydown", e => { if (e.key === "Enter" && !q.done) { e.preventDefault(); button.click(); } });
+
     q.reset = () => {
       q.attempts = 0; q.done = false;
       el.classList.remove("quiz-locked");
       choices.querySelectorAll(".quiz-choice").forEach(c => c.classList.remove("is-correct", "is-wrong"));
-      choices.querySelectorAll("input").forEach(i => { i.disabled = false; i.checked = false; });
+      choices.classList.remove("is-correct", "is-wrong");
+      choices.querySelectorAll("input").forEach(i => { i.disabled = false; i.checked = false; if (typed) i.value = ""; });
       button.hidden = false; feedback.textContent = ""; feedback.className = "quiz-feedback"; save.textContent = "";
       if (explanation) explanation.hidden = true;
     };
@@ -1540,8 +1539,8 @@ window._ojs.runtime.interpretFromScriptTags();
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../preliminaries/free_body_diagrams.html" class="pagination-link" aria-label="Free Body Diagrams">
-        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Free Body Diagrams</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../preliminaries/vector_calculus.html" class="pagination-link" aria-label="Vector Calculus">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Vector Calculus</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

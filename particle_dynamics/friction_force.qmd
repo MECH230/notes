@@ -329,9 +329,9 @@ With ${\bf E}_x$ to the right, ${\bf v}_{rel} = 1{\bf E}_x-2{\bf E}_x = -{\bf E}
 
 ## Exercises
 
-[Download the exercises (PDF, Set 10)](https://mech230.github.io/S27/assets/problem_sets/set10_friction_force.pdf){.btn .btn-primary .btn-sm role="button" download="set10_friction_force.pdf"}
+[Download the exercises (PDF, Set 11)](https://mech230.github.io/S27/assets/problem_sets/set11_friction_force.pdf){.btn .btn-primary .btn-sm role="button" download="set11_friction_force.pdf"}
 
-*The following problems are from Set 10 – Friction.*
+*The following problems are from Set 11 – Friction.*
 
 **1.** [MKB 3/2] Consider taking $\mathbf{E}_x$ along and $\mathbf{E}_y$ perpendicular to the incline. Assume sticking first; check the static criterion. *(ans. (a) $a=1.118$ m/s$^2$ down incline; (b) $a=0$; (c) $a=2.04$ m/s$^2$ up incline)*
 
@@ -341,7 +341,7 @@ With ${\bf E}_x$ to the right, ${\bf v}_{rel} = 1{\bf E}_x-2{\bf E}_x = -{\bf E}
 
 ![MKB 3/30.](../figures/friction_force/03-030.png){width=50%}
 
-**3.** [MKB 3/47] Compare the Serret–Frenet basis here with MKB 3/43 from Set 07. *(ans. $N=156.2$ lb, $a=27.7$ ft/sec$^2$)*
+**3.** [MKB 3/47] Compare the Serret–Frenet basis here with MKB 3/43 from Set 08. *(ans. $N=156.2$ lb, $a=27.7$ ft/sec$^2$)*
 
 ![MKB 3/47.](../figures/friction_force/03-047.png){width=50%}
 

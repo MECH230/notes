@@ -171,9 +171,9 @@ With $s_A$ and $s_B$ measured downwards from the center of the pulley, $s_A+s_B+
 
 ## Exercises
 
-[Download the exercises (PDF, Set 06)](https://mech230.github.io/S27/assets/problem_sets/set06_contrained_motion.pdf){.btn .btn-primary .btn-sm role="button" download="set06_contrained_motion.pdf"}
+[Download the exercises (PDF, Set 07)](https://mech230.github.io/S27/assets/problem_sets/set07_contrained_motion.pdf){.btn .btn-primary .btn-sm role="button" download="set07_contrained_motion.pdf"}
 
-*The following problems are from Set 06 – Constrained Motion.*
+*The following problems are from Set 07 – Constrained Motion.*
 
 **1.** [MKB 2/99] Determine the $\mathbf{e}_r$ and $\mathbf{e}_\theta$ components of the acceleration of pin $P$; origin at the centre of the circular slot. *(ans. $a_n = 66.0$ mm/s$^2$, $a_t = 29.7$ mm/s$^2$)*
 

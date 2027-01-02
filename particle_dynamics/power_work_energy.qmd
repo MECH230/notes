@@ -489,9 +489,9 @@ The power is ${\bf W}\cdot{\bf v} = -mg\dot{y}$. It is negative on the way up (t
 
 ## Exercises
 
-[Download the exercises (PDF, Set 11)](https://mech230.github.io/S27/assets/problem_sets/set11_energy.pdf){.btn .btn-primary .btn-sm role="button" download="set11_energy.pdf"}
+[Download the exercises (PDF, Set 12)](https://mech230.github.io/S27/assets/problem_sets/set12_energy.pdf){.btn .btn-primary .btn-sm role="button" download="set12_energy.pdf"}
 
-*The following problems are from Set 11 – Power, Work and Energy.*
+*The following problems are from Set 12 – Power, Work and Energy.*
 
 **1.** [MKB 3/128] Only the gravitational force acts on the spacecraft, so energy is conserved. Use conservation of energy. *(ans. $v_B = 26\,300$ km/h)*
 

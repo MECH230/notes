@@ -649,9 +649,9 @@ $x(0) = 0$ and $x(6) = 0$, so the displacement is ${\bf 0}$. The particle turns 
 
 ## Exercises
 
-[Download the exercises (PDF, Set 03)](https://mech230.github.io/S27/assets/problem_sets/set03_rectilinear_motion.pdf){.btn .btn-primary .btn-sm role="button" download="set03_rectilinear_motion.pdf"}
+[Download the exercises (PDF, Set 04)](https://mech230.github.io/S27/assets/problem_sets/set04_rectilinear_motion.pdf){.btn .btn-primary .btn-sm role="button" download="set04_rectilinear_motion.pdf"}
 
-*The following problems are from Set 03 – Rectilinear Motion.*
+*The following problems are from Set 04 – Rectilinear Motion.*
 
 **1.** [MKB 2/24] Solve $a(x)$ as a piecewise function. *(ans. $v = 8$ ft/sec)*
 

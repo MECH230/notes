@@ -470,9 +470,9 @@ $\kappa = \dfrac{|y''|}{(1+y'^2)^{3/2}} = \dfrac{2}{(1+4x^2)^{3/2}}$ is the larg
 
 ## Exercises
 
-[Download the exercises (PDF, Set 07)](https://mech230.github.io/S27/assets/problem_sets/set07_serret_frenet.pdf){.btn .btn-primary .btn-sm role="button" download="set07_serret_frenet.pdf"}
+[Download the exercises (PDF, Set 08)](https://mech230.github.io/S27/assets/problem_sets/set08_serret_frenet.pdf){.btn .btn-primary .btn-sm role="button" download="set08_serret_frenet.pdf"}
 
-*The following problems are from Set 07 – The Serret–Frenet Basis.*
+*The following problems are from Set 08 – The Serret–Frenet Basis.*
 
 **1.** [MKB 2/79] Analyse the acceleration vector in the Serret–Frenet basis.
 

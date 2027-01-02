@@ -525,10 +525,10 @@ In questions 14 to 16, a bold symbol is a vector, with a magnitude and a directi
 :::: {.quiz-question}
 **8.** A sphere hangs from a cable and rests against a smooth wall. Sketch the directions of the forces that the cable and the wall exert on the sphere.
 
-![](../figures/free_body_diagrams/problems/pq8_sphere_setup){width=16%}
+![](../figures/free_body_diagrams/problems/pq8_sphere_setup){width=32%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/pq8_sphere_fbd){width=28%}
+![](../figures/free_body_diagrams/problems/pq8_sphere_fbd){width=34%}
 
 The cable pulls the sphere along the cable, toward the anchor. The smooth wall pushes the sphere away from the wall, along the normal to the wall.
 :::
@@ -537,10 +537,10 @@ The cable pulls the sphere along the cable, toward the anchor. The smooth wall p
 :::: {.quiz-question}
 **9.** A ladder leans against a smooth wall and stands on a smooth floor. Sketch the directions of the forces that the floor and the wall exert on the ladder.
 
-![](../figures/free_body_diagrams/problems/pq9_ladder_setup){width=28%}
+![](../figures/free_body_diagrams/problems/pq9_ladder_setup){width=48%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/pq9_ladder_fbd){width=31%}
+![](../figures/free_body_diagrams/problems/pq9_ladder_fbd){width=53%}
 
 Each smooth contact exerts a force normal to the surface. The floor pushes the ladder up, and the wall pushes it to the left.
 :::
@@ -549,10 +549,10 @@ Each smooth contact exerts a force normal to the surface. The floor pushes the l
 :::: {.quiz-question}
 **10.** A bar stands on a smooth floor and leans on the smooth corner of a step. Sketch the directions of the forces that the floor and the corner exert on the bar.
 
-![](../figures/free_body_diagrams/problems/pq10_step_setup){width=40%}
+![](../figures/free_body_diagrams/problems/pq10_step_setup){width=59%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/pq10_step_fbd){width=40%}
+![](../figures/free_body_diagrams/problems/pq10_step_fbd){width=59%}
 
 The force of the floor is normal to the floor. The step touches the bar at a corner, so the force of the corner is normal to the bar.
 :::
@@ -561,10 +561,10 @@ The force of the floor is normal to the floor. The step touches the bar at a cor
 :::: {.quiz-question}
 **11.** The pin at the end of the bar slides in a smooth slot. Sketch the direction of the force that the slot exerts on the pin. Can you tell its sense?
 
-![](../figures/free_body_diagrams/problems/pq11_slot_setup){width=28%}
+![](../figures/free_body_diagrams/problems/pq11_slot_setup){width=42%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/pq11_slot_fbd){width=28%}
+![](../figures/free_body_diagrams/problems/pq11_slot_fbd){width=42%}
 
 The force is normal to the slot, because the pin is free to slide along the slot. The slot can push the pin from either side, so the sense is known only after solving.
 :::
@@ -573,10 +573,10 @@ The force is normal to the slot, because the pin is free to slide along the slot
 :::: {.quiz-question}
 **12.** The spring is compressed. Sketch the direction of the force that the spring exerts on the block.
 
-![](../figures/free_body_diagrams/problems/pq12_spring_setup){width=38%}
+![](../figures/free_body_diagrams/problems/pq12_spring_setup){width=59%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/pq12_spring_fbd){width=41%}
+![](../figures/free_body_diagrams/problems/pq12_spring_fbd){width=58%}
 
 A compressed spring pushes the block away from the wall.
 :::
@@ -597,10 +597,10 @@ The force on the right bar is $-\mathbf{R}$. It has the same magnitude as $\math
 :::: {.quiz-question}
 **14.** A block rests on a smooth floor. Its weight $\mathbf{W}$ has magnitude $W = 30$ N. A vertical cable pulls it up with a tension $\mathbf{T}$ of magnitude $T = 10$ N, and the block does not move. Sketch the FBD of the block. Calculate the magnitude $N$ of the normal force, then write the vectors $\mathbf{W}$, $\mathbf{T}$, and $\mathbf{N}$.
 
-![](../figures/free_body_diagrams/problems/pq14_block_setup){width=27%}
+![](../figures/free_body_diagrams/problems/pq14_block_setup){width=39%}
 
 ::: {.callout-note title="Answer" collapse="true"}
-![](../figures/free_body_diagrams/problems/pq14_block_fbd){width=16%}
+![](../figures/free_body_diagrams/problems/pq14_block_fbd){width=33%}
 
 The block is in equilibrium, so $\mathbf{N} + \mathbf{T} + \mathbf{W} = \mathbf{0}$. This gives $N + T - W = 0$, so $N = 30 - 10 = 20$ N. The vectors are $\mathbf{W} = -30\,\mathbf{E}_y$ N, $\mathbf{T} = 10\,\mathbf{E}_y$ N, and $\mathbf{N} = 20\,\mathbf{E}_y$ N. The magnitudes of the normal force and the weight are not equal here.
 :::
@@ -640,9 +640,9 @@ An FBD shows only the forces and moments exerted on the body. The term $m\mathbf
 
 ## Exercises
 
-[Download the exercises (PDF, Set 00)](https://mech230.github.io/S27/assets/problem_sets/set00_FBDs.pdf){.btn .btn-primary .btn-sm role="button" download="set00_FBDs.pdf"} Problems 1 to 13 in the PDF are exercises 3 to 15 below, and its problem 14 is an additional one on pulleys.
+[Download the exercises (PDF, Set 01)](https://mech230.github.io/S27/assets/problem_sets/set01_FBDs.pdf){.btn .btn-primary .btn-sm role="button" download="set01_FBDs.pdf"} Problems 1 to 13 in the PDF are exercises 3 to 15 below, and its problem 14 is an additional one on pulleys.
 
-*Problems 3 to 15 are from Set 00 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.*
+*Problems 3 to 15 are from Set 01 – Free Body Diagrams. Gravity acts vertically down; all problems are set up in the vertical plane.*
 
 **1.** A block of mass $m$ slides on a smooth horizontal surface. It is attached to a wall by a linear spring of stiffness $k$ and unstretched length $\ell_0$. This system is a simple harmonic oscillator. Draw the FBD of the block when the spring is stretched.
 

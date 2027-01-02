@@ -385,9 +385,9 @@ No. The tension passes through $O$ and has no moment, but the weight has a momen
 
 ## Exercises
 
-[Download the exercises (PDF, Set 12)](https://mech230.github.io/S27/assets/problem_sets/set12_impulse_and_momentum.pdf){.btn .btn-primary .btn-sm role="button" download="set12_impulse_and_momentum.pdf"}
+[Download the exercises (PDF, Set 13)](https://mech230.github.io/S27/assets/problem_sets/set13_impulse_and_momentum.pdf){.btn .btn-primary .btn-sm role="button" download="set13_impulse_and_momentum.pdf"}
 
-*The following problems are from Set 12 – Impulse and Momentum.*
+*The following problems are from Set 13 – Impulse and Momentum.*
 
 **1.** [MKB 3/149] Straightforward application of the linear impulse–momentum equation. *(ans. $v=1.218$ m/s down)*
 

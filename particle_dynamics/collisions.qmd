@@ -321,9 +321,9 @@ The ball reaches the floor with speed $v = \sqrt{2gh}$ and leaves with $e v$. It
 
 ## Exercises
 
-[Download the exercises (PDF, Set 13)](https://mech230.github.io/S27/assets/problem_sets/set13_collisions.pdf){.btn .btn-primary .btn-sm role="button" download="set13_collisions.pdf"}
+[Download the exercises (PDF, Set 14)](https://mech230.github.io/S27/assets/problem_sets/set14_collisions.pdf){.btn .btn-primary .btn-sm role="button" download="set14_collisions.pdf"}
 
-*The following problems are from Set 13 – Collisions. In all of the following problems, specify the system you are considering. Are there any conservations in that system? Remember that the linear momentum of a system is conserved in a fixed direction if the sum of forces acting on the system along this direction is zero.*
+*The following problems are from Set 14 – Collisions. In all of the following problems, specify the system you are considering. Are there any conservations in that system? Remember that the linear momentum of a system is conserved in a fixed direction if the sum of forces acting on the system along this direction is zero.*
 
 **1.** [MKB 3/142]
 

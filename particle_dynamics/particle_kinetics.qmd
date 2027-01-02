@@ -364,9 +364,9 @@ The weight points vertically downwards in both. The drag force is opposite to ${
 
 ## Exercises
 
-[Download the exercises (PDF, Set 04)](https://mech230.github.io/S27/assets/problem_sets/set04_BoLM.pdf){.btn .btn-primary .btn-sm role="button" download="set04_BoLM.pdf"}
+[Download the exercises (PDF, Set 05)](https://mech230.github.io/S27/assets/problem_sets/set05_BoLM.pdf){.btn .btn-primary .btn-sm role="button" download="set05_BoLM.pdf"}
 
-*The following problems are from Set 04 – Balance of Linear Momentum.*
+*The following problems are from Set 05 – Balance of Linear Momentum.*
 
 **1.** [MKB 2/75] Take $\mathbf{E}_x$ along the incline and $\mathbf{E}_y$ perpendicular to it (upwards); origin at $A$. Follow the 4 steps. *(ans. $\theta = (90^\circ + \alpha)/2$)*
 

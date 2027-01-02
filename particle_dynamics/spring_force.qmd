@@ -273,11 +273,11 @@ At rest, $K\varepsilon = mg$, so $\varepsilon = (2)(9.81)/100 = 0.196$ m. The na
 
 ## Exercises
 
-[Download the exercises (PDF, Set 09)](https://mech230.github.io/S27/assets/problem_sets/set09_spring_force.pdf){.btn .btn-primary .btn-sm role="button" download="set09_spring_force.pdf"}
+[Download the exercises (PDF, Set 10)](https://mech230.github.io/S27/assets/problem_sets/set10_spring_force.pdf){.btn .btn-primary .btn-sm role="button" download="set10_spring_force.pdf"}
 
 Complete [this](https://colab.research.google.com/drive/1zIuB6Ovq1QWNSRoEht7LhWr2APq-lmqb?usp=sharing) introduction to vibrations.
 
-*The following problems are from Set 09 – Spring Force (Chapter 8 of MKB). In each problem, find the equation of motion of the block.*
+*The following problems are from Set 10 – Spring Force (Chapter 8 of MKB). In each problem, find the equation of motion of the block.*
 
 **1.** [MKB 8/2] *(ans. $\omega_n = 12$ rad/s, $f_n = 1.910$ Hz)*
 

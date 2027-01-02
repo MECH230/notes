@@ -164,7 +164,7 @@ See Section 1.6 in the book for a worked example.
 
 ## Exercises
 
-*The following problems are from Set 04 – Balance of Linear Momentum.*
+*The following problems are from Set 05 – Balance of Linear Momentum.*
 
 **1.** [MKB 2/75] Take $\mathbf{E}_x$ along the incline and $\mathbf{E}_y$ perpendicular to it (upwards); origin at $A$. Follow the 4 steps. *(ans. $\theta = (90^\circ + \alpha)/2$)*
 
