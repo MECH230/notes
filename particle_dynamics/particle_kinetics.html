@@ -348,14 +348,14 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../preliminaries/free_body_diagrams.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Free Body Diagrams</span></span></a>
+  <a href="../preliminaries/vector_calculus.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Vector Calculus</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../preliminaries/vector_calculus.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Vector Calculus</span></span></a>
+  <a href="../preliminaries/free_body_diagrams.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Free Body Diagrams</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -984,8 +984,8 @@ mg(-{\bf E}_y) = m\lp\ddot{x}{\bf E}_x+\ddot{y}{\bf E}_y\rp.
 </section>
 <section id="exercises" class="level2" data-number="6.6">
 <h2 data-number="6.6" class="anchored" data-anchor-id="exercises"><span class="header-section-number">6.6</span> Exercises</h2>
-<p><a href="https://mech230.github.io/S27/assets/problem_sets/set04_BoLM.pdf" class="btn btn-primary btn-sm" role="button" download="set04_BoLM.pdf">Download the exercises (PDF, Set 04)</a></p>
-<p><em>The following problems are from Set 04 – Balance of Linear Momentum.</em></p>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set05_BoLM.pdf" class="btn btn-primary btn-sm" role="button" download="set05_BoLM.pdf">Download the exercises (PDF, Set 05)</a></p>
+<p><em>The following problems are from Set 05 – Balance of Linear Momentum.</em></p>
 <p><strong>1.</strong> [MKB 2/75] Take <span class="math inline">\(\mathbf{E}_x\)</span> along the incline and <span class="math inline">\(\mathbf{E}_y\)</span> perpendicular to it (upwards); origin at <span class="math inline">\(A\)</span>. Follow the 4 steps. <em>(ans. <span class="math inline">\(\theta = (90^\circ + \alpha)/2\)</span>)</em></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1239,6 +1239,8 @@ W10=
   MECH230 quiz questions (Phase 5)
   Turns each  ::: {.quiz-question qid="..." answer="c"}  block in a page
   into a multiple-choice question with a "Check answer" button.
+  A block with  input="number" answer="20" unit="m/s"  gets a box to type
+  a number instead (accepted within 1%, or set tol="0.05" for 5%).
   - 2 attempts; after a correct answer or 2 wrong ones, the answer and the
     explanation (::: {.quiz-explanation}) are shown.
   - If the student is signed in, every attempt is saved to the
@@ -1255,6 +1257,10 @@ W10=
   .quiz-choice .quiz-letter { font-weight: 600; min-width: 1.6rem; }
   .quiz-choice.is-correct { border-color: #198754; background: rgba(25, 135, 84, 0.08); }
   .quiz-choice.is-wrong { border-color: #dc3545; background: rgba(220, 53, 69, 0.06); }
+  .quiz-typed { display: flex; align-items: center; gap: 0.5rem; margin: 0.75rem 0; }
+  .quiz-typed input { max-width: 11rem; }
+  .quiz-typed.is-correct input { border-color: #198754; background: rgba(25, 135, 84, 0.08); }
+  .quiz-typed.is-wrong input { border-color: #dc3545; background: rgba(220, 53, 69, 0.06); }
   .quiz-locked .quiz-choice { cursor: default; }
   .quiz-feedback { margin-top: 0.5rem; font-weight: 500; }
   .quiz-feedback.ok { color: #198754; }
@@ -1269,16 +1275,30 @@ W10=
   const letters = "abcdefghij";
   const quizzes = [];
 
+  // "1,250 m/s", "-3.2e2" or "6" -> number; NaN if it is not a number, or has another unit
+  function readNumber(text, unit) {
+    const m = text.trim().replace(/\u2212/g, "-").replace(/(\d),(?=\d{3}(\D|$))/g, "$1").match(/^([-+]?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?)\s*(.*)$/i);
+    const clean = u => (u || "").toLowerCase().replace(/\s/g, "").replace(/sec/g, "s");
+    return m && (!m[2] || clean(m[2]) === clean(unit)) ? Number(m[1]) : NaN;
+  }
+
   function setup(el) {
     const qid = el.dataset.qid;
     const answer = (el.dataset.answer || "").toLowerCase();
     if (!qid || !answer) return;
+    const typed = el.dataset.input === "number", unit = el.dataset.unit || "";
     const list = [...el.querySelectorAll("ol, ul")].find(l => !l.closest(".quiz-explanation"));
-    if (!list) return;
+    if (!list && !typed) return;
     const explanation = el.querySelector(".quiz-explanation");
     if (explanation) explanation.hidden = true;
 
     const choices = document.createElement("div");
+    if (typed) {
+      choices.className = "quiz-typed";
+      choices.innerHTML = `<input type="text" class="form-control" inputmode="text" autocomplete="off" maxlength="40" placeholder="Type your answer"><span></span>`;
+      choices.querySelector("input").setAttribute("aria-label", "Your answer" + (unit ? " in " + unit : ""));
+      choices.querySelector("span").textContent = unit;
+    } else {
     choices.className = "quiz-choices";
     choices.setAttribute("role", "radiogroup");
     [...list.children].forEach((li, i) => {
@@ -1291,7 +1311,9 @@ W10=
       while (li.firstChild) text.appendChild(li.firstChild);
       choices.appendChild(label);
     });
-    list.replaceWith(choices);
+    }
+    if (typed) (explanation?.closest(".quiz-question > *") || el.lastElementChild).before(choices);
+    else list.replaceWith(choices);
 
     const controls = document.createElement("div");
     controls.innerHTML = `<button type="button" class="btn btn-primary btn-sm">Check answer</button>
@@ -1305,12 +1327,13 @@ W10=
 
     q.show = (choice, correct, restoring = false) => {
       choices.querySelectorAll(".quiz-choice").forEach(c => c.classList.remove("is-wrong"));
-      const picked = choices.querySelector(`[data-letter="${choice}"]`);
+      const picked = typed ? null : choices.querySelector(`[data-letter="${choice}"]`);
+      if (typed) { choices.querySelector("input").value = choice ?? ""; choices.classList.toggle("is-correct", correct); choices.classList.toggle("is-wrong", !correct); }
       if (picked) { picked.querySelector("input").checked = true; picked.classList.add(correct ? "is-correct" : "is-wrong"); }
       if (correct) {
         feedback.className = "quiz-feedback ok"; feedback.textContent = "Correct!";
       } else if (q.attempts >= MAX_ATTEMPTS) {
-        feedback.className = "quiz-feedback bad"; feedback.textContent = `Not quite. The correct answer is (${answer}).`;
+        feedback.className = "quiz-feedback bad"; feedback.textContent = `Not quite. The correct answer is ${typed ? `${answer} ${unit}`.trim() : `(${answer})`}.`;
       } else {
         feedback.className = "quiz-feedback bad";
         feedback.textContent = `Not quite. You have ${MAX_ATTEMPTS - q.attempts} more attempt${MAX_ATTEMPTS - q.attempts === 1 ? "" : "s"}.`;
@@ -1321,16 +1344,22 @@ W10=
     q.lock = () => {
       q.done = true;
       el.classList.add("quiz-locked");
-      choices.querySelector(`[data-letter="${answer}"]`)?.classList.add("is-correct");
+      if (!typed) choices.querySelector(`[data-letter="${answer}"]`)?.classList.add("is-correct");
       choices.querySelectorAll("input").forEach(i => (i.disabled = true));
       button.hidden = true;
       if (explanation) explanation.hidden = false;
     };
 
     button.addEventListener("click", async () => {
-      const sel = choices.querySelector("input:checked");
-      if (!sel) { feedback.className = "quiz-feedback bad"; feedback.textContent = "Choose an answer first."; return; }
-      const choice = sel.value, correct = choice === answer;
+      const sel = choices.querySelector(typed ? "input" : "input:checked");
+      const value = typed ? readNumber(sel.value, unit) : null;
+      if (!sel || (typed && Number.isNaN(value))) {     // does not use up an attempt
+        feedback.className = "quiz-feedback bad";
+        feedback.textContent = !typed ? "Choose an answer first." : unit ? `Type a number in ${unit}.` : "Type a number.";
+        return;
+      }
+      const choice = typed ? sel.value.trim() : sel.value;
+      const correct = typed ? Math.abs(value - Number(answer)) <= Math.abs(Number(answer)) * Number(el.dataset.tol || 0.01) + 1e-9 : choice === answer;
       q.attempts += 1;
       q.show(choice, correct);
       const m = window.mech230;
@@ -1344,11 +1373,14 @@ W10=
       }
     });
 
+    if (typed) choices.querySelector("input").addEventListener("keydown", e => { if (e.key === "Enter" && !q.done) { e.preventDefault(); button.click(); } });
+
     q.reset = () => {
       q.attempts = 0; q.done = false;
       el.classList.remove("quiz-locked");
       choices.querySelectorAll(".quiz-choice").forEach(c => c.classList.remove("is-correct", "is-wrong"));
-      choices.querySelectorAll("input").forEach(i => { i.disabled = false; i.checked = false; });
+      choices.classList.remove("is-correct", "is-wrong");
+      choices.querySelectorAll("input").forEach(i => { i.disabled = false; i.checked = false; if (typed) i.value = ""; });
       button.hidden = false; feedback.textContent = ""; feedback.className = "quiz-feedback"; save.textContent = "";
       if (explanation) explanation.hidden = true;
     };

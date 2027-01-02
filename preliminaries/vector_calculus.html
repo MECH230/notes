@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>3&nbsp; Vector Calculus</title>
+<title>2&nbsp; Vector Calculus</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -33,8 +33,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../preliminaries/fundamental_concepts_of_solid_mechanics.html" rel="next">
-<link href="../preliminaries/free_body_diagrams.html" rel="prev">
+<link href="../preliminaries/free_body_diagrams.html" rel="next">
+<link href="../preliminaries/note_on_units.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
@@ -299,7 +299,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../preliminaries/note_on_units.html">Preliminaries</a></li><li class="breadcrumb-item"><a href="../preliminaries/vector_calculus.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Vector Calculus</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../preliminaries/note_on_units.html">Preliminaries</a></li><li class="breadcrumb-item"><a href="../preliminaries/vector_calculus.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Vector Calculus</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -348,14 +348,14 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../preliminaries/free_body_diagrams.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Free Body Diagrams</span></span></a>
+  <a href="../preliminaries/vector_calculus.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Vector Calculus</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../preliminaries/vector_calculus.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Vector Calculus</span></span></a>
+  <a href="../preliminaries/free_body_diagrams.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Free Body Diagrams</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -557,26 +557,26 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#scaling-vectors" id="toc-scaling-vectors" class="nav-link active" data-scroll-target="#scaling-vectors"><span class="header-section-number">3.1</span> Scaling Vectors</a></li>
-  <li><a href="#vector-summation-and-subtraction" id="toc-vector-summation-and-subtraction" class="nav-link" data-scroll-target="#vector-summation-and-subtraction"><span class="header-section-number">3.2</span> Vector Summation and Subtraction</a></li>
-  <li><a href="#the-dot-scalar-product" id="toc-the-dot-scalar-product" class="nav-link" data-scroll-target="#the-dot-scalar-product"><span class="header-section-number">3.3</span> The Dot (Scalar) Product</a></li>
-  <li><a href="#vector-projections" id="toc-vector-projections" class="nav-link" data-scroll-target="#vector-projections"><span class="header-section-number">3.4</span> Vector Projections</a></li>
-  <li><a href="#cross-product" id="toc-cross-product" class="nav-link" data-scroll-target="#cross-product"><span class="header-section-number">3.5</span> Cross Product</a></li>
-  <li><a href="#vector-representation-using-bases" id="toc-vector-representation-using-bases" class="nav-link" data-scroll-target="#vector-representation-using-bases"><span class="header-section-number">3.6</span> Vector Representation Using Bases</a></li>
-  <li><a href="#differentiation-of-vectors" id="toc-differentiation-of-vectors" class="nav-link" data-scroll-target="#differentiation-of-vectors"><span class="header-section-number">3.7</span> Differentiation of Vectors</a></li>
-  <li><a href="#sine-law-and-cosine-law" id="toc-sine-law-and-cosine-law" class="nav-link" data-scroll-target="#sine-law-and-cosine-law"><span class="header-section-number">3.8</span> Sine Law and Cosine Law</a></li>
-  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">3.9</span> Summary</a></li>
-  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">3.10</span> Quiz: Check Your Understanding</a></li>
-  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">3.11</span> Exercises</a></li>
+  <li><a href="#scaling-vectors" id="toc-scaling-vectors" class="nav-link active" data-scroll-target="#scaling-vectors"><span class="header-section-number">2.1</span> Scaling Vectors</a></li>
+  <li><a href="#vector-summation-and-subtraction" id="toc-vector-summation-and-subtraction" class="nav-link" data-scroll-target="#vector-summation-and-subtraction"><span class="header-section-number">2.2</span> Vector Summation and Subtraction</a></li>
+  <li><a href="#the-dot-scalar-product" id="toc-the-dot-scalar-product" class="nav-link" data-scroll-target="#the-dot-scalar-product"><span class="header-section-number">2.3</span> The Dot (Scalar) Product</a></li>
+  <li><a href="#vector-projections" id="toc-vector-projections" class="nav-link" data-scroll-target="#vector-projections"><span class="header-section-number">2.4</span> Vector Projections</a></li>
+  <li><a href="#cross-product" id="toc-cross-product" class="nav-link" data-scroll-target="#cross-product"><span class="header-section-number">2.5</span> Cross Product</a></li>
+  <li><a href="#vector-representation-using-bases" id="toc-vector-representation-using-bases" class="nav-link" data-scroll-target="#vector-representation-using-bases"><span class="header-section-number">2.6</span> Vector Representation Using Bases</a></li>
+  <li><a href="#differentiation-of-vectors" id="toc-differentiation-of-vectors" class="nav-link" data-scroll-target="#differentiation-of-vectors"><span class="header-section-number">2.7</span> Differentiation of Vectors</a></li>
+  <li><a href="#sine-law-and-cosine-law" id="toc-sine-law-and-cosine-law" class="nav-link" data-scroll-target="#sine-law-and-cosine-law"><span class="header-section-number">2.8</span> Sine Law and Cosine Law</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">2.9</span> Summary</a></li>
+  <li><a href="#quiz-check-your-understanding" id="toc-quiz-check-your-understanding" class="nav-link" data-scroll-target="#quiz-check-your-understanding"><span class="header-section-number">2.10</span> Quiz: Check Your Understanding</a></li>
+  <li><a href="#exercises" id="toc-exercises" class="nav-link" data-scroll-target="#exercises"><span class="header-section-number">2.11</span> Exercises</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../preliminaries/note_on_units.html">Preliminaries</a></li><li class="breadcrumb-item"><a href="../preliminaries/vector_calculus.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Vector Calculus</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../preliminaries/note_on_units.html">Preliminaries</a></li><li class="breadcrumb-item"><a href="../preliminaries/vector_calculus.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Vector Calculus</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Vector Calculus</span></h1>
+<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Vector Calculus</span></h1>
 </div>
 
 
@@ -593,8 +593,8 @@ window.Quarto = {
 </header>
 
 
-<section id="scaling-vectors" class="level2" data-number="3.1">
-<h2 data-number="3.1" class="anchored" data-anchor-id="scaling-vectors"><span class="header-section-number">3.1</span> Scaling Vectors</h2>
+<section id="scaling-vectors" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="scaling-vectors"><span class="header-section-number">2.1</span> Scaling Vectors</h2>
 <p>We can scale the vector <span class="math inline">\({\bf a}\)</span>.</p>
 <div class="callout callout-style-default callout-tip callout-titled" title="Think!">
 <div class="callout-header d-flex align-content-center">
@@ -668,8 +668,8 @@ window.Quarto = {
 </div>
 </div>
 </section>
-<section id="vector-summation-and-subtraction" class="level2" data-number="3.2">
-<h2 data-number="3.2" class="anchored" data-anchor-id="vector-summation-and-subtraction"><span class="header-section-number">3.2</span> Vector Summation and Subtraction</h2>
+<section id="vector-summation-and-subtraction" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="vector-summation-and-subtraction"><span class="header-section-number">2.2</span> Vector Summation and Subtraction</h2>
 <p>Vectors can be added using the parallelogram law or by placing them head to tail.</p>
 <p>The vector difference <span class="math inline">\({\bf a}-{\bf b}\)</span> points from the tip of <span class="math inline">\({\bf b}\)</span> to the tip of <span class="math inline">\({\bf a}\)</span>.</p>
 <div id="fig-vec-add-sub" class="quarto-layout-panel">
@@ -695,13 +695,13 @@ window.Quarto = {
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-vec-add-sub-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3.1
+Figure&nbsp;2.1
 </figcaption>
 </figure>
 </div>
 </section>
-<section id="the-dot-scalar-product" class="level2" data-number="3.3">
-<h2 data-number="3.3" class="anchored" data-anchor-id="the-dot-scalar-product"><span class="header-section-number">3.3</span> The Dot (Scalar) Product</h2>
+<section id="the-dot-scalar-product" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="the-dot-scalar-product"><span class="header-section-number">2.3</span> The Dot (Scalar) Product</h2>
 <p>Consider the three-dimensional Euclidean space <span class="math inline">\(\mathbb{E}^3 = (\mathbb{R}^3,\cdot)\)</span>, which is the space <span class="math inline">\(\mathbb{R}^3\)</span> equipped with the dot product defined below.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -773,8 +773,8 @@ Figure&nbsp;3.1
 </div>
 </div>
 </section>
-<section id="vector-projections" class="level2" data-number="3.4">
-<h2 data-number="3.4" class="anchored" data-anchor-id="vector-projections"><span class="header-section-number">3.4</span> Vector Projections</h2>
+<section id="vector-projections" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="vector-projections"><span class="header-section-number">2.4</span> Vector Projections</h2>
 <p>Suppose <span class="math inline">\({\bf u}\)</span> is a unit vector, so <span class="math inline">\({\bf u}\cdot{\bf u}=1\)</span>.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -824,8 +824,8 @@ Figure&nbsp;3.1
 \end{align}\]</span></p>
 <p>Remember that <span class="math inline">\(\cos^2(\theta)+\sin^2(\theta)=1\)</span>.</p>
 </section>
-<section id="cross-product" class="level2" data-number="3.5">
-<h2 data-number="3.5" class="anchored" data-anchor-id="cross-product"><span class="header-section-number">3.5</span> Cross Product</h2>
+<section id="cross-product" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="cross-product"><span class="header-section-number">2.5</span> Cross Product</h2>
 <p>The cross product of <span class="math inline">\({\bf a}\)</span> and <span class="math inline">\({\bf b}\)</span> is the vector</p>
 <p><span class="math display">\[\begin{align}
     {\bf a}\times{\bf b} &amp;= \lnorm{\bf a}\rnorm \lnorm{\bf b}\rnorm \sin(\theta)\,{\bf n},
@@ -861,8 +861,8 @@ Figure&nbsp;3.1
 </div>
 </div>
 </section>
-<section id="vector-representation-using-bases" class="level2" data-number="3.6">
-<h2 data-number="3.6" class="anchored" data-anchor-id="vector-representation-using-bases"><span class="header-section-number">3.6</span> Vector Representation Using Bases</h2>
+<section id="vector-representation-using-bases" class="level2" data-number="2.6">
+<h2 data-number="2.6" class="anchored" data-anchor-id="vector-representation-using-bases"><span class="header-section-number">2.6</span> Vector Representation Using Bases</h2>
 <p>We can assign a fixed, right-handed Cartesian basis for <span class="math inline">\(\mathbb{E}^3\)</span> denoted by <span class="math inline">\(\{{\bf E}_x, {\bf E}_y, {\bf E}_z\}\)</span>. These three vectors are orthonormal, i.e., each has unit magnitude and they are mutually perpendicular. Other common notations for orthonormal bases are <span class="math inline">\(\{{\bf E}_1, {\bf E}_2, {\bf E}_3\}\)</span> and <span class="math inline">\(\{{\bf I}, {\bf J}, {\bf K}\}\)</span>. We will reserve upper case letters for fixed bases and lower case letters for moving bases.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -948,8 +948,8 @@ Figure&nbsp;3.1
     &amp;= (a_y b_z - a_z b_y){\bf E}_x + (a_z b_x - a_x b_z){\bf E}_y + (a_x b_y - a_y b_x){\bf E}_z.
 \end{align}\]</span></p>
 </section>
-<section id="differentiation-of-vectors" class="level2" data-number="3.7">
-<h2 data-number="3.7" class="anchored" data-anchor-id="differentiation-of-vectors"><span class="header-section-number">3.7</span> Differentiation of Vectors</h2>
+<section id="differentiation-of-vectors" class="level2" data-number="2.7">
+<h2 data-number="2.7" class="anchored" data-anchor-id="differentiation-of-vectors"><span class="header-section-number">2.7</span> Differentiation of Vectors</h2>
 <p>Let <span class="math inline">\({\bf u}(t) = u_x{\bf E}_x + u_y{\bf E}_y + u_z{\bf E}_z\)</span>. Its derivative with respect to time follows from the product rule. The Cartesian basis vectors are fixed, so their derivatives are zero:</p>
 <p><span class="math display">\[\begin{align}
     \frac{d{\bf u}}{dt} &amp;= \frac{du_x}{dt}{\bf E}_x + \frac{du_y}{dt}{\bf E}_y + \frac{du_z}{dt}{\bf E}_z + u_x\frac{d{\bf E}_x}{dt} + u_y\frac{d{\bf E}_y}{dt} + u_z\frac{d{\bf E}_z}{dt}\\
@@ -963,8 +963,8 @@ Figure&nbsp;3.1
     \frac{d}{dt}({\bf u}\times{\bf v}) = \frac{d{\bf u}}{dt}\times{\bf v} + {\bf u}\times\frac{d{\bf v}}{dt}
 \end{align}\]</span></p>
 </section>
-<section id="sine-law-and-cosine-law" class="level2" data-number="3.8">
-<h2 data-number="3.8" class="anchored" data-anchor-id="sine-law-and-cosine-law"><span class="header-section-number">3.8</span> Sine Law and Cosine Law</h2>
+<section id="sine-law-and-cosine-law" class="level2" data-number="2.8">
+<h2 data-number="2.8" class="anchored" data-anchor-id="sine-law-and-cosine-law"><span class="header-section-number">2.8</span> Sine Law and Cosine Law</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="../figures/vector_calculus/triangle.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:40.0%"></p>
@@ -976,8 +976,8 @@ Figure&nbsp;3.1
     c^2 &amp;= a^2 + b^2 - 2ab\cos(C).
 \end{align}\]</span></p>
 </section>
-<section id="summary" class="level2" data-number="3.9">
-<h2 data-number="3.9" class="anchored" data-anchor-id="summary"><span class="header-section-number">3.9</span> Summary</h2>
+<section id="summary" class="level2" data-number="2.9">
+<h2 data-number="2.9" class="anchored" data-anchor-id="summary"><span class="header-section-number">2.9</span> Summary</h2>
 <p>Consider the three-dimensional Euclidean space <span class="math inline">\(\mathbb{E}^3 = (\mathbb{R}^3,\cdot)\)</span>, which is the three-dimensional space <span class="math inline">\(\mathbb{R}^3\)</span> together with the dot product defined below. Let <span class="math inline">\({\bf a}, {\bf b} \in \mathbb{E}^3\)</span> and let <span class="math inline">\(\theta\)</span> be the angle between them.</p>
 <p><strong>Dot (scalar) product.</strong> <span class="math display">\[\begin{align*}
     {\bf a}\cdot{\bf b} = \lnorm{\bf a}\rnorm \lnorm{\bf b}\rnorm \cos(\theta).
@@ -1017,8 +1017,8 @@ Figure&nbsp;3.1
     &amp; c^2 = a^2+b^2-2ab\cos(C).
 \end{align}\]</span></p>
 </section>
-<section id="quiz-check-your-understanding" class="level2" data-number="3.10">
-<h2 data-number="3.10" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">3.10</span> Quiz: Check Your Understanding</h2>
+<section id="quiz-check-your-understanding" class="level2" data-number="2.10">
+<h2 data-number="2.10" class="anchored" data-anchor-id="quiz-check-your-understanding"><span class="header-section-number">2.10</span> Quiz: Check Your Understanding</h2>
 <p>Questions 1 to 22 are multiple choice. Choose one answer per question and press <strong>Check answer</strong>. You have two attempts per question. If you are signed in, your answers to these questions are saved.</p>
 <div class="quiz-question" data-qid="vectors-q1" data-answer="b">
 <p><strong>1.</strong> What is <span class="math inline">\(\|3{\bf E}_x + 4{\bf E}_y\|\)</span>?</p>
@@ -1444,10 +1444,10 @@ Figure&nbsp;3.1
 </div>
 </div>
 </section>
-<section id="exercises" class="level2" data-number="3.11">
-<h2 data-number="3.11" class="anchored" data-anchor-id="exercises"><span class="header-section-number">3.11</span> Exercises</h2>
-<p><a href="https://mech230.github.io/S27/assets/problem_sets/set01_vectors.pdf" class="btn btn-primary btn-sm" role="button" download="set01_vectors.pdf">Download the exercises (PDF, Set 01)</a> Exercise 7 is only on this page.</p>
-<p><em>Problems 1 to 6 are from Set 01 – Vector Calculus.</em></p>
+<section id="exercises" class="level2" data-number="2.11">
+<h2 data-number="2.11" class="anchored" data-anchor-id="exercises"><span class="header-section-number">2.11</span> Exercises</h2>
+<p><a href="https://mech230.github.io/S27/assets/problem_sets/set02_vectors.pdf" class="btn btn-primary btn-sm" role="button" download="set02_vectors.pdf">Download the exercises (PDF, Set 02)</a> Exercise 7 is only on this page.</p>
+<p><em>Problems 1 to 6 are from Set 02 – Vector Calculus.</em></p>
 <p><strong>1.</strong> Two cords are pulling on a hook with tensions <span class="math inline">\(T_1 = 100\)</span> N and <span class="math inline">\(T_2 = 50\)</span> N as shown. Using the parallelogram law, determine the magnitude of the resultant force and the angle it makes with the horizontal, measured counterclockwise. Do not introduce a Cartesian basis.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1739,6 +1739,8 @@ W10=
   MECH230 quiz questions (Phase 5)
   Turns each  ::: {.quiz-question qid="..." answer="c"}  block in a page
   into a multiple-choice question with a "Check answer" button.
+  A block with  input="number" answer="20" unit="m/s"  gets a box to type
+  a number instead (accepted within 1%, or set tol="0.05" for 5%).
   - 2 attempts; after a correct answer or 2 wrong ones, the answer and the
     explanation (::: {.quiz-explanation}) are shown.
   - If the student is signed in, every attempt is saved to the
@@ -1755,6 +1757,10 @@ W10=
   .quiz-choice .quiz-letter { font-weight: 600; min-width: 1.6rem; }
   .quiz-choice.is-correct { border-color: #198754; background: rgba(25, 135, 84, 0.08); }
   .quiz-choice.is-wrong { border-color: #dc3545; background: rgba(220, 53, 69, 0.06); }
+  .quiz-typed { display: flex; align-items: center; gap: 0.5rem; margin: 0.75rem 0; }
+  .quiz-typed input { max-width: 11rem; }
+  .quiz-typed.is-correct input { border-color: #198754; background: rgba(25, 135, 84, 0.08); }
+  .quiz-typed.is-wrong input { border-color: #dc3545; background: rgba(220, 53, 69, 0.06); }
   .quiz-locked .quiz-choice { cursor: default; }
   .quiz-feedback { margin-top: 0.5rem; font-weight: 500; }
   .quiz-feedback.ok { color: #198754; }
@@ -1769,16 +1775,30 @@ W10=
   const letters = "abcdefghij";
   const quizzes = [];
 
+  // "1,250 m/s", "-3.2e2" or "6" -> number; NaN if it is not a number, or has another unit
+  function readNumber(text, unit) {
+    const m = text.trim().replace(/\u2212/g, "-").replace(/(\d),(?=\d{3}(\D|$))/g, "$1").match(/^([-+]?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?)\s*(.*)$/i);
+    const clean = u => (u || "").toLowerCase().replace(/\s/g, "").replace(/sec/g, "s");
+    return m && (!m[2] || clean(m[2]) === clean(unit)) ? Number(m[1]) : NaN;
+  }
+
   function setup(el) {
     const qid = el.dataset.qid;
     const answer = (el.dataset.answer || "").toLowerCase();
     if (!qid || !answer) return;
+    const typed = el.dataset.input === "number", unit = el.dataset.unit || "";
     const list = [...el.querySelectorAll("ol, ul")].find(l => !l.closest(".quiz-explanation"));
-    if (!list) return;
+    if (!list && !typed) return;
     const explanation = el.querySelector(".quiz-explanation");
     if (explanation) explanation.hidden = true;
 
     const choices = document.createElement("div");
+    if (typed) {
+      choices.className = "quiz-typed";
+      choices.innerHTML = `<input type="text" class="form-control" inputmode="text" autocomplete="off" maxlength="40" placeholder="Type your answer"><span></span>`;
+      choices.querySelector("input").setAttribute("aria-label", "Your answer" + (unit ? " in " + unit : ""));
+      choices.querySelector("span").textContent = unit;
+    } else {
     choices.className = "quiz-choices";
     choices.setAttribute("role", "radiogroup");
     [...list.children].forEach((li, i) => {
@@ -1791,7 +1811,9 @@ W10=
       while (li.firstChild) text.appendChild(li.firstChild);
       choices.appendChild(label);
     });
-    list.replaceWith(choices);
+    }
+    if (typed) (explanation?.closest(".quiz-question > *") || el.lastElementChild).before(choices);
+    else list.replaceWith(choices);
 
     const controls = document.createElement("div");
     controls.innerHTML = `<button type="button" class="btn btn-primary btn-sm">Check answer</button>
@@ -1805,12 +1827,13 @@ W10=
 
     q.show = (choice, correct, restoring = false) => {
       choices.querySelectorAll(".quiz-choice").forEach(c => c.classList.remove("is-wrong"));
-      const picked = choices.querySelector(`[data-letter="${choice}"]`);
+      const picked = typed ? null : choices.querySelector(`[data-letter="${choice}"]`);
+      if (typed) { choices.querySelector("input").value = choice ?? ""; choices.classList.toggle("is-correct", correct); choices.classList.toggle("is-wrong", !correct); }
       if (picked) { picked.querySelector("input").checked = true; picked.classList.add(correct ? "is-correct" : "is-wrong"); }
       if (correct) {
         feedback.className = "quiz-feedback ok"; feedback.textContent = "Correct!";
       } else if (q.attempts >= MAX_ATTEMPTS) {
-        feedback.className = "quiz-feedback bad"; feedback.textContent = `Not quite. The correct answer is (${answer}).`;
+        feedback.className = "quiz-feedback bad"; feedback.textContent = `Not quite. The correct answer is ${typed ? `${answer} ${unit}`.trim() : `(${answer})`}.`;
       } else {
         feedback.className = "quiz-feedback bad";
         feedback.textContent = `Not quite. You have ${MAX_ATTEMPTS - q.attempts} more attempt${MAX_ATTEMPTS - q.attempts === 1 ? "" : "s"}.`;
@@ -1821,16 +1844,22 @@ W10=
     q.lock = () => {
       q.done = true;
       el.classList.add("quiz-locked");
-      choices.querySelector(`[data-letter="${answer}"]`)?.classList.add("is-correct");
+      if (!typed) choices.querySelector(`[data-letter="${answer}"]`)?.classList.add("is-correct");
       choices.querySelectorAll("input").forEach(i => (i.disabled = true));
       button.hidden = true;
       if (explanation) explanation.hidden = false;
     };
 
     button.addEventListener("click", async () => {
-      const sel = choices.querySelector("input:checked");
-      if (!sel) { feedback.className = "quiz-feedback bad"; feedback.textContent = "Choose an answer first."; return; }
-      const choice = sel.value, correct = choice === answer;
+      const sel = choices.querySelector(typed ? "input" : "input:checked");
+      const value = typed ? readNumber(sel.value, unit) : null;
+      if (!sel || (typed && Number.isNaN(value))) {     // does not use up an attempt
+        feedback.className = "quiz-feedback bad";
+        feedback.textContent = !typed ? "Choose an answer first." : unit ? `Type a number in ${unit}.` : "Type a number.";
+        return;
+      }
+      const choice = typed ? sel.value.trim() : sel.value;
+      const correct = typed ? Math.abs(value - Number(answer)) <= Math.abs(Number(answer)) * Number(el.dataset.tol || 0.01) + 1e-9 : choice === answer;
       q.attempts += 1;
       q.show(choice, correct);
       const m = window.mech230;
@@ -1844,11 +1873,14 @@ W10=
       }
     });
 
+    if (typed) choices.querySelector("input").addEventListener("keydown", e => { if (e.key === "Enter" && !q.done) { e.preventDefault(); button.click(); } });
+
     q.reset = () => {
       q.attempts = 0; q.done = false;
       el.classList.remove("quiz-locked");
       choices.querySelectorAll(".quiz-choice").forEach(c => c.classList.remove("is-correct", "is-wrong"));
-      choices.querySelectorAll("input").forEach(i => { i.disabled = false; i.checked = false; });
+      choices.classList.remove("is-correct", "is-wrong");
+      choices.querySelectorAll("input").forEach(i => { i.disabled = false; i.checked = false; if (typed) i.value = ""; });
       button.hidden = false; feedback.textContent = ""; feedback.className = "quiz-feedback"; save.textContent = "";
       if (explanation) explanation.hidden = true;
     };
@@ -2305,13 +2337,13 @@ window._ojs.runtime.interpretFromScriptTags();
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../preliminaries/free_body_diagrams.html" class="pagination-link" aria-label="Free Body Diagrams">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Free Body Diagrams</span></span>
+      <a href="../preliminaries/note_on_units.html" class="pagination-link" aria-label="A Note on Units">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">A Note on Units</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../preliminaries/fundamental_concepts_of_solid_mechanics.html" class="pagination-link" aria-label="Fundamental Concepts of Solid Mechanics">
-        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Fundamental Concepts of Solid Mechanics</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../preliminaries/free_body_diagrams.html" class="pagination-link" aria-label="Free Body Diagrams">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Free Body Diagrams</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
